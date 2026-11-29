@@ -10,13 +10,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.16.0/BIM_Muhandis_MCP_v1.16.0.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.16.0-2E7D32?style=for-the-badge&logo=github" alt="ZIP yuklab olish"></a>
+  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.17.0/BIM_Muhandis_MCP_v1.17.0.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.17.0-2E7D32?style=for-the-badge&logo=github" alt="ZIP yuklab olish"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/stargazers"><img src="https://img.shields.io/github/stars/BIM-Muhandis/BimMuhandis-releases?style=social" alt="GitHub stars"></a>
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FBIM-Muhandis%2FBimMuhandis-releases%2Fmain%2Fmcp%2Fstats.json&query=%24.downloads&label=yuklab%20olingan&color=2E7D32" alt="yuklab olingan">
-  <img src="https://img.shields.io/badge/versiya-1.16.0-1F3A5F" alt="versiya">
+  <img src="https://img.shields.io/badge/versiya-1.17.0-1F3A5F" alt="versiya">
   <img src="https://img.shields.io/badge/tool'lar-650%2B-2E7D32" alt="tool'lar">
   <img src="https://img.shields.io/badge/2022–2027-0277BD" alt="2022–2027">
   <img src="https://img.shields.io/badge/Windows-x64-555" alt="Windows">
@@ -76,19 +76,16 @@ Grok, Meta Muse, ChatGPT (veb), Perplexity: MCP oynasi → «AI ilovalar» → *
 **O'chirish:** ZIP'dagi **`BIM Muhandis MCP - O'chirish.exe`** ni ikki marta bosing → «O'chirish». Hammasi o'chadi, BIM Muhandis plaginiga tegilmaydi.  
 <sub>Yangilanish avtomatik: MCP oynasida «Yangilash» → «Yuklanmoqda…» → Revit va Claude'ni qayta oching.</sub>
 
-## Oxirgi versiya — 1.16.0 (29.11.2026)
+## Oxirgi versiya — 1.17.0 (29.11.2026)
 
 BIM Muhandis MCP — AI ilovalar (Claude, ChatGPT, Gemini, Microsoft Copilot, Grok, Kimi, Qwen, Meta Muse, DeepSeek, Perplexity, Cursor, Windsurf, LM Studio, Cline) uchun Revit, AutoCAD / Civil 3D, Navisworks, Tekla Structures, SketchUp, LIRA-SAPR, SCAD Office, SAP2000 / ETABS, Robot, SOLIDWORKS, Photoshop, CorelDRAW 2022–2027 va Word / Excel / PowerPoint ulagichi.
 
 O'rnatish: ZIP'ni chiqarib oling → «BIM Muhandis MCP - O'rnatish.exe» → Claude va Revit'ni qayta oching. AI ilovalar o'zi ulanadi. To'liq o'chirish: «BIM Muhandis MCP - O'chirish.exe».
 
-- SOLIDWORKS ulagichi (lenta paneli) yuklanmasligi tuzatildi: ulagich yo'li endi to'g'ri yoziladi va bo'sh joysiz papkadan yuklanadi, «Запуск» belgisi o'zi yoqiladi
-- Claude Desktop Microsoft Store'dan o'rnatilgan kompyuterlarda ulagichlar ro'yxati endi haqiqiy reyestrga yoziladi (ilgari faqat Claude ichida ko'rinar edi — SOLIDWORKS va boshqa dasturlarga yetib bormasdi)
-- lentada «BIM Muhandis» yorlig'ida «BIM Muhandis» tugmasi va MCP holati: yashil «MCP: yoniq» va qizil «MCP: o'chiq» tugmalari — joriy holat tugmasi bosilgan ko'rinadi; SOLIDWORKS ochilganda MCP doim yoniq («Jurnal» va «Saqlash nuqtasi» tugmalari olib tashlandi — ular BIM Muhandis oynasi ichida)
-- yangilangach SOLIDWORKS'ni qayta oching
-- SOLIDWORKS — tez va aniq ishlash: sw_quick_part (tayyor shakllar bitta chaqiruvda — plastina, flanes, pog'onali val, vtulka, quti, L-burchak; hajm formula bilan tekshiriladi), sw_analyze (modelning to'liq tahlili bitta chaqiruvda: massa, gabarit, xatolar, aniqlanmagan eskizlar, geometriya), sw_part_to_drawing (detal → GOST chizma → o'lchamlar → PDF/DWG bitta chaqiruvda); tayyor buyruqlar (bm_scripts): sw_detal, sw_chizma, sw_tahlil; skriptlar: bm_mx_sw_holat, bm_mx_sw_chizma_pdf, bm_mx_sw_step_pdf
-- sw_sketch_fully_define — eskizni to'liq aniqlash (boshqaruvchi o'lchamlar avtomatik, chizmaga o'tadi)
-- sw_new / sw_open / sw_activate dan keyin TARGET_CHANGED chiqmaydi
-- SOLIDWORKS Simulation — mustahkamlik hisobi bitta chaqiruvda (sw_sim_static): mahkamlash, bosim (MPa) va kuch (N), to'r, hisob; natija — eng katta kuchlanish (MPa), ko'chish (mm), zaxira koeffitsiyenti va rangli epyura rasmi; sw_sim_results (kuchlanish / ko'chish / deformatsiya epyuralari), sw_sim_list
+- Katta yangilanish — yagona xavfsizlik qatlami (faqat o'qish hamma dasturga va «--read-only», xavfli amallar: quruq sinash/taqiq — dialogsiz, to'plamlarni yoqish/o'chirish, ruxsat etilgan papkalar), bm_doctor (to'liq tashxis), bm_self_test {deep:true} (yozuvchi tool'lar ham, model o'zgarmaydi)
+- AutoCAD: 78 ta yangi tool (jami 147) — 3D jismlar, rejani quruq sinash va atomar bajarish, chizmalar indeksi, vaqtinchalik belgilash (overlay), chop etish va PDF tekshiruvi, audit, takrorlar, qatlam/blok/guruh amallari
+- LIRA: API ma'lumotnomasi, materiallar, shamol yuki, РСН birikmalari, natijalarni filtrlash va chegaralar bilan tekshirish, natijalar holati; karkas/diafragma/poydevor plitasi/ferma ish tartiblari
+- SOLIDWORKS: to'liq aniqlangan eskizlar, daraxtni tartiblash, matn o'yish, fayl bog'liqliklari, dialog tekshiruvi
+- Revit: ogohlantirishda avtomatik qaytarish rejimi
 
 <sub>© BIM Muhandis jamoasi — Keldiyor Shokir Toshtemirov, Shohruh O'tkir O'rozov</sub>
