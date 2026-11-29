@@ -10,13 +10,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.17.4/BIM_Muhandis_MCP_v1.17.4.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.17.4-2E7D32?style=for-the-badge&logo=github" alt="ZIP yuklab olish"></a>
+  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.17.7/BIM_Muhandis_MCP_v1.17.7.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.17.7-2E7D32?style=for-the-badge&logo=github" alt="ZIP yuklab olish"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/stargazers"><img src="https://img.shields.io/github/stars/BIM-Muhandis/BimMuhandis-releases?style=social" alt="GitHub stars"></a>
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FBIM-Muhandis%2FBimMuhandis-releases%2Fmain%2Fmcp%2Fstats.json&query=%24.downloads&label=yuklab%20olingan&color=2E7D32" alt="yuklab olingan">
-  <img src="https://img.shields.io/badge/versiya-1.17.4-1F3A5F" alt="versiya">
+  <img src="https://img.shields.io/badge/versiya-1.17.7-1F3A5F" alt="versiya">
   <img src="https://img.shields.io/badge/tool'lar-650%2B-2E7D32" alt="tool'lar">
   <img src="https://img.shields.io/badge/2022–2027-0277BD" alt="2022–2027">
   <img src="https://img.shields.io/badge/Windows-x64-555" alt="Windows">
@@ -76,12 +76,12 @@ Grok, Meta Muse, ChatGPT (veb), Perplexity: MCP oynasi → «AI ilovalar» → *
 **O'chirish:** ZIP'dagi **`BIM Muhandis MCP - O'chirish.exe`** ni ikki marta bosing → «O'chirish». Hammasi o'chadi, BIM Muhandis plaginiga tegilmaydi.  
 <sub>Yangilanish avtomatik: MCP oynasida «Yangilash» → «Yuklanmoqda…» → Revit va Claude'ni qayta oching.</sub>
 
-## Oxirgi versiya — 1.17.4 (29.11.2026)
+## Oxirgi versiya — 1.17.7 (29.11.2026)
 
 BIM Muhandis MCP — AI ilovalar (Claude, ChatGPT, Gemini, Microsoft Copilot, Grok, Kimi, Qwen, Meta Muse, DeepSeek, Perplexity, Cursor, Windsurf, LM Studio, Cline) uchun Revit, AutoCAD / Civil 3D, Navisworks, Tekla Structures, SketchUp, LIRA-SAPR, SCAD Office, SAP2000 / ETABS, Robot, SOLIDWORKS, Photoshop, CorelDRAW 2022–2027 va Word / Excel / PowerPoint ulagichi.
 
 O'rnatish: ZIP'ni chiqarib oling → «BIM Muhandis MCP - O'rnatish.exe» → Claude va Revit'ni qayta oching. AI ilovalar o'zi ulanadi. To'liq o'chirish: «BIM Muhandis MCP - O'chirish.exe».
 
-- LIRA — lira_seismic: seysmik yuk SHNQ 2.01.03-26, 37-band bo'yicha (α — 8-jadval, W — 9-jadval, Kq — 11-jadval; sathlar bo'yicha kuchlar, kesuvchi kuch, ag'daruvchi moment)
+- SOLIDWORKS — o'lcham o'zgartirilgach qayta o'lchab tasdiqlash va xatoda avtomatik tiklash; xatoli sopryajeniyeni avtomatik olib tashlash; Simulation natijasida oquvchanlik chegarasi va zaxira koeffitsiyenti (materiallar kutubxonasidan); Simulation qo'shimchasi o'zi yuklanadi
 
 <sub>© BIM Muhandis jamoasi — Keldiyor Shokir Toshtemirov, Shohruh O'tkir O'rozov</sub>
