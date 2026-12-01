@@ -1,8 +1,8 @@
 {
-  "version": "0.99.322",
-  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.322.exe",
-  "sha256": "7600eff52876e664c5e53fadf0e37501d46f0945c8d6d2f7cddfb8889d7d1a52",
-  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.322.zip",
-  "zip_sha256": "44f3bf701eb2cd00340b9fbabb50f23a7197fa14b6dd8705cc59b90ec7f2cee9",
-  "notes": "0.99.321: AI yordamchi — AutoCAD (DWG/DXF) fayllarini tahlil qiladi va asosida Revitda modellashtiradi; tungi mavzuda o'qishga qulay ranglar."
+  "version": "0.99.323",
+  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.323.exe",
+  "sha256": "a8d0544dc6d2a953de47e2733e03c428e9e59b441a1711eb18a8313d6708534b",
+  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.323.zip",
+  "zip_sha256": "bc87da76f8621fefcebeef5a481bbc101fea0848802f92b2c71bc2d90614a18d",
+  "notes": "0.99.323: Kolonna armaturasi — devor ostidagi lentali fundamentga выпуски, stakanli fundament, шайба joyi tuzatildi."
 }
