@@ -1,8 +1,8 @@
 {
-  "version": "0.99.324",
-  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.324.exe",
-  "sha256": "b86793e3327aac8e41055f76a05fb6bd71e710f6c10fcec7bc82e56a7b3f1b24",
-  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.324.zip",
-  "zip_sha256": "52cc8ff3f2134a87d1c58eb81d3c43932312885bf3a55739d1676a411e0f3712",
-  "notes": "0.99.324: Kolonna varag'i — fundament, подготовка va ustidagi plita to'liq ko'rinadi, obryvlar to'g'rilandi."
+  "version": "0.99.326",
+  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.326.exe",
+  "sha256": "8863aa3befae7eb9000cd71bfda4cb7345d0d49a4f3c5e5be3bdd40f9c58ed2f",
+  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.326.zip",
+  "zip_sha256": "7af3191dddb3de17476692c804e1398c7b9bc3a3f6a5de81aea90b569f7cd10b",
+  "notes": "0.99.326: Kolonna — «tepadan» masofa ustidagi eng yuqori elementdan (rigel ustidagi plita) o'lchanadi."
 }
