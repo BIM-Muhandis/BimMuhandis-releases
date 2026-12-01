@@ -1,8 +1,8 @@
 {
-  "version": "0.99.321",
-  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.321.exe",
-  "sha256": "e7f062aa9471346555ff7b044779248983c48bb77157f4b65ac0fc8115a71822",
-  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.321.zip",
-  "zip_sha256": "86b2531459e4f5a25cbee58dee6bc0e5041c4fba521bfe9af7f961ab1e3b6944",
+  "version": "0.99.322",
+  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.322.exe",
+  "sha256": "7600eff52876e664c5e53fadf0e37501d46f0945c8d6d2f7cddfb8889d7d1a52",
+  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.322.zip",
+  "zip_sha256": "44f3bf701eb2cd00340b9fbabb50f23a7197fa14b6dd8705cc59b90ec7f2cee9",
   "notes": "0.99.321: AI yordamchi — AutoCAD (DWG/DXF) fayllarini tahlil qiladi va asosida Revitda modellashtiradi; tungi mavzuda o'qishga qulay ranglar."
 }
