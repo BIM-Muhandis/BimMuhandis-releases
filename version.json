@@ -1,8 +1,8 @@
 {
-  "version": "0.99.323",
-  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.323.exe",
-  "sha256": "a8d0544dc6d2a953de47e2733e03c428e9e59b441a1711eb18a8313d6708534b",
-  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.323.zip",
-  "zip_sha256": "bc87da76f8621fefcebeef5a481bbc101fea0848802f92b2c71bc2d90614a18d",
-  "notes": "0.99.323: Kolonna armaturasi — devor ostidagi lentali fundamentga выпуски, stakanli fundament, шайба joyi tuzatildi."
+  "version": "0.99.324",
+  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.324.exe",
+  "sha256": "b86793e3327aac8e41055f76a05fb6bd71e710f6c10fcec7bc82e56a7b3f1b24",
+  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.324.zip",
+  "zip_sha256": "52cc8ff3f2134a87d1c58eb81d3c43932312885bf3a55739d1676a411e0f3712",
+  "notes": "0.99.324: Kolonna varag'i — fundament, подготовка va ustidagi plita to'liq ko'rinadi, obryvlar to'g'rilandi."
 }
