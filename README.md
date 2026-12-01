@@ -10,13 +10,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.19.1/BIM_Muhandis_MCP_v1.19.1.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.19.1-2E7D32?style=for-the-badge&logo=github" alt="ZIP yuklab olish"></a>
+  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.20.0/BIM_Muhandis_MCP_v1.20.0.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.20.0-2E7D32?style=for-the-badge&logo=github" alt="ZIP yuklab olish"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/stargazers"><img src="https://img.shields.io/github/stars/BIM-Muhandis/BimMuhandis-releases?style=social" alt="GitHub stars"></a>
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FBIM-Muhandis%2FBimMuhandis-releases%2Fmain%2Fmcp%2Fstats.json&query=%24.downloads&label=yuklab%20olingan&color=2E7D32" alt="yuklab olingan">
-  <img src="https://img.shields.io/badge/versiya-1.19.1-1F3A5F" alt="versiya">
+  <img src="https://img.shields.io/badge/versiya-1.20.0-1F3A5F" alt="versiya">
   <img src="https://img.shields.io/badge/tool'lar-650%2B-2E7D32" alt="tool'lar">
   <img src="https://img.shields.io/badge/2022–2027-0277BD" alt="2022–2027">
   <img src="https://img.shields.io/badge/Windows-x64-555" alt="Windows">
@@ -76,19 +76,18 @@ Grok, Meta Muse, ChatGPT (veb), Perplexity: MCP oynasi → «AI ilovalar» → *
 **O'chirish:** ZIP'dagi **`BIM Muhandis MCP - O'chirish.exe`** ni ikki marta bosing → «O'chirish». Hammasi o'chadi, BIM Muhandis plaginiga tegilmaydi.  
 <sub>Yangilanish avtomatik: MCP oynasida «Yangilash» → «Yuklanmoqda…» → Revit va Claude'ni qayta oching.</sub>
 
-## Oxirgi versiya — 1.19.1 (01.12.2026)
+## Oxirgi versiya — 1.20.0 (01.12.2026)
 
 BIM Muhandis MCP — AI ilovalar (Claude, ChatGPT, Gemini, Microsoft Copilot, Grok, Kimi, Qwen, Meta Muse, DeepSeek, Perplexity, Cursor, Windsurf, LM Studio, Cline) uchun Revit, AutoCAD / Civil 3D, Navisworks, Tekla Structures, SketchUp, LIRA-SAPR, SCAD Office, SAP2000 / ETABS, Robot, SOLIDWORKS, Photoshop, CorelDRAW 2022–2027 va Word / Excel / PowerPoint ulagichi.
 
 O'rnatish: ZIP'ni chiqarib oling → «BIM Muhandis MCP - O'rnatish.exe» → Claude va Revit'ni qayta oching. AI ilovalar o'zi ulanadi. To'liq o'chirish: «BIM Muhandis MCP - O'chirish.exe».
 
-- Jonli sinov tuzatishlari — DaVinci Resolve: dvr_timeline build ishonchli (rasmlar avtomatik harakatli klipga aylanadi, har klip o'z FPS'ida aniq kesiladi va joyiga qo'yiladi, Reels 1080×1920 kabi o'lcham/FPS, musiqa A1 ga, titr/logo V2 ga), dvr_fcpxml kadrlar ustma-ust tushmaydi va Resolve rad etsa timeline API orqali o'zi yig'iladi, dvr_status Resolve'dagi ochiq dialog oynani va Studio/bepul versiyani aniq aytadi, dvr_render — chiqish o'lchami va bitreyt
-- CorelDRAW 2024: PNG/JPG eksport va cdr_preview endi ishlaydi (PDF orqali), yulduz va ko'pburchak chizish, gradient
-- web_images: Flickr cheklovida qayta urinish va kichik nusxa
-- web_search: so'rovga aloqasiz natijalarni tashlab keyingi qidiruv tizimiga o'tadi
-- yt_search: YouTube'ning yangi ko'rinishidagi oddiy videolar va «1.2K» ko'rishlar
-- PowerPoint ppt_deck: matnlar kattaroq va o'z-o'zidan kichraymaydi
-- video_make: tik videoda sarlavha kattaroq va konturli
-- pc_shell: timeout_s ham qabul qilinadi
+- Telegram ekransiz — tgu_* (MTProto API, shaxsiy akkaunt): tgu_login (bir martalik, kod/parolni foydalanuvchi kiritadi), tgu_chats (chatlar va qidiruv), tgu_send (matn, rasm, video — bir nechta fayl albom bo'lib, katta videolar ham), tgu_download (chatdan media yuklab olish); Telegram oynasi ochilmaydi, ekran ishlatilmaydi
+- Kulgili montaj — video_fun: hazil yozuvlari emoji bilan (sakrab tushadi), multik qahramonining reaksiyasi doirachada, «multfilmga aylanish» effekti, «Biz / Multikdagi biz» ekran bo'linishi, kino chiziqlari, zoom, titrash, muzlash, tezlashtirish, orqaga, stikerlar, treyler kirishi va titrlar
+- audio_sfx — mualliflik huquqisiz multfilm tovushlari (boing, whoosh, pop, dun-dun, scratch, ding, tada…)
+- audio_carol — quvnoq bayram kuylari (Jingle Bells, Deck the Halls, Mountain King, We Wish You…, aralash) — o'z aranjirovkamiz
+- cartoon_library — bepul va xalq mulki bo'lgan multfilmlar (Blender: Big Buck Bunny, Caminandes; 1928–1943 klassikalari), kadrlar varag'i
+- Dasturlar ichida to'g'ridan-to'g'ri: app_csharp — CorelDRAW, Photoshop, PowerPoint, Word, Excel, Illustrator, PHOTO-PAINT, AutoCAD obyekt modeli bilan C# kod (COM, ekransiz, kompilyatsiya keshlanadi)
+- Photoshop: ps_layers (qatlamlar daraxti va xossalari), ps_text (shrift, rang, kontur, soya), ps_cutout (obyektni AI bilan ajratish, fonni olib tashlash, niqob), ps_batch (papkani partiyali ishlov, amal yoki skript), ps_preview (hujjat ko'rinishi AI'ga)
 
 <sub>© BIM Muhandis jamoasi — Keldiyor Shokir Toshtemirov, Shohruh O'tkir O'rozov</sub>
