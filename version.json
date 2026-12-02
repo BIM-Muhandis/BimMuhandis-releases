@@ -1,8 +1,8 @@
 {
-  "version": "0.99.333",
-  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.333.exe",
-  "sha256": "9d1a674ed7254d2d9ca597f97d63b2bf001b079cb81c2d66f7f9d23dc241430f",
-  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.333.zip",
-  "zip_sha256": "d30788ddb452b8b7d10856cdeda60bbe90074cbecab651292ecf2d7c5f3f2694",
-  "notes": "0.99.333: Serdechnik va peremichka — bitta tugma, Rigel va kolonna yonida."
+  "version": "0.99.334",
+  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.334.exe",
+  "sha256": "712541894ece0417568d15c16ad5e975ca9f0e6d188c04f988f9bd6bb5058d9e",
+  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.334.zip",
+  "zip_sha256": "083c1e4928bdf1487e4b792388639b4fb85ff639b6412ff5317c6cdded54604e",
+  "notes": "0.99.334: Kotlovan — qatlamlar avtomatik, yostiq pastdan; grunt/yostiq tipli (listlarda ko'rinadi); ortiqcha grunt olib tashlandi; grunt materiali."
 }
