@@ -1,8 +1,8 @@
 {
-  "version": "0.99.332",
-  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.332.exe",
-  "sha256": "a9f4853640fd5c6269f8eea7ea5cae6201f92e40d4f1b9141b96440b4d2102df",
-  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.332.zip",
-  "zip_sha256": "787e61fdd599b32c14d1bd62d40f200b15c4afdb97e62d2d2d5919ca25a843a8",
-  "notes": "0.99.332: «Fundament va kotlovan» ro'yxati Konstruksiyalar boshida; fundament armaturasi oynalari rasmli."
+  "version": "0.99.333",
+  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.333.exe",
+  "sha256": "9d1a674ed7254d2d9ca597f97d63b2bf001b079cb81c2d66f7f9d23dc241430f",
+  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.333.zip",
+  "zip_sha256": "d30788ddb452b8b7d10856cdeda60bbe90074cbecab651292ecf2d7c5f3f2694",
+  "notes": "0.99.333: Serdechnik va peremichka — bitta tugma, Rigel va kolonna yonida."
 }
