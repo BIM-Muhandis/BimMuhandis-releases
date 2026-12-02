@@ -1,8 +1,8 @@
 {
-  "version": "0.99.342",
-  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.342.exe",
-  "sha256": "7326bbdd4fd375dc0d7645e01acbaf131e6173a6a08f7993bdd3b8f9293fc08d",
-  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.342.zip",
-  "zip_sha256": "8714f042bd6bb43d32a48024b3b408323c477f32d10ab84e3b348cdc36197175",
-  "notes": "Kotlovan oynasi: plan rasmida kesim chiziqlari (sichqoncha bilan suriladi, o'ng tugma — qarash yo'nalishi); ikkala kesimga alohida belgi — bittasi yoqiq qolsa, o'sha «1-1» bo'ladi."
+  "version": "0.99.343",
+  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.343.exe",
+  "sha256": "25247b2617207677b95d31515083b44ee83f262a1f078c3d9c499265ca690f26",
+  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.343.zip",
+  "zip_sha256": "26b31fe7948cb46c85d6d9c187d86b784395ef5033fa9da8775ff0b1cfb62cf2",
+  "notes": "Kotlovan: ish zonasi tayyorlov qatlamining ustida (fundament tagi sathida) o'lchanadi. Oynada: kesim chiziqlari rasmda, sichqoncha bilan suriladi; ikkala kesimga alohida belgi — bittasi yoqiq qolsa, o'sha «1-1»."
 }
