@@ -1,10 +1,50 @@
-status: failure
-version: 
-commit: c42f0398863c42ff94acf1b3db17a3ec68334c54
+status: success
+version: 1.0.0
+commit: 0fafeb31a34c777c51e88e22890ba2c3a4399b7c
 ref: refs/heads/main
-time: 2026-12-02 06:21:58Z
+time: 2026-12-02 06:24:07Z
 
 --- errors ---
+    0 Error(s)
 
 --- tail ---
-(jurnal yo'q)
+Parsing [Languages] section, line 36
+   Reading file: C:\Program Files (x86)\Inno Setup 6\Default.isl
+   Reading file: D:\a\BimMuhandis\BimMuhandis\installer\Uzbek.isl
+Parsing [Languages] section, line 37
+   Reading file: C:\Program Files (x86)\Inno Setup 6\Languages\Russian.isl
+Parsing [Languages] section, line 38
+   Reading file: C:\Program Files (x86)\Inno Setup 6\Default.isl
+   Messages in script file
+Reading default messages from Default.isl
+Parsing [Languages] section, line 36
+   Reading file: C:\Program Files (x86)\Inno Setup 6\Default.isl
+   Reading file: D:\a\BimMuhandis\BimMuhandis\installer\Uzbek.isl
+Parsing [Languages] section, line 37
+   Reading file: C:\Program Files (x86)\Inno Setup 6\Languages\Russian.isl
+Parsing [Languages] section, line 38
+   Reading file: C:\Program Files (x86)\Inno Setup 6\Default.isl
+Parsing [LangOptions], [Messages], and [CustomMessages] sections
+   Messages in script file
+Reading [Code] section
+Parsing [Tasks] section, line 52
+Parsing [Icons] section, line 60
+Parsing [Icons] section, line 61
+Parsing [Run] section, line 65
+Parsing [Files] section, line 55
+Parsing [Files] section, line 56
+Parsing [Files] section, line 57
+Compiling [Code] section
+Creating setup files
+   Verification successful
+   Updating icons (Setup.exe)
+   Compressing: D:\a\BimMuhandis\BimMuhandis\installer\agent\..\..\build\Agent\BimMuhandisAgent.exe
+   Compressing: D:\a\BimMuhandis\BimMuhandis\installer\agent\..\..\build\Agent\BimMuhandisAgent.exe.config
+   Compressing Setup program executable
+   Updating version info (Setup.exe)
+   Updating manifest (Setup.exe)
+
+
+Successful compile (1.453 sec). Resulting Setup program filename is:
+D:\a\BimMuhandis\BimMuhandis\dist-agent\BimMuhandisAgent-Setup-1.0.0.exe
+Tayyor: D:\a\BimMuhandis\BimMuhandis\dist-agent\BimMuhandisAgent-Setup-1.0.0.exe
