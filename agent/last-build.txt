@@ -1,15 +1,13 @@
 status: success
-version: 1.0.0
-commit: 0fafeb31a34c777c51e88e22890ba2c3a4399b7c
+version: 1.1.0
+commit: 44d9545e81fc1e48cdf60cc66d7f8005bce88c77
 ref: refs/heads/main
-time: 2026-12-02 06:24:07Z
+time: 2026-12-02 06:49:10Z
 
 --- errors ---
     0 Error(s)
 
 --- tail ---
-Parsing [Languages] section, line 36
-   Reading file: C:\Program Files (x86)\Inno Setup 6\Default.isl
    Reading file: D:\a\BimMuhandis\BimMuhandis\installer\Uzbek.isl
 Parsing [Languages] section, line 37
    Reading file: C:\Program Files (x86)\Inno Setup 6\Languages\Russian.isl
@@ -28,9 +26,11 @@ Parsing [LangOptions], [Messages], and [CustomMessages] sections
    Messages in script file
 Reading [Code] section
 Parsing [Tasks] section, line 52
-Parsing [Icons] section, line 60
-Parsing [Icons] section, line 61
-Parsing [Run] section, line 65
+Parsing [Icons] section, line 67
+Parsing [Icons] section, line 68
+Parsing [Registry] section, line 61
+Parsing [Run] section, line 72
+Parsing [UninstallRun] section, line 64
 Parsing [Files] section, line 55
 Parsing [Files] section, line 56
 Parsing [Files] section, line 57
@@ -45,6 +45,6 @@ Creating setup files
    Updating manifest (Setup.exe)
 
 
-Successful compile (1.453 sec). Resulting Setup program filename is:
-D:\a\BimMuhandis\BimMuhandis\dist-agent\BimMuhandisAgent-Setup-1.0.0.exe
-Tayyor: D:\a\BimMuhandis\BimMuhandis\dist-agent\BimMuhandisAgent-Setup-1.0.0.exe
+Successful compile (1.281 sec). Resulting Setup program filename is:
+D:\a\BimMuhandis\BimMuhandis\dist-agent\BimMuhandisAgent-Setup-1.1.0.exe
+Tayyor: D:\a\BimMuhandis\BimMuhandis\dist-agent\BimMuhandisAgent-Setup-1.1.0.exe
