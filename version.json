@@ -1,8 +1,8 @@
 {
-  "version": "0.99.338",
-  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.338.exe",
-  "sha256": "39bd2ee514551e1b1948547717ac3037c23d0716da406ca7cd0e090f44ce9d4e",
-  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.338.zip",
-  "zip_sha256": "e85dc7fae8fa6eb51b18a0762dcdcd9208f715c8a10004db1c84c49494a1f0af",
-  "notes": "Kotlovan oynasi (yaxlit plita): burchaklar raqamlanadi, har biriga otmetka kiritiladi; 1-burchakka absolyut otmetka berilsa qolganlari o'zi hisoblanadi. Plan rasmida kotlovan (brovka, otkos, tub) ko'rinadi; yaqin burchaklarning raqamlari ustma-ust tushmaydi."
+  "version": "0.99.339",
+  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.339.exe",
+  "sha256": "5a433973d5edbcdd72889e03b4497621d40b541096784020220b2bb8b2cf7252",
+  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.339.zip",
+  "zip_sha256": "8a104e19f30309e6031630ad21850210e73b1e045ef8ba1aac58d0fa0d1406c7",
+  "notes": "Kotlovan oynasi (yaxlit plita): burchaklarga otmetka qo'lda kiritiladi; rasm ostidagi «±0.000 =» katagiga nolning absolyut otmetkasi yozilsa, burchaklarning absolyut otmetkalari o'zi hisoblanadi."
 }
