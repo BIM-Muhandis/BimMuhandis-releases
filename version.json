@@ -1,8 +1,8 @@
 {
-  "version": "0.99.343",
-  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.343.exe",
-  "sha256": "25247b2617207677b95d31515083b44ee83f262a1f078c3d9c499265ca690f26",
-  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.343.zip",
-  "zip_sha256": "26b31fe7948cb46c85d6d9c187d86b784395ef5033fa9da8775ff0b1cfb62cf2",
-  "notes": "Kotlovan: ish zonasi tayyorlov qatlamining ustida (fundament tagi sathida) o'lchanadi. Oynada: kesim chiziqlari rasmda, sichqoncha bilan suriladi; ikkala kesimga alohida belgi — bittasi yoqiq qolsa, o'sha «1-1»."
+  "version": "0.99.344",
+  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.344.exe",
+  "sha256": "2242eb79dfa5c28f9650933674339bf3caefd1486ba8e41baeb428d6b7244951",
+  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.344.zip",
+  "zip_sha256": "823cc251df643c832bfcab7a2fa43630c8fa0ebaa4de2b896922827890414678",
+  "notes": "Kotlovan oynasi: burchaklarga absolyut otmetka kiritiladi, ±0.000 dan siljishi o'zi hisoblanadi; kesim rasmi kiritilgan o'lchamlarga qarab masshtabda chiziladi; kesim chiziqlari rasmda boshqariladi."
 }
