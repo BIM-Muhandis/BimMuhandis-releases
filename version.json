@@ -1,8 +1,8 @@
 {
-  "version": "0.99.337",
-  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.337.exe",
-  "sha256": "dc09ad5af13984dc2c880f75fb3df858af44ce3a447dae21328174b2f295f47d",
-  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.337.zip",
-  "zip_sha256": "cfae40b3442a9a78aa99abcc0b86d79398bf634a20643760ccd03b826e681a93",
-  "notes": "0.99.337: Kotlovan oynasi — burchaklar raqamli, har biriga otmetka (abs/nisbiy avtomatik), plan rasmi kotlovan ko'rinishida."
+  "version": "0.99.338",
+  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.338.exe",
+  "sha256": "39bd2ee514551e1b1948547717ac3037c23d0716da406ca7cd0e090f44ce9d4e",
+  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.338.zip",
+  "zip_sha256": "e85dc7fae8fa6eb51b18a0762dcdcd9208f715c8a10004db1c84c49494a1f0af",
+  "notes": "Kotlovan oynasi (yaxlit plita): burchaklar raqamlanadi, har biriga otmetka kiritiladi; 1-burchakka absolyut otmetka berilsa qolganlari o'zi hisoblanadi. Plan rasmida kotlovan (brovka, otkos, tub) ko'rinadi; yaqin burchaklarning raqamlari ustma-ust tushmaydi."
 }
