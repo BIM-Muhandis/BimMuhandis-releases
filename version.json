@@ -1,8 +1,8 @@
 {
-  "version": "0.99.339",
-  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.339.exe",
-  "sha256": "5a433973d5edbcdd72889e03b4497621d40b541096784020220b2bb8b2cf7252",
-  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.339.zip",
-  "zip_sha256": "8a104e19f30309e6031630ad21850210e73b1e045ef8ba1aac58d0fa0d1406c7",
+  "version": "0.99.340",
+  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.340.exe",
+  "sha256": "bed30b9befa433885a0bf5dfd5b3d0258b7edf322f3d1a0dbd3cdba7b442cab6",
+  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.340.zip",
+  "zip_sha256": "554a473ed41e1778a658be756235a2e2bd9f2fe3a184ec03ffd7d48e1a8e2e7b",
   "notes": "Kotlovan oynasi (yaxlit plita): burchaklarga otmetka qo'lda kiritiladi; rasm ostidagi «±0.000 =» katagiga nolning absolyut otmetkasi yozilsa, burchaklarning absolyut otmetkalari o'zi hisoblanadi."
 }
