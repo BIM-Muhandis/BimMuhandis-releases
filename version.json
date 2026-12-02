@@ -1,8 +1,8 @@
 {
-  "version": "0.99.341",
-  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.341.exe",
-  "sha256": "ba8a1c3f0201c5d4b6e7bdce9f3a5c0936c7d8ad04c8c56f55c46e7fbf48c37e",
-  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.341.zip",
-  "zip_sha256": "3cbb3c5cf07a09ffdee3d3c8b1b1669819e3ffd8684eb20b247e09554d96e24f",
-  "notes": "Kotlovan oynasi: plan rasmida 1-1 va 2-2 kesim chiziqlari ko'rinadi, sichqoncha bilan suriladi, o'ng tugma qarash yo'nalishini almashtiradi. Yaxlit plitada burchak otmetkalari va «±0.000 =» absolyut otmetkasi."
+  "version": "0.99.342",
+  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.342.exe",
+  "sha256": "7326bbdd4fd375dc0d7645e01acbaf131e6173a6a08f7993bdd3b8f9293fc08d",
+  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.342.zip",
+  "zip_sha256": "8714f042bd6bb43d32a48024b3b408323c477f32d10ab84e3b348cdc36197175",
+  "notes": "Kotlovan oynasi: plan rasmida kesim chiziqlari (sichqoncha bilan suriladi, o'ng tugma — qarash yo'nalishi); ikkala kesimga alohida belgi — bittasi yoqiq qolsa, o'sha «1-1» bo'ladi."
 }
