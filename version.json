@@ -1,8 +1,8 @@
 {
-  "version": "0.99.336",
-  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.336.exe",
-  "sha256": "e03f0b31ad4a0a2c59d31ded63f882ae73f37efdf9dd57321c075815a5654230",
-  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.336.zip",
-  "zip_sha256": "d13320977535e4c0e11ecc82597dc2a3dd0c5bafa19db2981c883711f2266d67",
-  "notes": "0.99.336: Kotlovan grunti va yostig'i — tipdagi «Материал» orqali material almashadi."
+  "version": "0.99.337",
+  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.337.exe",
+  "sha256": "dc09ad5af13984dc2c880f75fb3df858af44ce3a447dae21328174b2f295f47d",
+  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.337.zip",
+  "zip_sha256": "cfae40b3442a9a78aa99abcc0b86d79398bf634a20643760ccd03b826e681a93",
+  "notes": "0.99.337: Kotlovan oynasi — burchaklar raqamli, har biriga otmetka (abs/nisbiy avtomatik), plan rasmi kotlovan ko'rinishida."
 }
