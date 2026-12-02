@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0",
+  "url": "https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/agent-v1.0.0/BimMuhandisAgent-Setup-1.0.0.exe",
+  "sha256": "d0af92aea091927c535833c03f4bed2ab15b1405bf9637b1308a153a0d99e531",
+  "notes": "BIM Muhandis Agent — alohida AI agent: o'z API kalitingiz (Claude, Gemini, DeepSeek) bilan Revit, AutoCAD, LIRA va boshqa dasturlarni BIM Muhandis MCP orqali boshqaradi; fayl biriktirish, suhbatni saqlash, avtomatik yangilanish"
+}
