@@ -1,8 +1,8 @@
 {
-  "version": "0.99.345",
-  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.345.exe",
-  "sha256": "2e5d9096453a602420f0932e0ab5f88151ad0d7c67d631b80c8d8b30f5a67470",
-  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.345.zip",
-  "zip_sha256": "4e0bf4d4cd7f1ad721865d0ae16f6f4de63613c642efbf2d1049387839f3d0fc",
-  "notes": "Kotlovan plani: o'qlar 2D va chizma chetigacha; obrezka brovka bo'yicha, «Граница откоса» shtrixlari; kesim belgisi o'rtasiz (shtrix + strelka + raqam). Oynada: burchaklarga absolyut otmetka, kesim rasmi masshtabda."
+  "version": "0.99.346",
+  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.346.exe",
+  "sha256": "2f711c9082f2a0c8ef3962029be5b4504faa29c8af6dfefa5c6f22d59742ef5c",
+  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.346.zip",
+  "zip_sha256": "f703a0df2421340bd7767141d0ed543c3990b4fb6298584c42a3721ed5dcc5f5",
+  "notes": "Kotlovan plani: obrezka brovka bo'yicha (chegarasi ko'rsatilmaydi), otkos chegarasi tayyor «Последовательность компонентов» bilan, o'qlar 2D; Revitning asl kesim chizig'i qoladi."
 }
