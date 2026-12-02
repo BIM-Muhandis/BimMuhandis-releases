@@ -1,8 +1,8 @@
 {
-  "version": "0.99.344",
-  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.344.exe",
-  "sha256": "2242eb79dfa5c28f9650933674339bf3caefd1486ba8e41baeb428d6b7244951",
-  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.344.zip",
-  "zip_sha256": "823cc251df643c832bfcab7a2fa43630c8fa0ebaa4de2b896922827890414678",
-  "notes": "Kotlovan oynasi: burchaklarga absolyut otmetka kiritiladi, ±0.000 dan siljishi o'zi hisoblanadi; kesim rasmi kiritilgan o'lchamlarga qarab masshtabda chiziladi; kesim chiziqlari rasmda boshqariladi."
+  "version": "0.99.345",
+  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.345.exe",
+  "sha256": "2e5d9096453a602420f0932e0ab5f88151ad0d7c67d631b80c8d8b30f5a67470",
+  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.345.zip",
+  "zip_sha256": "4e0bf4d4cd7f1ad721865d0ae16f6f4de63613c642efbf2d1049387839f3d0fc",
+  "notes": "Kotlovan plani: o'qlar 2D va chizma chetigacha; obrezka brovka bo'yicha, «Граница откоса» shtrixlari; kesim belgisi o'rtasiz (shtrix + strelka + raqam). Oynada: burchaklarga absolyut otmetka, kesim rasmi masshtabda."
 }
