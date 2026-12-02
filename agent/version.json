@@ -1,6 +1,6 @@
 {
-  "version": "1.1.0",
-  "url": "https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/agent-v1.1.0/BimMuhandisAgent-Setup-1.1.0.exe",
-  "sha256": "44a6228ba24278dfcd9d3513a8191f0640dd2f5a045d9ca07e00cef93e90dc22",
-  "notes": "Claude Fable 5.2 modeli; «Kuch» (effort) tanlovi — Sukutdan Maksimalgacha; javob yozilayotgan paytda ko'rinadi; agent ishlayotganda ham xabar yozish mumkin — keyingi qadamda unga yetkaziladi; firma bilimlar bazasi (armatura, rigel, kolonna, plita, devor, kladka, poydevor, listlar, spetsifikatsiya qoidalari) har suhbatga qo'shiladi; uzun suhbat avtomatik xulosaga aylanadi; 200 qadamgacha mustaqil ishlaydi; Windows bilan birga ekranga chiqmasdan (treyda) ishga tushadi, oyna yopilsa treyga yashirinadi"
+  "version": "1.2.0",
+  "url": "https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/agent-v1.2.0/BimMuhandisAgent-Setup-1.2.0.exe",
+  "sha256": "3f047430c116f1d8076e6fd816899450c637480377ada8c2e7e2ba3a4862293c",
+  "notes": "GitHub sahifasida agent bo'limi va yuklab olish tugmasi; tungi mavzuda tugmalar va maydonlar ham qorong'i; har bir AI javobini bir bosishda nusxalash (⧉)"
 }
