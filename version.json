@@ -1,8 +1,8 @@
 {
-  "version": "0.99.330",
-  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.330.exe",
-  "sha256": "23c8e6c2f5012c1e36ef2ebbd65b5709a433faaeae308d33cc1645982e37c014",
-  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.330.zip",
-  "zip_sha256": "eb8edffe0d24c1f7cc124c374553318732cea3222ebbffded1c41d9200848f9b",
-  "notes": "0.99.330: «Test» endi «Sevimlilar» bo'limida avtomatik chiqadi."
+  "version": "0.99.331",
+  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.331.exe",
+  "sha256": "1faacd28df89c7c30f13daffa3c8aef5b86c01ee928c5aa493ecd30888c033bd",
+  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.331.zip",
+  "zip_sha256": "a64d4e56cd4fcb5fc1414d0c618a02981d69d3ae4f9b544e770942e8911ce3d6",
+  "notes": "0.99.331: «Fundamentlar» bo'limi — fundament armaturasi (alohida, stakanli, lentali), kotlovan, plita."
 }
