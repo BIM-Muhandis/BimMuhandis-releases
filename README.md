@@ -32,6 +32,28 @@
   <a href="https://youtube.com/@bimmuhandis1">▶️ YouTube</a>
 </p>
 
+<!--AGENT-->
+<h2 align="center">🤖 BIM Muhandis Agent</h2>
+
+<p align="center">
+  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/agent-v1.2.0/BimMuhandisAgent-Setup-1.2.0.exe"><img src="https://img.shields.io/badge/Yuklab%20olish-Agent%201.2.0-1565C0?style=for-the-badge&logo=github" alt="Agent yuklab olish"></a>
+</p>
+
+<p align="center"><b>Alohida AI agent dasturi</b> — o'z API kalitingiz bilan (Claude, Gemini, DeepSeek) Revit, AutoCAD, LIRA-SAPR, Word/Excel va boshqa dasturlarni BIM Muhandis MCP orqali boshqaradi.<br>
+<sub>Отдельная программа-агент: со своим API-ключом (Claude, Gemini, DeepSeek) управляет Revit, AutoCAD, ЛИРА-САПР и другими программами через BIM Muhandis MCP.</sub></p>
+
+| Agent | |
+|---|:-:|
+| Claude Fable 5.2 · Opus 5.5 · Sonnet · Haiku, Gemini, DeepSeek — har kim o'z kaliti bilan | ✅ |
+| ⚡ Kuch (effort) — Sukutdan Maksimalgacha · 200 qadamgacha o'zi ishlaydi | ✅ |
+| Javob yozilayotgan paytda ko'rinadi · ish davomida yangi xabar yozish mumkin | ✅ |
+| Firma bilimlar bazasi (КЖ qoidalari: armatura, rigel, kolonna, plita, devor, listlar, ВРС) | ✅ |
+| Fayl biriktirish — rasm, PDF, Word, Excel, PowerPoint, DWG · suhbatni saqlash | ✅ |
+| Windows bilan birga treyda ishga tushadi · avtomatik yangilanish · O'zbek / Русский / English | ✅ |
+
+<p align="center"><sub>O'rnatish: <b>BimMuhandisAgent-Setup-1.2.0.exe</b> → BIM Muhandis MCP ham o'rnatilgan bo'lsin → agentda 🔑 tugmasi bilan API kalitni kiriting. · <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/tag/agent-v1.2.0">Nima yangi</a></sub></p>
+<!--/AGENT-->
+
 | Imkoniyat | |
 |---|:-:|
 | Revit 2022–2027 — modellashtirish, armatura, rasmiylashtirish (350+ tool) | ✅ |
