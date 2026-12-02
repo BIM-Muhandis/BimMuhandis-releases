@@ -1,8 +1,8 @@
 {
-  "version": "0.99.329",
-  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.329.exe",
-  "sha256": "1a70b18ec1aa9e1c7548ae32ebe4a914bd82fc4f2ae9db4a17183b90a0f3cdd8",
-  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.329.zip",
-  "zip_sha256": "0722b4c29dac3b12b526fe7da1135c31160335834a3645acb226d728d5070222",
-  "notes": "0.99.329: Plagin kodi himoyalandi (obfuskatsiya) — ishlashga ta'sirsiz. Yangi «Test» bo'limi, internetsiz litsenziya va NORMA tuzatishlari (0.99.328) ham shu yangilanishda."
+  "version": "0.99.330",
+  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.330.exe",
+  "sha256": "23c8e6c2f5012c1e36ef2ebbd65b5709a433faaeae308d33cc1645982e37c014",
+  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.330.zip",
+  "zip_sha256": "eb8edffe0d24c1f7cc124c374553318732cea3222ebbffded1c41d9200848f9b",
+  "notes": "0.99.330: «Test» endi «Sevimlilar» bo'limida avtomatik chiqadi."
 }
