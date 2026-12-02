@@ -1,8 +1,8 @@
 {
-  "version": "0.99.335",
-  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.335.exe",
-  "sha256": "cc9d4dd76e6e47ff04d1cbabc79e6bd3965e973dfbc0971aa58c6c1fb766412d",
-  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.335.zip",
-  "zip_sha256": "13f7580071169c97af1ec784348ce2588a51667be79f9fc1b31941ae7bebff99",
-  "notes": "0.99.335: Kotlovan oynasi — fundament konturi rasmda, tur va birlashtirish masofasi avtomatik."
+  "version": "0.99.336",
+  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.336.exe",
+  "sha256": "e03f0b31ad4a0a2c59d31ded63f882ae73f37efdf9dd57321c075815a5654230",
+  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.336.zip",
+  "zip_sha256": "d13320977535e4c0e11ecc82597dc2a3dd0c5bafa19db2981c883711f2266d67",
+  "notes": "0.99.336: Kotlovan grunti va yostig'i — tipdagi «Материал» orqali material almashadi."
 }
