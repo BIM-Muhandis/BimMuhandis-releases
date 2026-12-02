@@ -1,8 +1,8 @@
 {
-  "version": "0.99.327",
-  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.327.exe",
-  "sha256": "aae47dde40c1e58fde433457ec5a7406d26fe9e971dc84fa358fccdf6b821df6",
-  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.327.zip",
-  "zip_sha256": "fad53533180d065ad7e1cb7b7e2d75aff4cc5e012a8ee3f73952258a499af1b0",
+  "version": "0.99.328",
+  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.328.exe",
+  "sha256": "f96e221426102328287ea691c6890a953305e5e978a6c6d2eaa0aee87b22f660",
+  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.328.zip",
+  "zip_sha256": "d99ce1ef266f988f36120f4614eac9d122f503cdbbbca132f6dbd8a271834b48",
   "notes": "0.99.326: Kolonna — «tepadan» masofa ustidagi eng yuqori elementdan (rigel ustidagi plita) o'lchanadi."
 }
