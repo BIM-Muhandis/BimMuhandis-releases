@@ -1,8 +1,8 @@
 status: success
-version: 1.2.1
-commit: 4dd9ac0425ebb474c1594d6edc92076867666b1e
+version: 1.2.2
+commit: 02f3d616a8c7f78549cce13a84d4ce47a6e1e537
 ref: refs/heads/main
-time: 2026-12-03 04:31:30Z
+time: 2026-12-03 13:53:27Z
 
 --- errors ---
     0 Error(s)
@@ -45,6 +45,6 @@ Creating setup files
    Updating manifest (Setup.exe)
 
 
-Successful compile (1.750 sec). Resulting Setup program filename is:
-D:\a\BimMuhandis\BimMuhandis\dist-agent\BimMuhandisAgent-Setup-1.2.1.exe
-Tayyor: D:\a\BimMuhandis\BimMuhandis\dist-agent\BimMuhandisAgent-Setup-1.2.1.exe
+Successful compile (1.828 sec). Resulting Setup program filename is:
+D:\a\BimMuhandis\BimMuhandis\dist-agent\BimMuhandisAgent-Setup-1.2.2.exe
+Tayyor: D:\a\BimMuhandis\BimMuhandis\dist-agent\BimMuhandisAgent-Setup-1.2.2.exe + D:\a\BimMuhandis\BimMuhandis\dist-agent\BIM_Muhandis_Agent_v1.2.2.zip
