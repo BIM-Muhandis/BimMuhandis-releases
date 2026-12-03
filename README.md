@@ -10,13 +10,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.21.3/BIM_Muhandis_MCP_v1.21.3.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.21.3-2E7D32?style=for-the-badge&logo=github" alt="ZIP yuklab olish"></a>
+  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.21.4/BIM_Muhandis_MCP_v1.21.4.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.21.4-2E7D32?style=for-the-badge&logo=github" alt="ZIP yuklab olish"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/stargazers"><img src="https://img.shields.io/github/stars/BIM-Muhandis/BimMuhandis-releases?style=social" alt="GitHub stars"></a>
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FBIM-Muhandis%2FBimMuhandis-releases%2Fmain%2Fmcp%2Fstats.json&query=%24.downloads&label=yuklab%20olingan&color=2E7D32" alt="yuklab olingan">
-  <img src="https://img.shields.io/badge/versiya-1.21.3-1F3A5F" alt="versiya">
+  <img src="https://img.shields.io/badge/versiya-1.21.4-1F3A5F" alt="versiya">
   <img src="https://img.shields.io/badge/tool'lar-650%2B-2E7D32" alt="tool'lar">
   <img src="https://img.shields.io/badge/2022–2027-0277BD" alt="2022–2027">
   <img src="https://img.shields.io/badge/Windows-x64-555" alt="Windows">
@@ -98,19 +98,14 @@ Grok, Meta Muse, ChatGPT (veb), Perplexity: MCP oynasi → «AI ilovalar» → *
 **O'chirish:** ZIP'dagi **`BIM Muhandis MCP - O'chirish.exe`** ni ikki marta bosing → «O'chirish». Hammasi o'chadi, BIM Muhandis plaginiga tegilmaydi.  
 <sub>Yangilanish avtomatik: MCP oynasida «Yangilash» → «Yuklanmoqda…» → Revit va Claude'ni qayta oching.</sub>
 
-## Oxirgi versiya — 1.21.3 (03.12.2026)
+## Oxirgi versiya — 1.21.4 (03.12.2026)
 
 BIM Muhandis MCP — AI ilovalar (Claude, ChatGPT, Gemini, Microsoft Copilot, Grok, Kimi, Qwen, Meta Muse, DeepSeek, Perplexity, Cursor, Windsurf, LM Studio, Cline) uchun Revit, AutoCAD / Civil 3D, Navisworks, Tekla Structures, SketchUp, LIRA-SAPR, SCAD Office, SAP2000 / ETABS, Robot, SOLIDWORKS, Photoshop, CorelDRAW 2022–2027 va Word / Excel / PowerPoint ulagichi.
 
 O'rnatish: ZIP'ni chiqarib oling → «BIM Muhandis MCP - O'rnatish.exe» → Claude va Revit'ni qayta oching. AI ilovalar o'zi ulanadi. To'liq o'chirish: «BIM Muhandis MCP - O'chirish.exe».
 
-- Dunyo yangiliklari — dvr_subtitles qc: subtitr sifatini tekshirish (juda qisqa/uzun kartochka, o'qish tezligi CPS, qator uzunligi va soni, ustma-ust, kichik oraliq, so'z boshiga kadr)
-- dvr_markers: davomiylikdan tashqaridagi markerlar aniqlanadi (out_of_range, absolyut kadr xatosi), check, qo'shishda ogohlantirish, delete out_of_range
-- tg_bot_profile — bot nomi, tavsifi, buyruqlar menyusi va @BotFather'siz sozlamalar (Bot API 10.5 setMySettings: maxfiylik rejimi, topiclar, inline, callback rejimi)
-- Instagram Graph API v21.0 → v25.0 (v21.0 2027-01-21 da o'chadi; saqlangan ulanish o'zi yangilanadi)
-- ig_discovery — boshqa professional akkaunt tahlili (obunachilar, oxirgi postlar, engagement %)
-- ig_media source=tagged — sizni belgilagan postlar
-- ig_publish alt_text/alt_texts (muqobil matn) va collaborators (hammualliflik taklifi)
-- img_carousel — keng rasmni choksiz Instagram karusel slaydlariga bo'lish (4:5, 1:1, 3:4; slayd raqami)
+- Yakuniy jonli sinov tuzatishlari — Photoshop: hujjat ochilgach hamma ps_* «dialog oyna ochiq» deb to'xtab qolardi (oyna sarlavhasidagi hujjat nomi dialog deb olinardi) — endi faqat haqiqiy modal oyna (asosiy oyna bloklangan) dialog hisoblanadi
+- img_*: fayl inputs o'rniga path / file / folder deb berilsa ham qabul qilinadi, natija papkasi output_dir / output ham bo'ladi, papkadagi rasmlar tabiiy tartibda
+- dvr_project list: ro'yxatga ortiqcha son tushmaydi
 
 <sub>© BIM Muhandis jamoasi — Keldiyor Shokir Toshtemirov, Shohruh O'tkir O'rozov</sub>
