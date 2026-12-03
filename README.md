@@ -10,13 +10,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.21.0/BIM_Muhandis_MCP_v1.21.0.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.21.0-2E7D32?style=for-the-badge&logo=github" alt="ZIP yuklab olish"></a>
+  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.21.1/BIM_Muhandis_MCP_v1.21.1.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.21.1-2E7D32?style=for-the-badge&logo=github" alt="ZIP yuklab olish"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/stargazers"><img src="https://img.shields.io/github/stars/BIM-Muhandis/BimMuhandis-releases?style=social" alt="GitHub stars"></a>
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FBIM-Muhandis%2FBimMuhandis-releases%2Fmain%2Fmcp%2Fstats.json&query=%24.downloads&label=yuklab%20olingan&color=2E7D32" alt="yuklab olingan">
-  <img src="https://img.shields.io/badge/versiya-1.21.0-1F3A5F" alt="versiya">
+  <img src="https://img.shields.io/badge/versiya-1.21.1-1F3A5F" alt="versiya">
   <img src="https://img.shields.io/badge/tool'lar-650%2B-2E7D32" alt="tool'lar">
   <img src="https://img.shields.io/badge/2022–2027-0277BD" alt="2022–2027">
   <img src="https://img.shields.io/badge/Windows-x64-555" alt="Windows">
@@ -98,17 +98,15 @@ Grok, Meta Muse, ChatGPT (veb), Perplexity: MCP oynasi → «AI ilovalar» → *
 **O'chirish:** ZIP'dagi **`BIM Muhandis MCP - O'chirish.exe`** ni ikki marta bosing → «O'chirish». Hammasi o'chadi, BIM Muhandis plaginiga tegilmaydi.  
 <sub>Yangilanish avtomatik: MCP oynasida «Yangilash» → «Yuklanmoqda…» → Revit va Claude'ni qayta oching.</sub>
 
-## Oxirgi versiya — 1.21.0 (03.12.2026)
+## Oxirgi versiya — 1.21.1 (03.12.2026)
 
 BIM Muhandis MCP — AI ilovalar (Claude, ChatGPT, Gemini, Microsoft Copilot, Grok, Kimi, Qwen, Meta Muse, DeepSeek, Perplexity, Cursor, Windsurf, LM Studio, Cline) uchun Revit, AutoCAD / Civil 3D, Navisworks, Tekla Structures, SketchUp, LIRA-SAPR, SCAD Office, SAP2000 / ETABS, Robot, SOLIDWORKS, Photoshop, CorelDRAW 2022–2027 va Word / Excel / PowerPoint ulagichi.
 
 O'rnatish: ZIP'ni chiqarib oling → «BIM Muhandis MCP - O'rnatish.exe» → Claude va Revit'ni qayta oching. AI ilovalar o'zi ulanadi. To'liq o'chirish: «BIM Muhandis MCP - O'chirish.exe».
 
-- DaVinci Resolve to'liq fonda — 19 ta yangi dvr_* tool (Resolve 20 skript API'sining deyarli hammasi): dvr_state, bin va kliplar, treklar, timeline elementlari (zoom/pan/crop/opacity, stabilizatsiya, Smart Reframe, Magic Mask, ovozni ajratish), klipni aniq joyga qo'yish, Text+ titrlar, generatorlar, markerlar va YouTube boblari, avtomatik subtitr va SRT, rang (LUT, CDL, node, versiya, guruh), galereya, Fusion, Fairlight, kadrni ko'rish (dvr_preview), tayyor retseptlar (vertikal Reels, ovoz tozalash, subtitr, sahna kesish, YouTube render)
-- Resolve paketdan tashqarida, minimallashtirilgan va fokus olmaydigan holda ochiladi; «Software Update» kabi dialoglarni aytadi; bepul versiya uchun Resolve ichidagi ko'prik (Workspace → Scripts → Utility → «BIM Muhandis AI»)
-- Photoshop: 1.20.x dagi asosiy xato tuzatildi — ps_status/ps_open/ps_export/ps_resize/ps_adjust/ps_run natija o'rniga «DialogModes.ERROR» qaytarardi (shuning uchun AI ekranni boshqarishga o'tib ketardi); Photoshop yopiq bo'lsa o'zi fonda ochiladi, har amal fokus himoyasi ostida (Photoshop oldinga chiqib olsa — siz ishlayotgan oyna qaytadi), modal oyna bo'lsa osilib qolmaydi, ps_run history — bitta Ctrl+Z
-- Ish fayllari C:\ProgramData\BimMuhandisMcp ga (Microsoft Store'dagi Claude'da AppData boshqa dasturlarga ko'rinmasdi)
-- Resolve/Photoshop ochiq bo'lsa ularning tool'lari ro'yxatda doim ko'rinadi; AI'ga qoida: bu dasturlarda ekran ishlatilmaydi
-- Photoshop: 15 ta yangi ps_* tool — ps_state (to'liq holat), ps_doc, ps_layer_ops, ps_select (obyekt/osmon/rang bo'yicha), ps_mask, ps_adjust_layer (buzmaydigan tuzatish qatlamlari), ps_filter (Camera Raw, smart sharpen, surface blur…), ps_style, ps_place (smart object, mockup), ps_template (PSD shablonni matn/rasm bilan to'ldirish, partiyali), ps_export_as (PNG/JPG/WebP, hajm chegarasi, qatlamlarni alohida), ps_history, ps_actions, ps_pixel (gistogramma — ekspozitsiya bahosi), ps_recipe (YouTube muqovasi, Instagram, karusel, watermark, sifatni oshirish, portret, web) — ko'p bosqichli amallar bitta Ctrl+Z
+- Photoshop'siz rasm dvigateli — 10 ta img_* tool (hech qanday dastur ochilmaydi, ekran band bo'lmaydi, partiyali — fayl/papka): img_info (o'lcham, EXIF, ekspozitsiya bahosi), img_resize, img_convert (JPG/PNG/WebP, hajm chegarasi KB), img_crop (nisbat bo'yicha), img_canvas (Reels/Instagram nisbati — xira fon bilan), img_rotate, img_watermark (matn/logo, plitka), img_text (konturli sarlavha, plashka), img_adjust (yorqinlik, kontrast, to'yinganlik, avto daraja, keskinlik), img_collage (kollaj/kontakt varaq)
+- ps_status/ps_state Photoshop yopiq bo'lsa uni ochmaydi (boshqa ps_* fonda o'zi ochadi)
+- Photoshop va Resolve ochilish paytida oldinga chiqib olsa — foydalanuvchi oynasi qaytariladi
+- bm_launch_app fayl bilan ochganda dastur MSIX paketidan tashqarida ishga tushadi (sozlama va loyihalari yo'qolmaydi)
 
 <sub>© BIM Muhandis jamoasi — Keldiyor Shokir Toshtemirov, Shohruh O'tkir O'rozov</sub>
