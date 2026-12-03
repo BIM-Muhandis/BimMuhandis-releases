@@ -1,6 +1,7 @@
 {
-  "version": "1.2.1",
-  "url": "https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/agent-v1.2.1/BimMuhandisAgent-Setup-1.2.1.exe",
-  "sha256": "539ed82316641642241ac2c354ee14e1ed870a75212bc2534abfc1633ded1846",
-  "notes": "Model maydoniga tasodifan noto'g'ri matn (masalan «1») yozilib qolsa, endi 404 xato bermaydi — sukutdagi model tanlanadi va bu haqda ogohlantiriladi; noto'g'ri nom sozlamaga saqlanmaydi"
+  "version": "1.2.2",
+  "url": "https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/agent-v1.2.2/BimMuhandisAgent-Setup-1.2.2.exe",
+  "sha256": "b5eeef00fca55db9df681c66f0b00e0c20cfc78d0a8d6d27e0c214a80c5e31d4",
+  "notes": "GitHub'da MCP kabi yuklab olish — bitta ZIP: ichida «BIM Muhandis Agent - O'rnatish.exe», «BIM Muhandis Agent - O'chirish.cmd» (bir bosishda o'chirish; MCP va plaginga tegilmaydi) va qo'llanma; sahifada yuklab olinganlar soni va versiya ko'rinadi",
+  "zip": "https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/agent-v1.2.2/BIM_Muhandis_Agent_v1.2.2.zip"
 }
