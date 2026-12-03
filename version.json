@@ -1,8 +1,8 @@
 {
-  "version": "0.99.346",
-  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.346.exe",
-  "sha256": "2f711c9082f2a0c8ef3962029be5b4504faa29c8af6dfefa5c6f22d59742ef5c",
-  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.346.zip",
-  "zip_sha256": "f703a0df2421340bd7767141d0ed543c3990b4fb6298584c42a3721ed5dcc5f5",
-  "notes": "Kotlovan plani: obrezka brovka bo'yicha (chegarasi ko'rsatilmaydi), otkos chegarasi tayyor «Последовательность компонентов» bilan, o'qlar 2D; Revitning asl kesim chizig'i qoladi."
+  "version": "0.99.347",
+  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.347.exe",
+  "sha256": "ac6254ec6ff37d73c54a255639719161a7adfdaf36f33c4ae1f5e86cae691151",
+  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.347.zip",
+  "zip_sha256": "77f034c3d6a6c57618a5b35ed48c46db5cbf47104c4f4070754f18e9a686ea8f",
+  "notes": "0.99.347: AI yordamchi — noto'g'ri model nomi (masalan «1») endi 404 xato bermaydi, sukutdagi model tanlanadi."
 }
