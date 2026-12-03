@@ -1,6 +1,6 @@
 {
-  "version": "1.2.0",
-  "url": "https://github.com/BIM-Muhandis/BimMuhandis-releases/raw/a/BimMuhandisAgent-Setup-1.2.0.exe",
-  "sha256": "3f047430c116f1d8076e6fd816899450c637480377ada8c2e7e2ba3a4862293c",
-  "notes": "GitHub sahifasida agent bo'limi va yuklab olish tugmasi; tungi mavzuda tugmalar va maydonlar ham qorong'i; har bir AI javobini bir bosishda nusxalash (⧉)"
+  "version": "1.2.1",
+  "url": "https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/agent-v1.2.1/BimMuhandisAgent-Setup-1.2.1.exe",
+  "sha256": "539ed82316641642241ac2c354ee14e1ed870a75212bc2534abfc1633ded1846",
+  "notes": "Model maydoniga tasodifan noto'g'ri matn (masalan «1») yozilib qolsa, endi 404 xato bermaydi — sukutdagi model tanlanadi va bu haqda ogohlantiriladi; noto'g'ri nom sozlamaga saqlanmaydi"
 }
