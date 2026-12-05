@@ -1,8 +1,8 @@
 {
-  "version": "0.99.347",
-  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.347.exe",
-  "sha256": "ac6254ec6ff37d73c54a255639719161a7adfdaf36f33c4ae1f5e86cae691151",
-  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.347.zip",
-  "zip_sha256": "77f034c3d6a6c57618a5b35ed48c46db5cbf47104c4f4070754f18e9a686ea8f",
+  "version": "0.99.348",
+  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.348.exe",
+  "sha256": "fad83299e423aea35b66b3a7fa5d05f9d7eb9e95c85ab1588025ec6dac3135a7",
+  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.348.zip",
+  "zip_sha256": "d825ee4db13fa6b0e22ab59c71c636ae36ed0e816ff7d58d99321e982f6d287c",
   "notes": "0.99.347: AI yordamchi — noto'g'ri model nomi (masalan «1») endi 404 xato bermaydi, sukutdagi model tanlanadi."
 }
