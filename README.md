@@ -10,13 +10,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.26.1/BIM_Muhandis_MCP_v1.26.1.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.26.1-2E7D32?style=for-the-badge&logo=github" alt="ZIP yuklab olish"></a>
+  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.26.2/BIM_Muhandis_MCP_v1.26.2.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.26.2-2E7D32?style=for-the-badge&logo=github" alt="ZIP yuklab olish"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/stargazers"><img src="https://img.shields.io/github/stars/BIM-Muhandis/BimMuhandis-releases?style=social" alt="GitHub stars"></a>
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FBIM-Muhandis%2FBimMuhandis-releases%2Fmain%2Fmcp%2Fstats.json&query=%24.downloads&label=yuklab%20olingan&color=2E7D32" alt="yuklab olingan">
-  <img src="https://img.shields.io/badge/versiya-1.26.1-1F3A5F" alt="versiya">
+  <img src="https://img.shields.io/badge/versiya-1.26.2-1F3A5F" alt="versiya">
   <img src="https://img.shields.io/badge/tool'lar-2152-2E7D32" alt="tool'lar">
   <img src="https://img.shields.io/badge/2022–2027-0277BD" alt="2022–2027">
   <img src="https://img.shields.io/badge/Windows-x64-555" alt="Windows">
@@ -110,29 +110,14 @@ Grok, Meta Muse, ChatGPT (veb), Perplexity: MCP oynasi → «AI ilovalar» → *
 **O'chirish:** ZIP'dagi **`BIM Muhandis MCP - O'chirish.exe`** ni ikki marta bosing → «O'chirish». Hammasi o'chadi, BIM Muhandis plaginiga tegilmaydi.  
 <sub>Yangilanish avtomatik: MCP oynasida «Yangilash» → «Yuklanmoqda…» → Revit va Claude'ni qayta oching.</sub>
 
-## Oxirgi versiya — 1.26.1 (05.12.2026)
+## Oxirgi versiya — 1.26.2 (05.12.2026)
 
 BIM Muhandis MCP — AI ilovalar (Claude, ChatGPT, Gemini, Microsoft Copilot, Grok, Kimi, Qwen, Meta Muse, DeepSeek, Perplexity, Cursor, Windsurf, LM Studio, Cline) uchun Revit, AutoCAD / Civil 3D, Navisworks, Tekla Structures, SketchUp, LIRA-SAPR, SCAD Office, SAP2000 / ETABS, Robot, SOLIDWORKS, Photoshop, CorelDRAW 2022–2027 va Word / Excel / PowerPoint ulagichi.
 
 O'rnatish: ZIP'ni chiqarib oling → «BIM Muhandis MCP - O'rnatish.exe» → Claude va Revit'ni qayta oching. AI ilovalar o'zi ulanadi. To'liq o'chirish: «BIM Muhandis MCP - O'chirish.exe».
 
-- Barqaror reliz — 1.23–1.26 beta'dagi hamma yangiliklar (jami ~2200 amal)
-- Tejamkor rejim: AI ilovaga faqat ochiq dasturlarning asosiy hub tool'lari boradi (~31 ming → 1–7 ming token), qolgan amallar bm_find_action → bm_run_action orqali
-- «Ulash» bir bosishda: Claude, ChatGPT/Codex, Copilot, Cursor, Windsurf, LM Studio, VS Code — sozlaydi va AI ilovani o'zi qayta ochadi
-- LIRA-SAPR ↔ Revit 1:1: lira_edit (bikrlik, material, yuklar, РСУ/РСН), lira_rasxod (tayyor armatura va po'lat sarfi Excel), lira_revit (eksport, natijalar, Revit'da haqiqiy armatura)
-- Konstruksiya dasturlari fonda, rasmiy API orqali: SCAD, SAP2000/ETABS, Robot, midas Civil/Gen, Мономах; BM-Struct almashinuv formati
-- Revit: 9 ta hub (~520 amal bitta chaqiruvda), oilalar muharriri, smeta, o'z buyruqlaringizni saqlash
-- Tekla: 7 ta hub va tekla_batch (bitta Ctrl+Z)
-- AutoCAD: 15 ta hub, Civil 3D hub'lari; BricsCAD, ZWCAD, GstarCAD, nanoCAD, AutoCAD LT; СПДС
-- Genplan: acad_genplan (GeoniCS / Model Studio CS bilan ham) va CAD'siz gp_* — TIN, gorizontallar, kartogramma, ТЭП, razbivka
-- Autodesk InfraWorks (iw_*)
-- ABC-Смета (abc_*): ВОР Excel, АРПС import fayli, model↔smeta tekshiruvi
-- Adobe Acrobat Pro (acro_*): fonda PDF tahrirlash, muhr, varaq raqami, varaqlar to'plami, reviziyalar farqi
-- Arxitektura: 3ds Max (V-Ray, Corona), ArchiCAD, Rhino + Grasshopper, Blender, SketchUp LayOut, Renga, KOMPAS-3D
-- Vizualizatsiya: Twinmotion, Enscape, Lumion, D5, Unreal Engine (MP4 render), renderlardan video
-- Grafika: Illustrator, InDesign, Corel PHOTO-PAINT, AI render
-- SOLIDWORKS: 11 ta hub, Simulation, PDM
-- Google Earth Pro, onlayn radio
-- «Foydali saytlar»: dasturlar bo'yicha yig'iladigan guruhlar, tekin va oson yuklab olinadigan havolalar
+- Revit lentasi soddalashtirildi — «BIM Muhandis MCP» panelidan «Mening buyruqlarim» tugmasi olib tashlandi; panelda BIM Muhandis, MCP: ON, Jurnal va Bildirishnoma qoldi
+- saqlangan buyruqlar o'chmaydi — AI ularni rvt_my_command_run bilan chaqiradi
+- 1.26.1 barqaror relizidagi hamma imkoniyatlar saqlanadi
 
 <sub>© BIM Muhandis jamoasi — Keldiyor Shokir Toshtemirov, Shohruh O'tkir O'rozov</sub>
