@@ -1,20 +1,26 @@
 # BIM Muhandis MCP — oxirgi versiya
 
-## 1.22.0 (03.12.2026)
+## 1.26.1 (05.12.2026)
 
 BIM Muhandis MCP — AI ilovalar (Claude, ChatGPT, Gemini, Microsoft Copilot, Grok, Kimi, Qwen, Meta Muse, DeepSeek, Perplexity, Cursor, Windsurf, LM Studio, Cline) uchun Revit, AutoCAD / Civil 3D, Navisworks, Tekla Structures, SketchUp, LIRA-SAPR, SCAD Office, SAP2000 / ETABS, Robot, SOLIDWORKS, Photoshop, CorelDRAW 2022–2027 va Word / Excel / PowerPoint ulagichi.
 
 O'rnatish: ZIP'ni chiqarib oling → «BIM Muhandis MCP - O'rnatish.exe» → Claude va Revit'ni qayta oching. AI ilovalar o'zi ulanadi. To'liq o'chirish: «BIM Muhandis MCP - O'chirish.exe».
 
-- Katta kengaytirish (~330 ta yangi tool, jami ~1420) va ekransiz ish — DaVinci Resolve, Photoshop, Telegram, Instagram, YouTube oynalarida sichqoncha/klaviatura (pc_*) endi ishlatilmaydi, hammasi o'z tool'lari bilan fonda
-- Revit +80: MEP (tizimlar, quvur/havo yo'li, ochiq ulanishlar), workset, bog'langan fayllar, xona va maydonlar, oila/tur auditi, materiallar, filtr va grafika, reviziyalar; reload_link xatosi tuzatildi
-- LIRA-SAPR +10: versiyalarni aniqlash (2022 — fayl orqali, 2024+ — COM), tahrirdan oldin ko'rsatish va tasdiq tokeni, zaxira/tiklash, natijalarni birliklar bilan o'qish, tekshiruvlar (drift, siljish, egilish, asos kesuvchi kuchi, modal massa, kolonna μ 1–4%), KMK 2.01.07-96 bo'yicha РСН/РСУ, jadvaldan model, Word hisobot
-- AutoCAD +11: o'zgarish tokeni va dry_run barcha yozuvchi tool'larda, chop etish ko'rinishi, listlar PDF paketi, ISO/ГОСТ o'lcham uslublari, chizma sifati bahosi, eksport ustidan yozmaydi
-- Civil 3D +46: sirtlar va hajmlar, trassa, profil (K qiymati), koridor, kesimlar, quvur tarmoqlari (minimal chuqurlik), feature line, uchastkalar, COGO
-- SOLIDWORKS +24: har o'zgarishdan keyin hajm/massa tekshiruvi va xatoda orqaga qaytarish, zaxira, sessiya jurnali (C#/VBA), retsept bo'yicha detal va yig'ma, GD&T, teshik/reviziya jadvali, list metall va yoyilma DXF; MCP tugmasi yashil/qizil
-- Tekla +57: bolt, payvand, armatura va egish jadvali, komponentlar, raqamlash, fonda chizmalar (PDF/DWG), hisobot, IFC, to'qnashuv, fazalar, UDA; yozish avval ko'rsatish bilan
-- DaVinci: dvr_api (istalgan API metodi), render navbati, tayyor faylni tekshirish (LUFS, qora kadr, jimlik), offline media, timeline'larni solishtirish, xavfli amallardan oldin avtomatik zaxira
-- Photoshop: Generative Fill/Expand/Remove, AI tanlov va retush, mockup, jadvaldan kartochkalar, burchakdan cho'zish, artboard, yangi retseptlar (frequency separation, pasport, film)
-- Telegram: tg_find + tg_call (Bot API'ning barcha metodlari), albom, so'rovnoma, tezlik chegarasi; shaxsiy akkaunt ekransiz — tarix, qidiruv, uzatish, rejalashtirish
-- Instagram: DM, eslatmalar, story statistikasi; Threads (yangi); YouTube: subtitrlar, izoh moderatsiyasi, kvota hisobi, uzilgan yuklashni davom ettirish
-- Word/Excel/PowerPoint +57: Pivot, diagramma, shartli format, Power Query, diapazon rasmi; tuzatishlarni kuzatish, izohlar, mundarija, mail merge, formatli qidirish; slayd tekshiruvi, animatsiya, eslatmalar
+- Barqaror reliz — 1.23–1.26 beta'dagi hamma yangiliklar (jami ~2200 amal)
+- Tejamkor rejim: AI ilovaga faqat ochiq dasturlarning asosiy hub tool'lari boradi (~31 ming → 1–7 ming token), qolgan amallar bm_find_action → bm_run_action orqali
+- «Ulash» bir bosishda: Claude, ChatGPT/Codex, Copilot, Cursor, Windsurf, LM Studio, VS Code — sozlaydi va AI ilovani o'zi qayta ochadi
+- LIRA-SAPR ↔ Revit 1:1: lira_edit (bikrlik, material, yuklar, РСУ/РСН), lira_rasxod (tayyor armatura va po'lat sarfi Excel), lira_revit (eksport, natijalar, Revit'da haqiqiy armatura)
+- Konstruksiya dasturlari fonda, rasmiy API orqali: SCAD, SAP2000/ETABS, Robot, midas Civil/Gen, Мономах; BM-Struct almashinuv formati
+- Revit: 9 ta hub (~520 amal bitta chaqiruvda), oilalar muharriri, smeta, o'z buyruqlaringizni saqlash
+- Tekla: 7 ta hub va tekla_batch (bitta Ctrl+Z)
+- AutoCAD: 15 ta hub, Civil 3D hub'lari; BricsCAD, ZWCAD, GstarCAD, nanoCAD, AutoCAD LT; СПДС
+- Genplan: acad_genplan (GeoniCS / Model Studio CS bilan ham) va CAD'siz gp_* — TIN, gorizontallar, kartogramma, ТЭП, razbivka
+- Autodesk InfraWorks (iw_*)
+- ABC-Смета (abc_*): ВОР Excel, АРПС import fayli, model↔smeta tekshiruvi
+- Adobe Acrobat Pro (acro_*): fonda PDF tahrirlash, muhr, varaq raqami, varaqlar to'plami, reviziyalar farqi
+- Arxitektura: 3ds Max (V-Ray, Corona), ArchiCAD, Rhino + Grasshopper, Blender, SketchUp LayOut, Renga, KOMPAS-3D
+- Vizualizatsiya: Twinmotion, Enscape, Lumion, D5, Unreal Engine (MP4 render), renderlardan video
+- Grafika: Illustrator, InDesign, Corel PHOTO-PAINT, AI render
+- SOLIDWORKS: 11 ta hub, Simulation, PDM
+- Google Earth Pro, onlayn radio
+- «Foydali saytlar»: dasturlar bo'yicha yig'iladigan guruhlar, tekin va oson yuklab olinadigan havolalar
