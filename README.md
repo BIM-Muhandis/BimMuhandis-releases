@@ -10,13 +10,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.28.0/BIM_Muhandis_MCP_v1.28.0.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.28.0-2E7D32?style=for-the-badge&logo=github" alt="ZIP yuklab olish"></a>
+  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.28.1/BIM_Muhandis_MCP_v1.28.1.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.28.1-2E7D32?style=for-the-badge&logo=github" alt="ZIP yuklab olish"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/stargazers"><img src="https://img.shields.io/github/stars/BIM-Muhandis/BimMuhandis-releases?style=social" alt="GitHub stars"></a>
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FBIM-Muhandis%2FBimMuhandis-releases%2Fmain%2Fmcp%2Fstats.json&query=%24.downloads&label=yuklab%20olingan&color=2E7D32" alt="yuklab olingan">
-  <img src="https://img.shields.io/badge/versiya-1.28.0-1F3A5F" alt="versiya">
+  <img src="https://img.shields.io/badge/versiya-1.28.1-1F3A5F" alt="versiya">
   <img src="https://img.shields.io/badge/tool'lar-2156-2E7D32" alt="tool'lar">
   <img src="https://img.shields.io/badge/2022–2027-0277BD" alt="2022–2027">
   <img src="https://img.shields.io/badge/Windows-x64-555" alt="Windows">
@@ -110,21 +110,12 @@ Grok, Meta Muse, ChatGPT (veb), Perplexity: MCP oynasi → «AI ilovalar» → *
 **O'chirish:** ZIP'dagi **`BIM Muhandis MCP - O'chirish.exe`** ni ikki marta bosing → «O'chirish». Hammasi o'chadi, BIM Muhandis plaginiga tegilmaydi.  
 <sub>Yangilanish avtomatik: MCP oynasida «Yangilash» → «Yuklanmoqda…» → Revit va Claude'ni qayta oching.</sub>
 
-## Oxirgi versiya — 1.28.0 (06.12.2026)
+## Oxirgi versiya — 1.28.1 (06.12.2026)
 
 BIM Muhandis MCP — AI ilovalar (Claude, ChatGPT, Gemini, Microsoft Copilot, Grok, Kimi, Qwen, Meta Muse, DeepSeek, Perplexity, Cursor, Windsurf, LM Studio, Cline) uchun Revit, AutoCAD / Civil 3D, Navisworks, Tekla Structures, SketchUp, LIRA-SAPR, SCAD Office, SAP2000 / ETABS, Robot, SOLIDWORKS, Photoshop, CorelDRAW 2022–2027 va Word / Excel / PowerPoint ulagichi.
 
 O'rnatish: ZIP'ni chiqarib oling → «BIM Muhandis MCP - O'rnatish.exe» → Claude va Revit'ni qayta oching. AI ilovalar o'zi ulanadi. To'liq o'chirish: «BIM Muhandis MCP - O'chirish.exe».
 
-- Revit: fonda hujjat tool'lari — new_project, open_document, save_as, close_document (rvt_project hub; activate sukut true, Revit yig'ilgan bo'lsa ekran egallanmaydi)
-- create_section yo'nalishi standartga keltirildi (kesim chapdan o'ngga, pastdan yuqoriga; flip:true — eski)
-- smeta: Вр-I / Вр-II sim armatura sinfi tan olinadi (ilgari A500C ga ketardi)
-- analitik eksport: g'isht/kladka → «masonry» (B25 emas), shisha/витраж → «glass», витраж (curtain wall) panel sifatida chiqarilmaydi
-- bm_status: Tekla/Revit — dasturning O'ZI o'rnatilganini tekshiradi (soxta «o'rnatilgan» yo'q)
-- AutoCAD: blok qo'yishda qatlam berilmasa va joriy «0» bo'lsa «Bloklar» qatlamiga (firma qoidasi)
-- Civil COGO import: fayl sarlavhasidan (N,X,Y,Z,Kod) format aniqlanadi — X/Y almashmaydi, format_used qaytadi
-- Photoshop: ps_adjust guruh/tuzatish qatlamida eng yaqin piksel qatlamini tanlaydi («layer» param)
-- ps_generative Firefly natija bermasa endi ok:false (yolg'on «bajarildi» yo'q)
-- yangi ps_fonts — o'rnatilgan shriftlar ro'yxati va «check» bilan shrift borligini tekshirish
+- Muhim tuzatish — 1.28.0 da kod himoyasi vositasining (Obfuscar) yangi 3.0.1 versiyasi barcha fayllarga noto'g'ri .NET havolasini (System.Private.CoreLib 11.0) qo'shib yuborgan edi: BIM Muhandis MCP ishga tushmay qolgan, Revit/AutoCAD/Navisworks/SolidWorks ulagichlari yuklanmagan. Vosita ishonchli 2.2.50 versiyaga mahkamlandi; har bir relizda endi havolalar tekshiriladi va exe ishga tushib ko'riladi — buzilgan yig'ma chiqmaydi. 1.28.0 dagi barcha yangiliklar (hujjat tool'lari, smeta, Civil import, Photoshop) saqlanadi.
 
 <sub>© BIM Muhandis jamoasi — Keldiyor Shokir Toshtemirov, Shohruh O'tkir O'rozov</sub>
