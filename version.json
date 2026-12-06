@@ -1,8 +1,8 @@
 {
-  "version": "0.99.352",
-  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.352.exe",
-  "sha256": "2e2184c1e9916e30ea94a462c5a5e61ff263d958f3fb9f6f61c4e324e0036cef",
-  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.352.zip",
-  "zip_sha256": "fb116c55258e048cf3b57e8d40253d38d13ba4a81e2b41d49291f73f9ef8ea90",
-  "notes": "0.99.352: Himoyalangan plaginda uzellar kutubxonasi (.node) fayllari to'g'ri yuklanadi (qarmoq yo'nalishi nom bilan saqlangani uchun himoya uni buzardi)."
+  "version": "0.99.353",
+  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.353.exe",
+  "sha256": "59ca78bca76daf59bc6ac9545e2d936c05f031d20034323adf6c696504b7b026",
+  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.353.zip",
+  "zip_sha256": "4b7163c85672fbaa6d80f4311fbcf4c7668b32f9a882a6c52eaaf0a698c52eed",
+  "notes": "0.99.353: Revit 2024/2025 da kolonna va rigel armaturasi to'liq ishlaydi — plagin ichidagi oilalar (otgibli sterjen shakllari, list, muftalar) shu versiyalar formatida qo'shildi, «файл сохранен в более поздней версии» oynalari chiqmaydi. Revit 2022–2024 da tungi mavzu tuzatildi. Himoya endi har yig'ishda avtomatik tekshiriladi.\r\n0.99.352: Himoyalangan plaginda uzellar kutubxonasi (.node) fayllari to'g'ri yuklanadi (qarmoq yo'nalishi nom bilan saqlangani uchun himoya uni buzardi)."
 }
