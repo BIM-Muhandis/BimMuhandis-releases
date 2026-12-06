@@ -1,8 +1,8 @@
 {
-  "version": "0.99.351",
-  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.351.exe",
-  "sha256": "f857dc4f2839537661c8abef2f3f7e6632442e98e97f52d42c5075691b5e8f40",
-  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.351.zip",
-  "zip_sha256": "78ffd77457952d27dce9486ec092525aa8d9565960a65cc96185dc1fbeed44fa",
-  "notes": "0.99.351: Himoyalangan plaginda oyna jadvallari bo'sh ko'rinishi tuzatildi (listlar nomeratsiyasi, nusxalash, PDF, ramka, LIRA, ШНҚ tekshiruvi — barcha oynalar qatorlarni ko'rsatadi)."
+  "version": "0.99.352",
+  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.352.exe",
+  "sha256": "2e2184c1e9916e30ea94a462c5a5e61ff263d958f3fb9f6f61c4e324e0036cef",
+  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.352.zip",
+  "zip_sha256": "fb116c55258e048cf3b57e8d40253d38d13ba4a81e2b41d49291f73f9ef8ea90",
+  "notes": "0.99.352: Himoyalangan plaginda uzellar kutubxonasi (.node) fayllari to'g'ri yuklanadi (qarmoq yo'nalishi nom bilan saqlangani uchun himoya uni buzardi)."
 }
