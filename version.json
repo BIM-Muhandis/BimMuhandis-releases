@@ -1,8 +1,8 @@
 {
-  "version": "0.99.350",
-  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.350.exe",
-  "sha256": "e4316bf49fae093deff4b3b1458b1b36153c44a70bc683ca4917d28ebe61b11d",
-  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.350.zip",
-  "zip_sha256": "336024d375e78ce0c06de73ef31119f85797ed33c6a20dfe9a08bc3321b6c8ee",
-  "notes": "0.99.350: Himoyalangan plaginda oyna jadvallari bo'sh ko'rinishi tuzatildi (listlar nomeratsiyasi, nusxalash, PDF, ramka, LIRA, ШНҚ tekshiruvi — barcha oynalar qatorlarni to'liq ko'rsatadi)."
+  "version": "0.99.351",
+  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.351.exe",
+  "sha256": "f857dc4f2839537661c8abef2f3f7e6632442e98e97f52d42c5075691b5e8f40",
+  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.351.zip",
+  "zip_sha256": "78ffd77457952d27dce9486ec092525aa8d9565960a65cc96185dc1fbeed44fa",
+  "notes": "0.99.351: Himoyalangan plaginda oyna jadvallari bo'sh ko'rinishi tuzatildi (listlar nomeratsiyasi, nusxalash, PDF, ramka, LIRA, ШНҚ tekshiruvi — barcha oynalar qatorlarni ko'rsatadi)."
 }
