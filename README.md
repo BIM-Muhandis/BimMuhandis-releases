@@ -10,17 +10,17 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.27.2/BIM_Muhandis_MCP_v1.27.2.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.27.2-2E7D32?style=for-the-badge&logo=github" alt="ZIP yuklab olish"></a>
+  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.28.0/BIM_Muhandis_MCP_v1.28.0.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.28.0-2E7D32?style=for-the-badge&logo=github" alt="ZIP yuklab olish"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/stargazers"><img src="https://img.shields.io/github/stars/BIM-Muhandis/BimMuhandis-releases?style=social" alt="GitHub stars"></a>
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FBIM-Muhandis%2FBimMuhandis-releases%2Fmain%2Fmcp%2Fstats.json&query=%24.downloads&label=yuklab%20olingan&color=2E7D32" alt="yuklab olingan">
-  <img src="https://img.shields.io/badge/versiya-1.27.2-1F3A5F" alt="versiya">
-  <img src="https://img.shields.io/badge/tool'lar-2152-2E7D32" alt="tool'lar">
+  <img src="https://img.shields.io/badge/versiya-1.28.0-1F3A5F" alt="versiya">
+  <img src="https://img.shields.io/badge/tool'lar-2156-2E7D32" alt="tool'lar">
   <img src="https://img.shields.io/badge/2022–2027-0277BD" alt="2022–2027">
   <img src="https://img.shields.io/badge/Windows-x64-555" alt="Windows">
-  <img src="https://img.shields.io/badge/yangilangan-05.12.2026-6A1B9A" alt="yangilangan">
+  <img src="https://img.shields.io/badge/yangilangan-06.12.2026-6A1B9A" alt="yangilangan">
 </p>
 
 <p align="center">
@@ -64,7 +64,7 @@
 
 | Imkoniyat | |
 |---|:-:|
-| Revit 2022–2027 — modellashtirish, armatura, rasmiylashtirish, MEP, workset, bog'langan fayllar, xonalar, oilalar, filtr va grafika (479 tool) | ✅ |
+| Revit 2022–2027 — modellashtirish, armatura, rasmiylashtirish, MEP, workset, bog'langan fayllar, xonalar, oilalar, filtr va grafika (483 tool) | ✅ |
 | AutoCAD 2022–2027 — istalgan buyruq va LISP, PDF paketi, atributlar, o'lcham uslublari (ISO/ГОСТ), quruq sinov (dry-run), chizma o'zgarganini sezish | ✅ |
 | **Civil 3D** — sirt va hajmlar (kesish/to'ldirish), trassa, profil (K qiymati), koridor, kesimlar, quvur tarmoqlari, COGO nuqtalar | ✅ |
 | SketchUp 2022–2027 — jism, devor, komponent, material, sahna, Ruby | ✅ |
@@ -110,22 +110,21 @@ Grok, Meta Muse, ChatGPT (veb), Perplexity: MCP oynasi → «AI ilovalar» → *
 **O'chirish:** ZIP'dagi **`BIM Muhandis MCP - O'chirish.exe`** ni ikki marta bosing → «O'chirish». Hammasi o'chadi, BIM Muhandis plaginiga tegilmaydi.  
 <sub>Yangilanish avtomatik: MCP oynasida «Yangilash» → «Yuklanmoqda…» → Revit va Claude'ni qayta oching.</sub>
 
-## Oxirgi versiya — 1.27.2 (05.12.2026)
+## Oxirgi versiya — 1.28.0 (06.12.2026)
 
 BIM Muhandis MCP — AI ilovalar (Claude, ChatGPT, Gemini, Microsoft Copilot, Grok, Kimi, Qwen, Meta Muse, DeepSeek, Perplexity, Cursor, Windsurf, LM Studio, Cline) uchun Revit, AutoCAD / Civil 3D, Navisworks, Tekla Structures, SketchUp, LIRA-SAPR, SCAD Office, SAP2000 / ETABS, Robot, SOLIDWORKS, Photoshop, CorelDRAW 2022–2027 va Word / Excel / PowerPoint ulagichi.
 
 O'rnatish: ZIP'ni chiqarib oling → «BIM Muhandis MCP - O'rnatish.exe» → Claude va Revit'ni qayta oching. AI ilovalar o'zi ulanadi. To'liq o'chirish: «BIM Muhandis MCP - O'chirish.exe».
 
-- Barqaror reliz — 1.27.0 va 1.27.1 beta'dagi hamma o'zgarishlar, Revit 2024/2026, AutoCAD 2024, Photoshop, DaVinci Resolve va LIRA bilan birga jonli sinovdan keyin
-- Bildirishnomalar Telegram uslubida: faqat ekranning o'ng tomonida, ko'pi bilan 5 ta, ish tugagach o'zi yo'qoladi
-- AI ochgan dastur ekranni egallamaydi: bm_launch_app sukut bo'yicha fonda ochadi, fonda ochilgan DaVinci / Photoshop oynasi o'zi yig'iladi, yig'ilgan bo'sh oynalar ish stolida qolmaydi
-- AutoCAD / Civil 3D: alohida vkladka yo'q — «BIM Muhandis MCP» paneli «Надстройки», bo'lmasa «Управление», bo'lmasa «Вставка» ichida; blok qo'yishda har nuqtaga alohida atribut; mleader xatosi aniq
-- Revit: xato bo'lsa modal oyna chiqmaydi (tranzaksiya dialogsiz qaytadi, sababi javobda); boshqa oyna Revit'ni to'sib tursa 20 s da REVIT_MODAL xabari; rvt_query Claude'da yuklanadi; filtr parametri aniq nom bo'yicha; screenshot view_id
-- DaVinci Resolve: titr V1'ni kesmaydi (ustki trekka aniq vaqtga), foto-timeline ffmpeg'siz, kadr 768 px
-- Photoshop: shrift zaxirasi (font_fallback), tuzatish qatlamida niqob, guruh nomi, curves; ko'rinish rasmi faqat preview: true bo'lganda
-- sxemada yo'q parametrlar indamay tashlanmaydi (ignored_params, did_you_mean)
-- bir nechta Revit/AutoCAD: _target_changed, TARGET_BUSY
-- arzonroq ish: bm_status va bm_find_action ixcham, rasmlar kichikroq
-- LIRA COM xabari, standart brauzer (Yandex), bm_batch {tool, args}
+- Revit: fonda hujjat tool'lari — new_project, open_document, save_as, close_document (rvt_project hub; activate sukut true, Revit yig'ilgan bo'lsa ekran egallanmaydi)
+- create_section yo'nalishi standartga keltirildi (kesim chapdan o'ngga, pastdan yuqoriga; flip:true — eski)
+- smeta: Вр-I / Вр-II sim armatura sinfi tan olinadi (ilgari A500C ga ketardi)
+- analitik eksport: g'isht/kladka → «masonry» (B25 emas), shisha/витраж → «glass», витраж (curtain wall) panel sifatida chiqarilmaydi
+- bm_status: Tekla/Revit — dasturning O'ZI o'rnatilganini tekshiradi (soxta «o'rnatilgan» yo'q)
+- AutoCAD: blok qo'yishda qatlam berilmasa va joriy «0» bo'lsa «Bloklar» qatlamiga (firma qoidasi)
+- Civil COGO import: fayl sarlavhasidan (N,X,Y,Z,Kod) format aniqlanadi — X/Y almashmaydi, format_used qaytadi
+- Photoshop: ps_adjust guruh/tuzatish qatlamida eng yaqin piksel qatlamini tanlaydi («layer» param)
+- ps_generative Firefly natija bermasa endi ok:false (yolg'on «bajarildi» yo'q)
+- yangi ps_fonts — o'rnatilgan shriftlar ro'yxati va «check» bilan shrift borligini tekshirish
 
 <sub>© BIM Muhandis jamoasi — Keldiyor Shokir Toshtemirov, Shohruh O'tkir O'rozov</sub>
