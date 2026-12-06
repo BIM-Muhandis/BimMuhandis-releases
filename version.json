@@ -1,8 +1,8 @@
 {
-  "version": "0.99.348",
-  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.348.exe",
-  "sha256": "fad83299e423aea35b66b3a7fa5d05f9d7eb9e95c85ab1588025ec6dac3135a7",
-  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.348.zip",
-  "zip_sha256": "d825ee4db13fa6b0e22ab59c71c636ae36ed0e816ff7d58d99321e982f6d287c",
-  "notes": "0.99.347: AI yordamchi — noto'g'ri model nomi (masalan «1») endi 404 xato bermaydi, sukutdagi model tanlanadi."
+  "version": "0.99.349",
+  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.349.exe",
+  "sha256": "3b0f89e983f702c8460cb6c6f3442f34ad805bdfbfb6f78790d5b7e0647330d6",
+  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.349.zip",
+  "zip_sha256": "235d690fe28fa194e04242fb17a4f6f5ad1f47793a77a4efe82bdc66634b2b20",
+  "notes": "0.99.349: Revit 2022 va 2023 qo'shildi (endi Revit 2022–2027); Revit 2025–2027 da .NET bog'lanishi mustahkamlandi.\r\n0.99.347: AI yordamchi — noto'g'ri model nomi (masalan «1») endi 404 xato bermaydi, sukutdagi model tanlanadi."
 }
