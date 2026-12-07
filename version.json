@@ -1,8 +1,8 @@
 {
-  "version": "0.99.354",
-  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.354.exe",
-  "sha256": "20dcb85de759d1997558d454548b1b01ceb74dc743ccb52cbd8fbe7527866d69",
-  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.354.zip",
-  "zip_sha256": "71b786b7d874fb6db024f7236b346ea4190d3028a6aaf29a3d7c1f2a83c21411",
-  "notes": "0.99.354: «Litsenziya» bo'limi yangilandi (onlayn litsenziyaga tayyorgarlik) — Gmail va kod bilan faollashtirish, muddatning jonli orqaga sanog'i, boshqa kompyuterga ko'chirishdan oldin ogohlantirish. Litsenziya hozircha yoqilmagan: barcha buyruqlar avvalgidek ochiq.\r\n0.99.353: Revit 2024/2025 da kolonna va rigel armaturasi to'liq ishlaydi — plagin ichidagi oilalar (otgibli sterjen shakllari, list, muftalar) shu versiyalar formatida qo'shildi, «файл сохранен в более поздней версии» oynalari chiqmaydi. Revit 2022–2024 da tungi mavzu tuzatildi. Himoya endi har yig'ishda avtomatik tekshiriladi.\r\n0.99.352: Himoyalangan plaginda uzellar kutubxonasi (.node) fayllari to'g'ri yuklanadi (qarmoq yo'nalishi nom bilan saqlangani uchun himoya uni buzardi)."
+  "version": "0.99.355",
+  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.355.exe",
+  "sha256": "7fe19054a6e53dd52ab12cedca83c4a977f34e1917220a5e0e286db84bb757bd",
+  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.355.zip",
+  "zip_sha256": "368df5742de2e72c70b78c15280b99d8c78f3238b44ffff51e3e3fd7d2c47cea",
+  "notes": "0.99.355: «DWG eksport» da yangi tanlov — «Hammasi bitta DWG»: listlar ramka va shtamp bilan bitta faylning Model fazosida chapdan o'ngga turadi (AutoCAD 2022+ orqali, fonda).\r\n0.99.354: «Litsenziya» bo'limi yangilandi (onlayn litsenziyaga tayyorgarlik) — Gmail va kod bilan faollashtirish, muddatning jonli orqaga sanog'i, boshqa kompyuterga ko'chirishdan oldin ogohlantirish. Litsenziya hozircha yoqilmagan: barcha buyruqlar avvalgidek ochiq.\r\n0.99.353: Revit 2024/2025 da kolonna va rigel armaturasi to'liq ishlaydi — plagin ichidagi oilalar (otgibli sterjen shakllari, list, muftalar) shu versiyalar formatida qo'shildi, «файл сохранен в более поздней версии» oynalari chiqmaydi. Revit 2022–2024 da tungi mavzu tuzatildi. Himoya endi har yig'ishda avtomatik tekshiriladi.\r\n0.99.352: Himoyalangan plaginda uzellar kutubxonasi (.node) fayllari to'g'ri yuklanadi (qarmoq yo'nalishi nom bilan saqlangani uchun himoya uni buzardi)."
 }
