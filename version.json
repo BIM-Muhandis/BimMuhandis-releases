@@ -1,8 +1,8 @@
 {
-  "version": "0.99.353",
-  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.353.exe",
-  "sha256": "59ca78bca76daf59bc6ac9545e2d936c05f031d20034323adf6c696504b7b026",
-  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.353.zip",
-  "zip_sha256": "4b7163c85672fbaa6d80f4311fbcf4c7668b32f9a882a6c52eaaf0a698c52eed",
-  "notes": "0.99.353: Revit 2024/2025 da kolonna va rigel armaturasi to'liq ishlaydi — plagin ichidagi oilalar (otgibli sterjen shakllari, list, muftalar) shu versiyalar formatida qo'shildi, «файл сохранен в более поздней версии» oynalari chiqmaydi. Revit 2022–2024 da tungi mavzu tuzatildi. Himoya endi har yig'ishda avtomatik tekshiriladi.\r\n0.99.352: Himoyalangan plaginda uzellar kutubxonasi (.node) fayllari to'g'ri yuklanadi (qarmoq yo'nalishi nom bilan saqlangani uchun himoya uni buzardi)."
+  "version": "0.99.354",
+  "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.354.exe",
+  "sha256": "20dcb85de759d1997558d454548b1b01ceb74dc743ccb52cbd8fbe7527866d69",
+  "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.354.zip",
+  "zip_sha256": "71b786b7d874fb6db024f7236b346ea4190d3028a6aaf29a3d7c1f2a83c21411",
+  "notes": "0.99.354: «Litsenziya» bo'limi yangilandi (onlayn litsenziyaga tayyorgarlik) — Gmail va kod bilan faollashtirish, muddatning jonli orqaga sanog'i, boshqa kompyuterga ko'chirishdan oldin ogohlantirish. Litsenziya hozircha yoqilmagan: barcha buyruqlar avvalgidek ochiq.\r\n0.99.353: Revit 2024/2025 da kolonna va rigel armaturasi to'liq ishlaydi — plagin ichidagi oilalar (otgibli sterjen shakllari, list, muftalar) shu versiyalar formatida qo'shildi, «файл сохранен в более поздней версии» oynalari chiqmaydi. Revit 2022–2024 da tungi mavzu tuzatildi. Himoya endi har yig'ishda avtomatik tekshiriladi.\r\n0.99.352: Himoyalangan plaginda uzellar kutubxonasi (.node) fayllari to'g'ri yuklanadi (qarmoq yo'nalishi nom bilan saqlangani uchun himoya uni buzardi)."
 }
