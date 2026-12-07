@@ -1,6 +1,6 @@
 # BIM Muhandis MCP — oxirgi versiya
 
-## 1.29.7 (07.12.2026)
+## 1.30.1 (07.12.2026)
 
 BIM Muhandis MCP — AI ilovalar (Claude, ChatGPT, Gemini, Microsoft Copilot, Grok, Kimi, Qwen, Meta Muse, DeepSeek, Perplexity, Cursor, Windsurf, LM Studio, Cline) uchun Revit, AutoCAD / Civil 3D, Navisworks, Tekla Structures, SketchUp, LIRA-SAPR, SCAD Office, SAP2000 / ETABS, Robot, SOLIDWORKS, Photoshop, CorelDRAW 2022–2027 va Word / Excel / PowerPoint ulagichi.
 
@@ -26,3 +26,7 @@ O'rnatish: ZIP'ni chiqarib oling → «BIM Muhandis MCP - O'rnatish.exe» → Cl
 - kesim chizig'i geometriya bo'yicha, harflari ramkadan chiqsa ko'rinishlar o'zi suriladi
 - chizmada har o'lcham bir marta, kesim chizig'i o'lchamlarga tegmaydi
 - 3D chiziqli o'lcham qiymati to'g'ri (o'lcham tekisligi avtomatik)
+- truba va kabel trassasi bitta chaqiruvda (nuqtalar, burilish radiusi, flanets, uzunlik/burilishlar jadvali)
+- yig'mada komponentni bog'lanishlar bilan siljitish/aylantirish, to'qnashuv tekshiruvi va harakat tahlili (qadamlar, GIF)
+- keyin qo'shilgan kesim o'lchamlarni o'zi suradi
+- razvertka DXF qiya holatda ham
