@@ -10,14 +10,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.28.5/BIM_Muhandis_MCP_v1.28.5.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.28.5-2E7D32?style=for-the-badge&logo=github" alt="ZIP yuklab olish"></a>
+  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.28.6/BIM_Muhandis_MCP_v1.28.6.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.28.6-2E7D32?style=for-the-badge&logo=github" alt="ZIP yuklab olish"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/stargazers"><img src="https://img.shields.io/github/stars/BIM-Muhandis/BimMuhandis-releases?style=social" alt="GitHub stars"></a>
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FBIM-Muhandis%2FBimMuhandis-releases%2Fmain%2Fmcp%2Fstats.json&query=%24.downloads&label=yuklab%20olingan&color=2E7D32" alt="yuklab olingan">
-  <img src="https://img.shields.io/badge/versiya-1.28.5-1F3A5F" alt="versiya">
-  <img src="https://img.shields.io/badge/tool'lar-2156-2E7D32" alt="tool'lar">
+  <img src="https://img.shields.io/badge/versiya-1.28.6-1F3A5F" alt="versiya">
+  <img src="https://img.shields.io/badge/tool'lar-2158-2E7D32" alt="tool'lar">
   <img src="https://img.shields.io/badge/2022–2027-0277BD" alt="2022–2027">
   <img src="https://img.shields.io/badge/Windows-x64-555" alt="Windows">
   <img src="https://img.shields.io/badge/yangilangan-07.12.2026-6A1B9A" alt="yangilangan">
@@ -110,12 +110,14 @@ Grok, Meta Muse, ChatGPT (veb), Perplexity: MCP oynasi → «AI ilovalar» → *
 **O'chirish:** ZIP'dagi **`BIM Muhandis MCP - O'chirish.exe`** ni ikki marta bosing → «O'chirish». Hammasi o'chadi, BIM Muhandis plaginiga tegilmaydi.  
 <sub>Yangilanish avtomatik: MCP oynasida «Yangilash» → «Yuklanmoqda…» → Revit va Claude'ni qayta oching.</sub>
 
-## Oxirgi versiya — 1.28.5 (07.12.2026)
+## Oxirgi versiya — 1.28.6 (07.12.2026)
 
 BIM Muhandis MCP — AI ilovalar (Claude, ChatGPT, Gemini, Microsoft Copilot, Grok, Kimi, Qwen, Meta Muse, DeepSeek, Perplexity, Cursor, Windsurf, LM Studio, Cline) uchun Revit, AutoCAD / Civil 3D, Navisworks, Tekla Structures, SketchUp, LIRA-SAPR, SCAD Office, SAP2000 / ETABS, Robot, SOLIDWORKS, Photoshop, CorelDRAW 2022–2027 va Word / Excel / PowerPoint ulagichi.
 
 O'rnatish: ZIP'ni chiqarib oling → «BIM Muhandis MCP - O'rnatish.exe» → Claude va Revit'ni qayta oching. AI ilovalar o'zi ulanadi. To'liq o'chirish: «BIM Muhandis MCP - O'chirish.exe».
 
-- Sozlamalar fayli himoyalandi — bir nechta AI ilova, Revit/AutoCAD ulagichlari va plagin bir vaqtda yozganda MCP sozlamalari o'chib ketmaydi (fayl band bo'lsa yozilmaydi, yozish bir amalda almashtirish bilan, oldingi holat settings.ini.bak da).
+- YouTube — AI kontent belgisi (ai_content: «altered or synthetic content») va pullik reklama belgisi (paid_promotion) yuklash va tahrirlashda; Shorts muqovasi endi video ishlovi tugagach qo'yiladi (YouTube 2026-11 talabi); yt_update bitta maydonni o'zgartirganda rejalashtirish, embeddable va litsenziya o'chib ketmaydi
+- Instagram — ig_publish: «AI bilan yaratilgan» belgisi (ai_generated), sinov Reels (trial: manual | auto), so'rovnoma (poll, 2–4 variant, poll_extended), izohlarga savol (comment_prompt), «Paid partnership» belgisi; post matnsiz yoki belgisiz chiqib qolsa ogohlantiradi (config_issue)
+- Telegram (shaxsiy akkaunt, ekransiz) — tgu_chats o'qilmaganlar bilan (unread_only, eslatishlar, oxirgi xabar); yangi tgu_message (tahrirlash, o'chirish, qadash, reaksiya) va tgu_scheduled (rejalashtirilgan xabarlar: ro'yxat, hozir yuborish, bekor qilish).
 
 <sub>© BIM Muhandis jamoasi — Keldiyor Shokir Toshtemirov, Shohruh O'tkir O'rozov</sub>
