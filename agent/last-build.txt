@@ -1,50 +1,32 @@
-status: success
-version: 1.2.2
-commit: 2775bfe3f596f413777dc1acb3768af518f3ab3f
-ref: refs/heads/beta
-time: 2026-12-05 02:19:15Z
+status: failure
+version: 1.3.0
+commit: b263b12b8b0d5783e5e5d29ffb56b3ee6371d2e4
+ref: refs/heads/main
+time: 2026-12-07 05:57:06Z
 
 --- errors ---
-    0 Error(s)
+D:\a\BimMuhandis\BimMuhandis\src\BimMuhandis\Core\BmSettings.cs(26,34): error CS0103: The name 'SafeFile' does not exist in the current context [D:\a\BimMuhandis\BimMuhandis\src\BimMuhandis.Agent\BimMuhandis.Agent.csproj]
+D:\a\BimMuhandis\BimMuhandis\src\BimMuhandis\Core\BmSettings.cs(68,28): error CS0246: The type or namespace name 'SafeFile' could not be found (are you missing a using directive or an assembly reference?) [D:\a\BimMuhandis\BimMuhandis\src\BimMuhandis.Agent\BimMuhandis.Agent.csproj]
+D:\a\BimMuhandis\BimMuhandis\src\BimMuhandis\Core\BmSettings.cs(82,25): error CS0103: The name 'SafeFile' does not exist in the current context [D:\a\BimMuhandis\BimMuhandis\src\BimMuhandis.Agent\BimMuhandis.Agent.csproj]
+D:\a\BimMuhandis\BimMuhandis\src\BimMuhandis\Core\BmSettings.cs(26,34): error CS0103: The name 'SafeFile' does not exist in the current context [D:\a\BimMuhandis\BimMuhandis\src\BimMuhandis.Agent\BimMuhandis.Agent.csproj]
+D:\a\BimMuhandis\BimMuhandis\src\BimMuhandis\Core\BmSettings.cs(68,28): error CS0246: The type or namespace name 'SafeFile' could not be found (are you missing a using directive or an assembly reference?) [D:\a\BimMuhandis\BimMuhandis\src\BimMuhandis.Agent\BimMuhandis.Agent.csproj]
+D:\a\BimMuhandis\BimMuhandis\src\BimMuhandis\Core\BmSettings.cs(82,25): error CS0103: The name 'SafeFile' does not exist in the current context [D:\a\BimMuhandis\BimMuhandis\src\BimMuhandis.Agent\BimMuhandis.Agent.csproj]
+    3 Error(s)
 
 --- tail ---
-   Reading file: D:\a\BimMuhandis\BimMuhandis\installer\Uzbek.isl
-Parsing [Languages] section, line 37
-   Reading file: C:\Program Files (x86)\Inno Setup 6\Languages\Russian.isl
-Parsing [Languages] section, line 38
-   Reading file: C:\Program Files (x86)\Inno Setup 6\Default.isl
-   Messages in script file
-Reading default messages from Default.isl
-Parsing [Languages] section, line 36
-   Reading file: C:\Program Files (x86)\Inno Setup 6\Default.isl
-   Reading file: D:\a\BimMuhandis\BimMuhandis\installer\Uzbek.isl
-Parsing [Languages] section, line 37
-   Reading file: C:\Program Files (x86)\Inno Setup 6\Languages\Russian.isl
-Parsing [Languages] section, line 38
-   Reading file: C:\Program Files (x86)\Inno Setup 6\Default.isl
-Parsing [LangOptions], [Messages], and [CustomMessages] sections
-   Messages in script file
-Reading [Code] section
-Parsing [Tasks] section, line 52
-Parsing [Icons] section, line 67
-Parsing [Icons] section, line 68
-Parsing [Registry] section, line 61
-Parsing [Run] section, line 72
-Parsing [UninstallRun] section, line 64
-Parsing [Files] section, line 55
-Parsing [Files] section, line 56
-Parsing [Files] section, line 57
-Compiling [Code] section
-Creating setup files
-   Verification successful
-   Updating icons (Setup.exe)
-   Compressing: D:\a\BimMuhandis\BimMuhandis\installer\agent\..\..\build\Agent\BimMuhandisAgent.exe
-   Compressing: D:\a\BimMuhandis\BimMuhandis\installer\agent\..\..\build\Agent\BimMuhandisAgent.exe.config
-   Compressing Setup program executable
-   Updating version info (Setup.exe)
-   Updating manifest (Setup.exe)
+BIM Muhandis Agent 1.3.0
+  Determining projects to restore...
+  Restored D:\a\BimMuhandis\BimMuhandis\src\BimMuhandis.Agent\BimMuhandis.Agent.csproj (in 4.93 sec).
+D:\a\BimMuhandis\BimMuhandis\src\BimMuhandis\Core\BmSettings.cs(26,34): error CS0103: The name 'SafeFile' does not exist in the current context [D:\a\BimMuhandis\BimMuhandis\src\BimMuhandis.Agent\BimMuhandis.Agent.csproj]
+D:\a\BimMuhandis\BimMuhandis\src\BimMuhandis\Core\BmSettings.cs(68,28): error CS0246: The type or namespace name 'SafeFile' could not be found (are you missing a using directive or an assembly reference?) [D:\a\BimMuhandis\BimMuhandis\src\BimMuhandis.Agent\BimMuhandis.Agent.csproj]
+D:\a\BimMuhandis\BimMuhandis\src\BimMuhandis\Core\BmSettings.cs(82,25): error CS0103: The name 'SafeFile' does not exist in the current context [D:\a\BimMuhandis\BimMuhandis\src\BimMuhandis.Agent\BimMuhandis.Agent.csproj]
 
+Build FAILED.
 
-Successful compile (1.516 sec). Resulting Setup program filename is:
-D:\a\BimMuhandis\BimMuhandis\dist-agent\BimMuhandisAgent-Setup-1.2.2.exe
-Tayyor: D:\a\BimMuhandis\BimMuhandis\dist-agent\BimMuhandisAgent-Setup-1.2.2.exe + D:\a\BimMuhandis\BimMuhandis\dist-agent\BIM_Muhandis_Agent_v1.2.2.zip
+D:\a\BimMuhandis\BimMuhandis\src\BimMuhandis\Core\BmSettings.cs(26,34): error CS0103: The name 'SafeFile' does not exist in the current context [D:\a\BimMuhandis\BimMuhandis\src\BimMuhandis.Agent\BimMuhandis.Agent.csproj]
+D:\a\BimMuhandis\BimMuhandis\src\BimMuhandis\Core\BmSettings.cs(68,28): error CS0246: The type or namespace name 'SafeFile' could not be found (are you missing a using directive or an assembly reference?) [D:\a\BimMuhandis\BimMuhandis\src\BimMuhandis.Agent\BimMuhandis.Agent.csproj]
+D:\a\BimMuhandis\BimMuhandis\src\BimMuhandis\Core\BmSettings.cs(82,25): error CS0103: The name 'SafeFile' does not exist in the current context [D:\a\BimMuhandis\BimMuhandis\src\BimMuhandis.Agent\BimMuhandis.Agent.csproj]
+    0 Warning(s)
+    3 Error(s)
+
+Time Elapsed 00:00:11.97
