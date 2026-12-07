@@ -10,13 +10,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.30.1/BIM_Muhandis_MCP_v1.30.1.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.30.1-2E7D32?style=for-the-badge&logo=github" alt="ZIP yuklab olish"></a>
+  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.32.2/BIM_Muhandis_MCP_v1.32.2.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.32.2-2E7D32?style=for-the-badge&logo=github" alt="ZIP yuklab olish"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/stargazers"><img src="https://img.shields.io/github/stars/BIM-Muhandis/BimMuhandis-releases?style=social" alt="GitHub stars"></a>
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FBIM-Muhandis%2FBimMuhandis-releases%2Fmain%2Fmcp%2Fstats.json&query=%24.downloads&label=yuklab%20olingan&color=2E7D32" alt="yuklab olingan">
-  <img src="https://img.shields.io/badge/versiya-1.30.1-1F3A5F" alt="versiya">
+  <img src="https://img.shields.io/badge/versiya-1.32.2-1F3A5F" alt="versiya">
   <img src="https://img.shields.io/badge/tool'lar-2193-2E7D32" alt="tool'lar">
   <img src="https://img.shields.io/badge/2022–2027-0277BD" alt="2022–2027">
   <img src="https://img.shields.io/badge/Windows-x64-555" alt="Windows">
@@ -110,35 +110,14 @@ Grok, Meta Muse, ChatGPT (veb), Perplexity: MCP oynasi → «AI ilovalar» → *
 **O'chirish:** ZIP'dagi **`BIM Muhandis MCP - O'chirish.exe`** ni ikki marta bosing → «O'chirish». Hammasi o'chadi, BIM Muhandis plaginiga tegilmaydi.  
 <sub>Yangilanish avtomatik: MCP oynasida «Yangilash» → «Yuklanmoqda…» → Revit va Claude'ni qayta oching.</sub>
 
-## Oxirgi versiya — 1.30.1 (07.12.2026)
+## Oxirgi versiya — 1.32.2 (07.12.2026)
 
 BIM Muhandis MCP — AI ilovalar (Claude, ChatGPT, Gemini, Microsoft Copilot, Grok, Kimi, Qwen, Meta Muse, DeepSeek, Perplexity, Cursor, Windsurf, LM Studio, Cline) uchun Revit, AutoCAD / Civil 3D, Navisworks, Tekla Structures, SketchUp, LIRA-SAPR, SCAD Office, SAP2000 / ETABS, Robot, SOLIDWORKS, Photoshop, CorelDRAW 2022–2027 va Word / Excel / PowerPoint ulagichi.
 
 O'rnatish: ZIP'ni chiqarib oling → «BIM Muhandis MCP - O'rnatish.exe» → Claude va Revit'ni qayta oching. AI ilovalar o'zi ulanadi. To'liq o'chirish: «BIM Muhandis MCP - O'chirish.exe».
 
-- KOMPAS-3D — chala qolgan imkoniyatlar qo'shildi
-- kompas_section_view: kesim (разрез), sechenie va chiqarma element (выносной элемент) bitta chaqiruvda — chiziq/doira qo'yiladi, bog'langan ko'rinish yaratiladi va varaqning bo'sh joyiga avtomatik joylanadi; kompas_drawing_auto ichida ham (sections)
-- kompas_spec: yig'madan ЕСКД spetsifikatsiyasi (.spw, ГОСТ 2.106) — bo'limlar (Документация, Сборочные единицы, Детали, Стандартные изделия…), pozitsiyalar avtomatik, «Сборочный чертеж» qatori, shtamp, PDF
-- listli metall API7 orqali: jism, bukish (sgib), razvertka (unfold/fold) va razvertkani 1:1 DXF ga
-- sirtlar (chiqarish, aylantirish) va 3D o'lchamlar
-- standart buyumlar: vint ГОСТ 11738-84, prujinali shayba ГОСТ 6402-70, shpilka ГОСТ 22032-76
-- teshik markazlari model koordinatasida [x, y, z] — istalgan tekis va qiya yoqda (yoq eskiz tizimi o'zi o'lchanadi)
-- chizmada bosh ko'rinishni tanlash (main: auto | front | top …, rotate) — auto eng ko'p ma'lumotli proyeksiyani tanlab, uzun tomonini gorizontal qo'yadi, qolgan ko'rinishlar ЕСКД bo'yicha unga nisbatan
-- kompas_cut_line tuzatildi
-- kompas_run_csharp tipli rejimda enum'li a'zolar (Kompas6Constants) xatosi tuzatildi
-- barcha KOMPAS chaqiruvlari so'rov oynalarisiz (HideMessage) — «Сохранить изменения?» kabi oynalar ishni to'xtatmaydi
-- bosh ko'rinish yo'nalishi yaratilishdayoq beriladi (yozuv va gabarit to'g'ri)
-- kesim va chiqarma element model nuqtasi bo'yicha (point: [x, y, z])
-- 3D chiziqli o'lcham va sirtlar tuzatildi
-- vint kalit uyasi kesiladi
-- razvertka DXF endi chizma ochmasdan va modelni saqlamasdan, yoyilgan detal qirralaridan yoziladi (kontur va bukish chiziqlari alohida qatlamda) — KOMPAS v19 yiqilishi bartaraf etildi
-- ЕСКД yozuvlari: proyeksion ko'rinishlar «(1:1)»siz, kesimda masshtab faqat farq qilsa
-- kesim chizig'i geometriya bo'yicha, harflari ramkadan chiqsa ko'rinishlar o'zi suriladi
-- chizmada har o'lcham bir marta, kesim chizig'i o'lchamlarga tegmaydi
-- 3D chiziqli o'lcham qiymati to'g'ri (o'lcham tekisligi avtomatik)
-- truba va kabel trassasi bitta chaqiruvda (nuqtalar, burilish radiusi, flanets, uzunlik/burilishlar jadvali)
-- yig'mada komponentni bog'lanishlar bilan siljitish/aylantirish, to'qnashuv tekshiruvi va harakat tahlili (qadamlar, GIF)
-- keyin qo'shilgan kesim o'lchamlarni o'zi suradi
-- razvertka DXF qiya holatda ham
+- bm_launch_app — AutoCAD fayl bilan ochilganda chiqadigan «Missing SHX Files» oynasi o'zi yopiladi («Ignore…», chizma o'zgarmaydi; avval ochilish 140 s kutib ulanishsiz tugardi), sukut kutish 110 s (masofaviy ko'prik chegarasidan oldin javob qaytadi)
+- acad_doc {action: "new"} — yangi chizma (avval «Noma'lum tool»)
+- bm_ui_act: Invoke'siz tugma/havolalar (TaskDialog command link) sichqonchasiz — fokus + Enter
 
 <sub>© BIM Muhandis jamoasi — Keldiyor Shokir Toshtemirov, Shohruh O'tkir O'rozov</sub>
