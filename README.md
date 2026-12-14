@@ -10,13 +10,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.35.0/BIM_Muhandis_MCP_v1.35.0.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.35.0-2E7D32?style=for-the-badge&logo=github" alt="ZIP yuklab olish"></a>
+  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.35.1/BIM_Muhandis_MCP_v1.35.1.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.35.1-2E7D32?style=for-the-badge&logo=github" alt="ZIP yuklab olish"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/stargazers"><img src="https://img.shields.io/github/stars/BIM-Muhandis/BimMuhandis-releases?style=social" alt="GitHub stars"></a>
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FBIM-Muhandis%2FBimMuhandis-releases%2Fmain%2Fmcp%2Fstats.json&query=%24.downloads&label=yuklab%20olingan&color=2E7D32" alt="yuklab olingan">
-  <img src="https://img.shields.io/badge/versiya-1.35.0-1F3A5F" alt="versiya">
+  <img src="https://img.shields.io/badge/versiya-1.35.1-1F3A5F" alt="versiya">
   <img src="https://img.shields.io/badge/tool'lar-2207-2E7D32" alt="tool'lar">
   <img src="https://img.shields.io/badge/2022–2027-0277BD" alt="2022–2027">
   <img src="https://img.shields.io/badge/Windows-x64-555" alt="Windows">
@@ -110,17 +110,13 @@ Grok, Meta Muse, ChatGPT (veb), Perplexity: MCP oynasi → «AI ilovalar» → *
 **O'chirish:** ZIP'dagi **`BIM Muhandis MCP - O'chirish.exe`** ni ikki marta bosing → «O'chirish». Hammasi o'chadi, BIM Muhandis plaginiga tegilmaydi.  
 <sub>Yangilanish avtomatik: MCP oynasida «Yangilash» → «Yuklanmoqda…» → Revit va Claude'ni qayta oching.</sub>
 
-## Oxirgi versiya — 1.35.0 (14.12.2026)
+## Oxirgi versiya — 1.35.1 (14.12.2026)
 
 BIM Muhandis MCP — AI ilovalar (Claude, ChatGPT, Gemini, Microsoft Copilot, Grok, Kimi, Qwen, Meta Muse, DeepSeek, Perplexity, Cursor, Windsurf, LM Studio, Cline) uchun Revit, AutoCAD / Civil 3D, Navisworks, Tekla Structures, SketchUp, LIRA-SAPR, SCAD Office, SAP2000 / ETABS, Robot, SOLIDWORKS, Photoshop, CorelDRAW 2022–2027 va Word / Excel / PowerPoint ulagichi.
 
 O'rnatish: ZIP'ni chiqarib oling → «BIM Muhandis MCP - O'rnatish.exe» → Claude va Revit'ni qayta oching. AI ilovalar o'zi ulanadi. To'liq o'chirish: «BIM Muhandis MCP - O'chirish.exe».
 
-- Instagram jonli efir — ig_live: hozirgi efirlar (nomi, tomosha havolasi), efir izohlari (faqat yangilari), izohni yashirish, OBS'ni Instagram efiriga (RTMPS) bir chaqiruvda sozlash
-- ig_insights breakdown — qamrov va ko'rishlar Reels / lenta / story / reklama / uzun videolar bo'yicha
-- Telegram: sessiya Qurilmalar ro'yxatida «BIM Muhandis MCP» deb ko'rinadi; tgu_contact — bitta odamning holati (onlayn / oxirgi marta, bio, umumiy guruhlar), kontaktga qo'shish/o'chirish; tgu_group — guruh, superguruh yoki kanal yaratish, odam qo'shish, qo'shilmaganlar sababi bilan va taklif havolasi; tgu_story — profil yoki kanalga hikoya joylash, ro'yxat, o'chirish
-- DaVinci Resolve: dvr_color match — klipni namuna rasm, video kadri yoki boshqa klip rangiga moslash (.cube LUT, bepul versiyada ham; asl rang versiyasi saqlanadi)
-- Navisworks: nw_section_box — kesish qutisi
-- xavfsizlik: Revit/AutoCAD/Navisworks/SOLIDWORKS kanaliga faqat haqiqiy dastur jarayoni ulanadi (Autodesk CVE-2026-135466 turidagi soxta kanal hujumidan himoya)
+- Litsenziya yoqildi — Gmail va kod bilan faollashtirish (license_activate, 1/2/3/6/12 oy), bitta litsenziya — bitta kompyuter, internetsiz 7 kungacha ishlaydi; shu kompyuterdagi Revit plagini litsenziyasi MCP ni ham ochadi (alohida kod kerak emas)
+- Himoya kuchaytirildi: Revit, AutoCAD, Navisworks, SOLIDWORKS va Tekla ulagichlari litsenziyani o'zi ham tekshiradi, sozlama fayllari orqali litsenziyani chetlab bo'lmaydi
 
 <sub>© BIM Muhandis jamoasi — Keldiyor Shokir Toshtemirov, Shohruh O'tkir O'rozov</sub>
