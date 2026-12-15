@@ -10,13 +10,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.39.0/BIM_Muhandis_MCP_v1.39.0.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.39.0-2E7D32?style=for-the-badge&logo=github" alt="ZIP yuklab olish"></a>
+  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.40.0/BIM_Muhandis_MCP_v1.40.0.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.40.0-2E7D32?style=for-the-badge&logo=github" alt="ZIP yuklab olish"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/stargazers"><img src="https://img.shields.io/github/stars/BIM-Muhandis/BimMuhandis-releases?style=social" alt="GitHub stars"></a>
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FBIM-Muhandis%2FBimMuhandis-releases%2Fmain%2Fmcp%2Fstats.json&query=%24.downloads&label=yuklab%20olingan&color=2E7D32" alt="yuklab olingan">
-  <img src="https://img.shields.io/badge/versiya-1.39.0-1F3A5F" alt="versiya">
+  <img src="https://img.shields.io/badge/versiya-1.40.0-1F3A5F" alt="versiya">
   <img src="https://img.shields.io/badge/tool'lar-2210-2E7D32" alt="tool'lar">
   <img src="https://img.shields.io/badge/2022–2027-0277BD" alt="2022–2027">
   <img src="https://img.shields.io/badge/Windows-x64-555" alt="Windows">
@@ -34,32 +34,6 @@
 </p>
 
 <!--AGENT-->
-<h2 align="center">🤖 BIM Muhandis Agent</h2>
-
-<p align="center">
-  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/agent-v1.3.0/BIM_Muhandis_Agent_v1.3.0.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.3.0-1565C0?style=for-the-badge&logo=github" alt="Agent ZIP yuklab olish"></a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FBIM-Muhandis%2FBimMuhandis-releases%2Fmain%2Fagent%2Fstats.json&query=%24.downloads&label=yuklab%20olingan&color=1565C0" alt="yuklab olingan">
-  <img src="https://img.shields.io/badge/versiya-1.3.0-1F3A5F" alt="versiya">
-  <img src="https://img.shields.io/badge/Windows-x64-555" alt="Windows">
-</p>
-
-<p align="center"><b>Alohida AI agent dasturi</b> — o'z API kalitingiz bilan (Claude, Gemini, DeepSeek) Revit, AutoCAD, LIRA-SAPR, Word/Excel va boshqa dasturlarni BIM Muhandis MCP orqali boshqaradi.<br>
-<sub>Отдельная программа-агент: со своим API-ключом (Claude, Gemini, DeepSeek) управляет Revit, AutoCAD, ЛИРА-САПР и другими программами через BIM Muhandis MCP.</sub></p>
-
-| Agent | |
-|---|:-:|
-| Claude Fable 5.2 · Opus 5.5 · Sonnet · Haiku, Gemini, DeepSeek — har kim o'z kaliti bilan | ✅ |
-| ⚡ Kuch (effort) — Sukutdan Maksimalgacha · 200 qadamgacha o'zi ishlaydi | ✅ |
-| Javob yozilayotgan paytda ko'rinadi · ish davomida yangi xabar yozish mumkin | ✅ |
-| Firma bilimlar bazasi (КЖ qoidalari: armatura, rigel, kolonna, plita, devor, listlar, ВРС) | ✅ |
-| Fayl biriktirish — rasm, PDF, Word, Excel, PowerPoint, DWG · suhbatni saqlash | ✅ |
-| Windows bilan birga treyda ishga tushadi · avtomatik yangilanish · O'zbek / Русский / English | ✅ |
-
-<p align="center"><sub><b>O'rnatish:</b> ZIP'ni chiqarib oling → <b>«BIM Muhandis Agent - O'rnatish.exe»</b> → BIM Muhandis MCP ham o'rnatilgan bo'lsin → agentda 🔑 tugmasi bilan API kalitni kiriting.<br>
-<b>O'chirish:</b> ZIP'dagi <b>«BIM Muhandis Agent - O'chirish.cmd»</b> ni ikki marta bosing → «Ha» (MCP va plaginga tegilmaydi). · <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/tag/agent-v1.3.0">Nima yangi</a></sub></p>
 <!--/AGENT-->
 
 | Imkoniyat | |
@@ -110,15 +84,14 @@ Grok, Meta Muse, ChatGPT (veb), Perplexity: MCP oynasi → «AI ilovalar» → *
 **O'chirish:** ZIP'dagi **`BIM Muhandis MCP - O'chirish.exe`** ni ikki marta bosing → «O'chirish». Hammasi o'chadi, BIM Muhandis plaginiga tegilmaydi.  
 <sub>Yangilanish avtomatik: MCP oynasida «Yangilash» → «Yuklanmoqda…» → Revit va Claude'ni qayta oching.</sub>
 
-## Oxirgi versiya — 1.39.0 (15.12.2026)
+## Oxirgi versiya — 1.40.0 (15.12.2026)
 
 BIM Muhandis MCP — AI ilovalar (Claude, ChatGPT, Gemini, Microsoft Copilot, Grok, Kimi, Qwen, Meta Muse, DeepSeek, Perplexity, Cursor, Windsurf, LM Studio, Cline) uchun Revit, AutoCAD / Civil 3D, Navisworks, Tekla Structures, SketchUp, LIRA-SAPR, SCAD Office, SAP2000 / ETABS, Robot, SOLIDWORKS, Photoshop, CorelDRAW 2022–2027 va Word / Excel / PowerPoint ulagichi.
 
 O'rnatish: ZIP'ni chiqarib oling → «BIM Muhandis MCP - O'rnatish.exe» → Claude va Revit'ni qayta oching. AI ilovalar o'zi ulanadi. To'liq o'chirish: «BIM Muhandis MCP - O'chirish.exe».
 
-- Beta kanali faqat asoschilarga — «Holat → Yangilanish kanali» tanlovi asoschilar hisobida ko'rinadi, boshqa hisoblarda yangilanish doim barqaror kanaldan
-- beta kanalida beta va barqarordan qaysi biri yangi bo'lsa o'sha o'rnatiladi
-- chap menyuda «Profil» — litsenziyaga oid hamma narsa «Profil va litsenziya» oynasida (Google bilan kirish, litsenziya kodi, kompyuter kodi, tugashigacha orqaga sanoq)
-- litsenziya himoyasi mustahkamlandi.
+- «Profil va litsenziya» oynasida yangi «Fikr bildirish» bo'limi — BIM Muhandis jamoasiga to'g'ridan-to'g'ri taklif yoki muammo yozish (kuniga 1 marta, ko'pi bilan 100 belgi); javob aynan shu oynaga keladi — «Qabul qilish» tugmasi yonib turadi, bosilgach to'liq javob ko'rinadi, javob kompyuter kodi va Gmail bo'yicha aynan shu foydalanuvchiga boradi
+- qoidabuzarlik bo'lsa hisob vaqtincha (1 soat) cheklanishi mumkin — bu davrda MCP amallari ishlamaydi (Revit plagini ishlayveradi), chek imzolangan — faylni tahrirlab yoki eski holatga qaytarib aylanib bo'lmaydi
+- himoya: barcha litsenziya va cheklov qarorlari faqat server imzosiga tayanadi (sozlama yoki fayl bilan o'chirib bo'lmaydi)
 
 <sub>© BIM Muhandis jamoasi — Keldiyor Shokir Toshtemirov, Shohruh O'tkir O'rozov</sub>
