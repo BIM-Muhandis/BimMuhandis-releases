@@ -34,6 +34,32 @@
 </p>
 
 <!--AGENT-->
+<h2 align="center">🤖 BIM Muhandis Agent</h2>
+
+<p align="center">
+  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/agent-v1.3.0/BIM_Muhandis_Agent_v1.3.0.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.3.0-1565C0?style=for-the-badge&logo=github" alt="Agent ZIP yuklab olish"></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FBIM-Muhandis%2FBimMuhandis-releases%2Fmain%2Fagent%2Fstats.json&query=%24.downloads&label=yuklab%20olingan&color=1565C0" alt="yuklab olingan">
+  <img src="https://img.shields.io/badge/versiya-1.3.0-1F3A5F" alt="versiya">
+  <img src="https://img.shields.io/badge/Windows-x64-555" alt="Windows">
+</p>
+
+<p align="center"><b>Alohida AI agent dasturi</b> — o'z API kalitingiz bilan (Claude, Gemini, DeepSeek) Revit, AutoCAD, LIRA-SAPR, Word/Excel va boshqa dasturlarni BIM Muhandis MCP orqali boshqaradi.<br>
+<sub>Отдельная программа-агент: со своим API-ключом (Claude, Gemini, DeepSeek) управляет Revit, AutoCAD, ЛИРА-САПР и другими программами через BIM Muhandis MCP.</sub></p>
+
+| Agent | |
+|---|:-:|
+| Claude Fable 5.2 · Opus 5.5 · Sonnet · Haiku, Gemini, DeepSeek — har kim o'z kaliti bilan | ✅ |
+| ⚡ Kuch (effort) — Sukutdan Maksimalgacha · 200 qadamgacha o'zi ishlaydi | ✅ |
+| Javob yozilayotgan paytda ko'rinadi · ish davomida yangi xabar yozish mumkin | ✅ |
+| Firma bilimlar bazasi (КЖ qoidalari: armatura, rigel, kolonna, plita, devor, listlar, ВРС) | ✅ |
+| Fayl biriktirish — rasm, PDF, Word, Excel, PowerPoint, DWG · suhbatni saqlash | ✅ |
+| Windows bilan birga treyda ishga tushadi · avtomatik yangilanish · O'zbek / Русский / English | ✅ |
+
+<p align="center"><sub><b>O'rnatish:</b> ZIP'ni chiqarib oling → <b>«BIM Muhandis Agent - O'rnatish.exe»</b> → BIM Muhandis MCP ham o'rnatilgan bo'lsin → agentda 🔑 tugmasi bilan API kalitni kiriting.<br>
+<b>O'chirish:</b> ZIP'dagi <b>«BIM Muhandis Agent - O'chirish.cmd»</b> ni ikki marta bosing → «Ha» (MCP va plaginga tegilmaydi). · <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/tag/agent-v1.3.0">Nima yangi</a></sub></p>
 <!--/AGENT-->
 
 | Imkoniyat | |
