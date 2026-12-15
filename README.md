@@ -10,17 +10,17 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.36.0/BIM_Muhandis_MCP_v1.36.0.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.36.0-2E7D32?style=for-the-badge&logo=github" alt="ZIP yuklab olish"></a>
+  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.39.0/BIM_Muhandis_MCP_v1.39.0.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.39.0-2E7D32?style=for-the-badge&logo=github" alt="ZIP yuklab olish"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/stargazers"><img src="https://img.shields.io/github/stars/BIM-Muhandis/BimMuhandis-releases?style=social" alt="GitHub stars"></a>
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FBIM-Muhandis%2FBimMuhandis-releases%2Fmain%2Fmcp%2Fstats.json&query=%24.downloads&label=yuklab%20olingan&color=2E7D32" alt="yuklab olingan">
-  <img src="https://img.shields.io/badge/versiya-1.36.0-1F3A5F" alt="versiya">
-  <img src="https://img.shields.io/badge/tool'lar-2209-2E7D32" alt="tool'lar">
+  <img src="https://img.shields.io/badge/versiya-1.39.0-1F3A5F" alt="versiya">
+  <img src="https://img.shields.io/badge/tool'lar-2210-2E7D32" alt="tool'lar">
   <img src="https://img.shields.io/badge/2022–2027-0277BD" alt="2022–2027">
   <img src="https://img.shields.io/badge/Windows-x64-555" alt="Windows">
-  <img src="https://img.shields.io/badge/yangilangan-14.12.2026-6A1B9A" alt="yangilangan">
+  <img src="https://img.shields.io/badge/yangilangan-15.12.2026-6A1B9A" alt="yangilangan">
 </p>
 
 <p align="center">
@@ -110,13 +110,15 @@ Grok, Meta Muse, ChatGPT (veb), Perplexity: MCP oynasi → «AI ilovalar» → *
 **O'chirish:** ZIP'dagi **`BIM Muhandis MCP - O'chirish.exe`** ni ikki marta bosing → «O'chirish». Hammasi o'chadi, BIM Muhandis plaginiga tegilmaydi.  
 <sub>Yangilanish avtomatik: MCP oynasida «Yangilash» → «Yuklanmoqda…» → Revit va Claude'ni qayta oching.</sub>
 
-## Oxirgi versiya — 1.36.0 (14.12.2026)
+## Oxirgi versiya — 1.39.0 (15.12.2026)
 
 BIM Muhandis MCP — AI ilovalar (Claude, ChatGPT, Gemini, Microsoft Copilot, Grok, Kimi, Qwen, Meta Muse, DeepSeek, Perplexity, Cursor, Windsurf, LM Studio, Cline) uchun Revit, AutoCAD / Civil 3D, Navisworks, Tekla Structures, SketchUp, LIRA-SAPR, SCAD Office, SAP2000 / ETABS, Robot, SOLIDWORKS, Photoshop, CorelDRAW 2022–2027 va Word / Excel / PowerPoint ulagichi.
 
 O'rnatish: ZIP'ni chiqarib oling → «BIM Muhandis MCP - O'rnatish.exe» → Claude va Revit'ni qayta oching. AI ilovalar o'zi ulanadi. To'liq o'chirish: «BIM Muhandis MCP - O'chirish.exe».
 
-- Gmail bilan kirish — boshqaruv saytida yoqilsa, MCP Gmail'ga yuborilgan 6 xonali kod bilan tasdiqlangandan keyin ishlaydi (license_login {email}, so'ng {email, code}; license_logout). Bir marta kirish Revit plagini bilan umumiy. Litsenziya kodi faqat u sotilgan Gmail bilan ishlaydi (license_activate {code} — email shart emas)
-- «Tekin»/«pullik» almashuvi endi 30 daqiqada yetib boradi (avval 6 soat); bir nechta AI ilova ochiq bo'lsa ham server bir marta so'raladi
+- Beta kanali faqat asoschilarga — «Holat → Yangilanish kanali» tanlovi asoschilar hisobida ko'rinadi, boshqa hisoblarda yangilanish doim barqaror kanaldan
+- beta kanalida beta va barqarordan qaysi biri yangi bo'lsa o'sha o'rnatiladi
+- chap menyuda «Profil» — litsenziyaga oid hamma narsa «Profil va litsenziya» oynasida (Google bilan kirish, litsenziya kodi, kompyuter kodi, tugashigacha orqaga sanoq)
+- litsenziya himoyasi mustahkamlandi.
 
 <sub>© BIM Muhandis jamoasi — Keldiyor Shokir Toshtemirov, Shohruh O'tkir O'rozov</sub>
