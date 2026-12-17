@@ -10,17 +10,17 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.41.2/BIM_Muhandis_MCP_v1.41.2.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.41.2-2E7D32?style=for-the-badge&logo=github" alt="ZIP yuklab olish"></a>
+  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.43.0/BIM_Muhandis_MCP_v1.43.0.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.43.0-2E7D32?style=for-the-badge&logo=github" alt="ZIP yuklab olish"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/stargazers"><img src="https://img.shields.io/github/stars/BIM-Muhandis/BimMuhandis-releases?style=social" alt="GitHub stars"></a>
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FBIM-Muhandis%2FBimMuhandis-releases%2Fmain%2Fmcp%2Fstats.json&query=%24.downloads&label=yuklab%20olingan&color=2E7D32" alt="yuklab olingan">
-  <img src="https://img.shields.io/badge/versiya-1.41.2-1F3A5F" alt="versiya">
-  <img src="https://img.shields.io/badge/tool'lar-2210-2E7D32" alt="tool'lar">
+  <img src="https://img.shields.io/badge/versiya-1.43.0-1F3A5F" alt="versiya">
+  <img src="https://img.shields.io/badge/tool'lar-2211-2E7D32" alt="tool'lar">
   <img src="https://img.shields.io/badge/2022–2027-0277BD" alt="2022–2027">
   <img src="https://img.shields.io/badge/Windows-x64-555" alt="Windows">
-  <img src="https://img.shields.io/badge/yangilangan-15.12.2026-6A1B9A" alt="yangilangan">
+  <img src="https://img.shields.io/badge/yangilangan-17.12.2026-6A1B9A" alt="yangilangan">
 </p>
 
 <p align="center">
@@ -110,14 +110,16 @@ Grok, Meta Muse, ChatGPT (veb), Perplexity: MCP oynasi → «AI ilovalar» → *
 **O'chirish:** ZIP'dagi **`BIM Muhandis MCP - O'chirish.exe`** ni ikki marta bosing → «O'chirish». Hammasi o'chadi, BIM Muhandis plaginiga tegilmaydi.  
 <sub>Yangilanish avtomatik: MCP oynasida «Yangilash» → «Yuklanmoqda…» → Revit va Claude'ni qayta oching.</sub>
 
-## Oxirgi versiya — 1.41.2 (15.12.2026)
+## Oxirgi versiya — 1.43.0 (17.12.2026)
 
 BIM Muhandis MCP — AI ilovalar (Claude, ChatGPT, Gemini, Microsoft Copilot, Grok, Kimi, Qwen, Meta Muse, DeepSeek, Perplexity, Cursor, Windsurf, LM Studio, Cline) uchun Revit, AutoCAD / Civil 3D, Navisworks, Tekla Structures, SketchUp, LIRA-SAPR, SCAD Office, SAP2000 / ETABS, Robot, SOLIDWORKS, Photoshop, CorelDRAW 2022–2027 va Word / Excel / PowerPoint ulagichi.
 
 O'rnatish: ZIP'ni chiqarib oling → «BIM Muhandis MCP - O'rnatish.exe» → Claude va Revit'ni qayta oching. AI ilovalar o'zi ulanadi. To'liq o'chirish: «BIM Muhandis MCP - O'chirish.exe».
 
-- Litsenziya endi Gmail va kompyuterga birga bog'lanadi — u sotilgan Gmail bilan kirilgan shu kompyuterdagina ishlaydi: boshqa Gmail bilan kirilsa yoki boshqa kompyuterda ishlamaydi, o'sha Gmail bilan qaytib kirilsa — yana ishlaydi
-- litsenziya talab qilinadigan rejimda litsenziyasiz foydalanuvchiga sinov muddati necha kun ekani va undan keyin litsenziya kerakligi aniq yoziladi (kunlar boshqaruv saytidagi sozlamadan olinadi)
-- «Profil va litsenziya», ro'yxatdan o'tish oynalari va yordam matnlari soddalashtirildi; Profildagi rejim belgisi olib tashlandi.
+- Katta ishlar bo'lib-bo'lib — bm_chunked: minglab Revit/AutoCAD elementi ustidagi amal kichik bo'laklarda bajariladi (dastur qotmaydi, siz ishlashda davom etasiz), xato bergan bo'lak ikkiga bo'linib qayta urinib ko'riladi, xato qolgan elementlar aniq qaytadi, save_every bilan model har bosqichda saqlanadi, vaqt tugasa next_offset bilan davom ettiriladi
+- Revit oynalari ekransiz — AI ishlayotganda chiqqan «Unresolved References», «Missing Third Party Updaters» va faqat «OK» tugmali xabarlar o'zi yopiladi, qolganlari javobda oyna nomi va matni bilan ko'rsatiladi (sozlama: revit.dialog.<ID>)
+- MCP o'rnatilgan kompyuterda o'rnatish fayli saqlanib qolmaydi: yangi ZIP ochilsa ham o'rnatuvchi EXE bir necha soniyada o'chiriladi (korzinaga tushmaydi, boshqa fayllar qoladi); ZIP'dagi versiya yangiroq bo'lsa MCP o'zi internetdan yangilanadi
+- ZIP papkasidagi BimMuhandisMCP.exe bosilsa o'rnatilgan MCP ochiladi
+- Profil va ro'yxatdan o'tish oynalari matnlari soddalashtirildi
 
 <sub>© BIM Muhandis jamoasi — Keldiyor Shokir Toshtemirov, Shohruh O'tkir O'rozov</sub>
