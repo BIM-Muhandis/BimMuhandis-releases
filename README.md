@@ -10,17 +10,17 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.43.0/BIM_Muhandis_MCP_v1.43.0.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.43.0-2E7D32?style=for-the-badge&logo=github" alt="ZIP yuklab olish"></a>
+  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.45.20/BIM_Muhandis_MCP_v1.45.20.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.45.20-2E7D32?style=for-the-badge&logo=github" alt="ZIP yuklab olish"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/stargazers"><img src="https://img.shields.io/github/stars/BIM-Muhandis/BimMuhandis-releases?style=social" alt="GitHub stars"></a>
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FBIM-Muhandis%2FBimMuhandis-releases%2Fmain%2Fmcp%2Fstats.json&query=%24.downloads&label=yuklab%20olingan&color=2E7D32" alt="yuklab olingan">
-  <img src="https://img.shields.io/badge/versiya-1.43.0-1F3A5F" alt="versiya">
-  <img src="https://img.shields.io/badge/tool'lar-2211-2E7D32" alt="tool'lar">
+  <img src="https://img.shields.io/badge/versiya-1.45.20-1F3A5F" alt="versiya">
+  <img src="https://img.shields.io/badge/tool'lar-2230-2E7D32" alt="tool'lar">
   <img src="https://img.shields.io/badge/2022–2027-0277BD" alt="2022–2027">
   <img src="https://img.shields.io/badge/Windows-x64-555" alt="Windows">
-  <img src="https://img.shields.io/badge/yangilangan-17.12.2026-6A1B9A" alt="yangilangan">
+  <img src="https://img.shields.io/badge/yangilangan-19.12.2026-6A1B9A" alt="yangilangan">
 </p>
 
 <p align="center">
@@ -64,7 +64,7 @@
 
 | Imkoniyat | |
 |---|:-:|
-| Revit 2022–2027 — modellashtirish, armatura, rasmiylashtirish, MEP, workset, bog'langan fayllar, xonalar, oilalar, filtr va grafika (483 tool) | ✅ |
+| Revit 2022–2027 — modellashtirish, armatura, rasmiylashtirish, MEP, workset, bog'langan fayllar, xonalar, oilalar, filtr va grafika (502 tool) | ✅ |
 | AutoCAD 2022–2027 — istalgan buyruq va LISP, PDF paketi, atributlar, o'lcham uslublari (ISO/ГОСТ), quruq sinov (dry-run), chizma o'zgarganini sezish | ✅ |
 | **Civil 3D** — sirt va hajmlar (kesish/to'ldirish), trassa, profil (K qiymati), koridor, kesimlar, quvur tarmoqlari, COGO nuqtalar | ✅ |
 | SketchUp 2022–2027 — jism, devor, komponent, material, sahna, Ruby | ✅ |
@@ -110,16 +110,12 @@ Grok, Meta Muse, ChatGPT (veb), Perplexity: MCP oynasi → «AI ilovalar» → *
 **O'chirish:** ZIP'dagi **`BIM Muhandis MCP - O'chirish.exe`** ni ikki marta bosing → «O'chirish». Hammasi o'chadi, BIM Muhandis plaginiga tegilmaydi.  
 <sub>Yangilanish avtomatik: MCP oynasida «Yangilash» → «Yuklanmoqda…» → Revit va Claude'ni qayta oching.</sub>
 
-## Oxirgi versiya — 1.43.0 (17.12.2026)
+## Oxirgi versiya — 1.45.20 (19.12.2026)
 
 BIM Muhandis MCP — AI ilovalar (Claude, ChatGPT, Gemini, Microsoft Copilot, Grok, Kimi, Qwen, Meta Muse, DeepSeek, Perplexity, Cursor, Windsurf, LM Studio, Cline) uchun Revit, AutoCAD / Civil 3D, Navisworks, Tekla Structures, SketchUp, LIRA-SAPR, SCAD Office, SAP2000 / ETABS, Robot, SOLIDWORKS, Photoshop, CorelDRAW 2022–2027 va Word / Excel / PowerPoint ulagichi.
 
 O'rnatish: ZIP'ni chiqarib oling → «BIM Muhandis MCP - O'rnatish.exe» → Claude va Revit'ni qayta oching. AI ilovalar o'zi ulanadi. To'liq o'chirish: «BIM Muhandis MCP - O'chirish.exe».
 
-- Katta ishlar bo'lib-bo'lib — bm_chunked: minglab Revit/AutoCAD elementi ustidagi amal kichik bo'laklarda bajariladi (dastur qotmaydi, siz ishlashda davom etasiz), xato bergan bo'lak ikkiga bo'linib qayta urinib ko'riladi, xato qolgan elementlar aniq qaytadi, save_every bilan model har bosqichda saqlanadi, vaqt tugasa next_offset bilan davom ettiriladi
-- Revit oynalari ekransiz — AI ishlayotganda chiqqan «Unresolved References», «Missing Third Party Updaters» va faqat «OK» tugmali xabarlar o'zi yopiladi, qolganlari javobda oyna nomi va matni bilan ko'rsatiladi (sozlama: revit.dialog.<ID>)
-- MCP o'rnatilgan kompyuterda o'rnatish fayli saqlanib qolmaydi: yangi ZIP ochilsa ham o'rnatuvchi EXE bir necha soniyada o'chiriladi (korzinaga tushmaydi, boshqa fayllar qoladi); ZIP'dagi versiya yangiroq bo'lsa MCP o'zi internetdan yangilanadi
-- ZIP papkasidagi BimMuhandisMCP.exe bosilsa o'rnatilgan MCP ochiladi
-- Profil va ro'yxatdan o'tish oynalari matnlari soddalashtirildi
+- Saytdan plagin bilan ishlash xavfsizroq va aniqroq — tugmalar va matn faqat Revit oynasiga boradi (brauzerga tushib Esc takrorlanmaydi), lentadagi ro'yxatni saytdan almashtirish plagin panellarini ham yangilaydi, katakcha bosishlar boshqa dasturga tushmaydi, fayl tanlash oynasida papka nomlari tasodifan o'zgarib qolmaydi, g'ildirak ro'yxatni to'liq aylantiradi, plagin tanlash rejimida keraksiz «Buyruq» yorlig'i chiqmaydi.
 
 <sub>© BIM Muhandis jamoasi — Keldiyor Shokir Toshtemirov, Shohruh O'tkir O'rozov</sub>
