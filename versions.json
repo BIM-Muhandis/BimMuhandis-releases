@@ -1,0 +1,31 @@
+{
+  "versions": [
+    {
+      "version": "0.99.422",
+      "date": "2026-12-21",
+      "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.422.exe",
+      "sha256": "d4bd1f0507d8ad4a50e40afb92eee356fcc6fafca7c38d698db26a8970240321",
+      "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.422.zip",
+      "zip_sha256": "ca85952964f3451d85ed8c4196bc41509c697cc7c9cfebe99bca8dd93e98453a",
+      "notes": "Yangilanish oynasi faqat o'rnatilgan versiyadan keyin nima o'zgarganini ko'rsatadi (oldin eski versiyalarning uzun ro'yxati chiqardi); oyna o'zbek, rus va ingliz tilida.\n«Oldingi versiyaga qaytish» yana ishlaydi: ro'yxatda oxirgi barqaror versiyalar sanasi va o'zgarishlari bilan chiqadi (oldin «boshqa versiya yo'q» derdi).\n«Nima yangi» bo'limida oldingi 10 ta versiyaning o'zgarishlarini shu yerning o'zida ochib ko'rish mumkin («Oldingi versiyalar ▾»)."
+    },
+    {
+      "version": "0.99.421",
+      "date": "",
+      "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.421.exe",
+      "sha256": "c4c406078897245287b6875a5c11d6699e6065f82279093ee37219eb04d9f8ba",
+      "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.421.zip",
+      "zip_sha256": "766ed0be0abb9180d6b0bdab4d2554682b1870db29323c0364ba54b95a013206",
+      "notes": "Elementlarni belgilashni so'raydigan buyruqlar jadval yoki boshqa chizma bo'lmagan ko'rinish ochiq turganda Revit'ning «Сбой при выполнении внешней команды» xatosini bermaydi — «plan, kesim, fasad, 3D yoki listni oching» deb aytadi va bekor bo'ladi.\n«Buyruq qidirish» ro'yxatida xizmat buyruqlarining paneli «Xizmat» deb ko'rinadi (ichki nom emas)."
+    },
+    {
+      "version": "0.99.419",
+      "date": "",
+      "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.419.exe",
+      "sha256": "f782e3b3531036c684ee6ec3b9e660414c06954bdcde493f41bf5429c92c6e70",
+      "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.419.zip",
+      "zip_sha256": "b3fd7c9fe1f914609e4c91ea627831e4bc93827f4faf6c44c9bda34f81914533",
+      "notes": "Plagin oynalari Revit turgan monitorga to'liq sig'adi: oyna ekrandan katta bo'lsa — ishchi maydon (vazifalar panelisiz) bilan cheklanadi, chetga chiqqan qismi ichkariga suriladi; kichik ekranda pastki tugmalar kesilib qolsa — oyna mazmuni aylantiriladi.\nSayt rejimi: BIM Muhandis sayti plagin o'rnatilmagan kompyuterda ham plaginning barcha buyruqlarini ishlata oladi (BIM Muhandis MCP 1.46.1+). Bu rejimda litsenziya — MCP'niki, yorliq Revit lentasida ko'rinmaydi, buyruqlar sayt ulangan paytda ishlaydi."
+    }
+  ]
+}
