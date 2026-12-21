@@ -1,6 +1,15 @@
 {
   "versions": [
     {
+      "version": "0.99.423",
+      "date": "2026-12-21",
+      "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.423.exe",
+      "sha256": "a895e84781eb65ae8df4f8ba56f7afda5a3e263511a936397a5bb6829f27f308",
+      "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.423.zip",
+      "zip_sha256": "b851ff41fc56460b747806d873402785fc367af7236fb5cdb680cfa39f1b8e5e",
+      "notes": "Rigel armaturasi oynasi ixchamroq: yuqori, pastki, o'rtadagi va yon sterjenlar hamda xomut bitta jadvalda (har qatlam bitta satr, oldida yoqish belgisi); kam ishlatiladigan sozlamalar «Kengaytirilgan» ichida. Bo'ylama kesimda svarka «mufta» deb yozilmaydi.\nBir xil rigellardan biri oldin markalangan bo'lsa, qolganlariga ham shu marka yoziladi: listdagi soni (materiallar, po'lat sarfi, 9-izoh) to'g'ri chiqadi, ular keyin boshqa marka olib qolmaydi.\nKesimi ham eni, ham balandligi bo'yicha o'zgaradigan rigel zanjirida pastki sterjen butun oraliq bo'ylab 22 mm ko'tarilib qolmaydi va nahlyostda ikki sterjen bir joyga tushmaydi.\nSozlamada xato bo'lsa (sterjenlar kesimga sig'maydi, nahlyost ruxsat etilgan zonaga tushmaydi) shu marka — zanjir bo'lsa butun zanjiri — armaturalanmaydi: eski armaturasi, markasi va listi o'zgarmaydi (oldin rigel bo'sh qolardi). Ogohlantirishda har markaning o'z xatosi yoziladi."
+    },
+    {
       "version": "0.99.422",
       "date": "2026-12-21",
       "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.422.exe",
@@ -17,15 +26,6 @@
       "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.421.zip",
       "zip_sha256": "766ed0be0abb9180d6b0bdab4d2554682b1870db29323c0364ba54b95a013206",
       "notes": "Elementlarni belgilashni so'raydigan buyruqlar jadval yoki boshqa chizma bo'lmagan ko'rinish ochiq turganda Revit'ning «Сбой при выполнении внешней команды» xatosini bermaydi — «plan, kesim, fasad, 3D yoki listni oching» deb aytadi va bekor bo'ladi.\n«Buyruq qidirish» ro'yxatida xizmat buyruqlarining paneli «Xizmat» deb ko'rinadi (ichki nom emas)."
-    },
-    {
-      "version": "0.99.419",
-      "date": "",
-      "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.419.exe",
-      "sha256": "f782e3b3531036c684ee6ec3b9e660414c06954bdcde493f41bf5429c92c6e70",
-      "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.419.zip",
-      "zip_sha256": "b3fd7c9fe1f914609e4c91ea627831e4bc93827f4faf6c44c9bda34f81914533",
-      "notes": "Plagin oynalari Revit turgan monitorga to'liq sig'adi: oyna ekrandan katta bo'lsa — ishchi maydon (vazifalar panelisiz) bilan cheklanadi, chetga chiqqan qismi ichkariga suriladi; kichik ekranda pastki tugmalar kesilib qolsa — oyna mazmuni aylantiriladi.\nSayt rejimi: BIM Muhandis sayti plagin o'rnatilmagan kompyuterda ham plaginning barcha buyruqlarini ishlata oladi (BIM Muhandis MCP 1.46.1+). Bu rejimda litsenziya — MCP'niki, yorliq Revit lentasida ko'rinmaydi, buyruqlar sayt ulangan paytda ishlaydi."
     }
   ]
 }
