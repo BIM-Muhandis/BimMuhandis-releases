@@ -1,8 +1,8 @@
 {
-  "version": "1.46.1",
+  "version": "1.47.0",
   "exe": "",
   "sha256": "",
-  "zip": "https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.46.1/BIM_Muhandis_MCP_v1.46.1.zip",
-  "zip_sha256": "971d7c22bdf53d1bab7031208f056a9f83a9385bbc8aeb77ba39be1d935b3e6e",
-  "notes": "1.46.1: «Ekran» — saytdan kompyuterning butun ekrani (AnyDesk kabi): qulflangan kompyuterda ham, PIN himoyasi va ulanishlar jurnali, telefondan kompyuterga fayl yuborish, bir nechta monitor va bir vaqtda bir nechta ko'ruvchi; plagin o'rnatilmagan kompyuterda ham saytning «Plagin» bo'limi ishlaydi · Instagram jonli efir to'liq MCP'dan (Instagram Live API) — ig_live create: efir yaratiladi, server va kalit OBS'ga o'zi yoziladi (720×1280 o'lcham tekshiruvi bilan), mashq efiri ham bor · Efirni boshlash va tugatish tasdiq bilan — OBS efiri o'zi boshlanadi, Instagram videoni olayotgani tekshiriladi (video kelmasa efir boshlanmaydi), tugagach OBS to'xtatiladi · Efir paytida — o'z nomingizdan izoh, izohni o'chirish, izohlarni o'chirish/yoqish, reaksiyalar soni, tomoshabinni jim qilish yoki efirdan chiqarish, bosiladigan havola kartasi · Instagram mahsulot belgilash — yangi ig_shop: katalogdan mahsulot qidirish, post va Reels'ga mahsulot belgilash, 2026-12-16 dan mahsulot havolasi (product_url — masalan hamkor/affiliate havolasi) bilan ham, rad etilgan mahsulotni qayta ko'rib chiqishga yuborish, rasm va Reels'ni e'lon qilishda ham belgilash (ig_publish product_tags)"
+  "zip": "https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.47.0/BIM_Muhandis_MCP_v1.47.0.zip",
+  "zip_sha256": "e56fcd72bfc95891b8800a11bac33fff6c8589b126f75b65365fa8dd960e84cd",
+  "notes": "1.47.0: MCP oynasi soddalashtirildi — bo'limlar: Profil, Holat, Sun'iy intellekt, Dasturlar, Sayt, Sozlamalar, Jurnal, Foydali saytlar, Biz haqimizda; har sozlama faqat bitta bo'limda (AI sozlamalari — «Sun'iy intellekt»da, dasturlarniki — «Dasturlar»da, sayt va «Ekran» — «Sayt»da, qolgani — «Sozlamalar»da) · «Sayt» bo'limida «Saytga bog'lanish» tugmasi (Google hisobi bilan; faqat litsenziyasi bor hisoblar kiradi) · «Ekran»: saytdagi sichqoncha kompyuterdagi sichqonchaga halaqit bermaydi — kursor faqat bosish, sudrash va aylantirishda bir lahzaga o'tib joyiga qaytadi; yangi «Sichqoncha» sozlamasi: Alohida / Kompyuterdagi odam ustun / Sayt ustun"
 }
