@@ -1,0 +1,139 @@
+# BIM Muhandis Agent — yig'ish va chiqarish (ochiq repoda: GitHub Actions bepul).
+# Manba kodi yopiq BimMuhandis reposidan SOURCE_TOKEN bilan olinadi; bu yerga faqat tayyor o'rnatuvchi, ZIP va agent/version.json chiqadi.
+# Ishga tushirish: Actions → «agent-build» → Run workflow (yoki API orqali workflow_dispatch).
+#   ref = main      — yig'adi, Windowsda o'rnatib ochib ko'radi va (versiya yangi bo'lsa) chiqaradi: o'rnatilgan agentlar o'zi yangilanadi
+#   ref = boshqa    — faqat yig'ish va ochib ko'rish sinovi, hech narsa chiqmaydi
+# Oxirgi 3 ta agent relizi qoladi, eskilari avtomatik o'chiriladi.
+name: agent-build
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "Manba shoxi yoki commit (sukut main; boshqasi — faqat sinov, chiqarilmaydi)"
+        default: main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: agent-build
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: pwsh
+        working-directory: bm
+    steps:
+      - name: Manba kodi (yopiq repo)
+        uses: actions/checkout@v4
+        with:
+          repository: BIM-Muhandis/BimMuhandis
+          ref: ${{ inputs.ref }}
+          token: ${{ secrets.SOURCE_TOKEN }}
+          persist-credentials: false
+          path: bm
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: |
+            8.0.x
+
+      - name: Versiya
+        id: v
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [xml]$p = Get-Content src/BimMuhandis.Agent/BimMuhandis.Agent.csproj
+          $ver = ($p.Project.PropertyGroup | ForEach-Object { $_.Version } | Where-Object { $_ } | Select-Object -First 1)
+          "ver=$ver" >> $env:GITHUB_OUTPUT
+          "rel=${{ github.repository }}" >> $env:GITHUB_OUTPUT
+          gh release view "agent-v$ver" --repo ${{ github.repository }} *> $null
+          if ($LASTEXITCODE -eq 0) { "exists=1" >> $env:GITHUB_OUTPUT; Write-Host "$ver allaqachon chiqarilgan — faqat yig'ish sinovi." } else { "exists=0" >> $env:GITHUB_OUTPUT }
+          exit 0
+
+      - name: Inno Setup
+        run: choco install innosetup -y --no-progress
+
+      - name: Yig'ish
+        run: |
+          ./build-agent.ps1 -Ci -Installer
+          if ($LASTEXITCODE -ne 0 -or -not (Test-Path 'dist-agent/version.json')) { throw "yig'ilmadi" }
+
+      # Buzuq versiya mijozlarga chiqmasin: tayyor o'rnatuvchi jim o'rnatiladi (avtomatik yangilanishdagi kabi), dastur ochiladi,
+      # oynasi borligi va jurnalda xato yo'qligi tekshiriladi.
+      - name: Windowsda o'rnatib, ochib ko'rish
+        timeout-minutes: 6
+        run: |
+          $ver = '${{ steps.v.outputs.ver }}'
+          $setup = (Resolve-Path "dist-agent/BimMuhandisAgent-Setup-$ver.exe").Path
+          $p = Start-Process $setup -ArgumentList '/VERYSILENT', '/SUPPRESSMSGBOXES', '/NORESTART', '/LANG=uz' -PassThru
+          if (-not $p.WaitForExit(120000)) { throw "o'rnatuvchi 2 daqiqada tugamadi" }
+          if ($p.ExitCode -ne 0) { throw "o'rnatuvchi xato kodi: $($p.ExitCode)" }
+          $exe = Join-Path $env:LOCALAPPDATA 'Programs\BIM Muhandis Agent\BimMuhandisAgent.exe'
+          if (-not (Test-Path $exe)) { throw "o'rnatilgan dastur topilmadi: $exe" }
+          $fv = (Get-Item $exe).VersionInfo.FileVersion
+          if ("$fv" -notlike "$ver*") { throw "o'rnatilgan versiya $fv, kutilgan $ver" }
+          Start-Sleep -Seconds 5
+          if (-not (Get-Process BimMuhandisAgent -ErrorAction SilentlyContinue)) { Start-Process $exe }
+          $h = 0; $title = ''
+          foreach ($i in 1..30) {
+            Start-Sleep -Seconds 2
+            $a = Get-Process BimMuhandisAgent -ErrorAction SilentlyContinue | Select-Object -First 1
+            if ($a -and $a.MainWindowHandle -ne 0) { $h = $a.MainWindowHandle; $title = $a.MainWindowTitle; break }
+          }
+          Start-Sleep -Seconds 15
+          $a = Get-Process BimMuhandisAgent -ErrorAction SilentlyContinue | Select-Object -First 1
+          $log = Get-ChildItem (Join-Path $env:APPDATA 'BimMuhandis\logs') -Filter *.log -ErrorAction SilentlyContinue | Get-Content -Encoding UTF8
+          Write-Host '--- jurnal ---'; $log | Select-Object -Last 60 | Out-Host
+          if (-not $a) { throw "dastur ochilgach yopilib qoldi" }
+          if ($h -eq 0) { throw "dastur oynasi 60 soniyada ochilmadi" }
+          if (-not $a.Responding) { throw "dastur oynasi javob bermayapti" }
+          $err = @($log | Where-Object { $_ -match '\[ERROR\]' })
+          if ($err.Count) { throw "jurnalda $($err.Count) ta xato: $($err[0])" }
+          Write-Host "Ochildi: «$title», versiya $fv, xotira $([math]::Round($a.WorkingSet64 / 1MB)) MB" -ForegroundColor Green
+          $a | Stop-Process -Force
+
+      - name: Chiqarish (release + agent/version.json)
+        if: inputs.ref == 'main' && steps.v.outputs.exists == '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $ver = '${{ steps.v.outputs.ver }}'; $rel = '${{ steps.v.outputs.rel }}'
+          $notes = (Get-Content dist-agent/version.json -Raw -Encoding UTF8 | ConvertFrom-Json).notes
+          if (-not $notes) { throw "installer/agent/notes.txt da «${ver}:» satri yo'q — mijozlar nima yangiligini ko'rmaydi" }
+          $notes = $notes + "`n`nO'rnatish: BIM_Muhandis_Agent_v$ver.zip ni yuklab chiqarib oling → «BIM Muhandis Agent - O'rnatish.exe». O'chirish: «BIM Muhandis Agent - O'chirish.cmd». Revit, AutoCAD va LIRA bilan ishlash uchun BIM Muhandis MCP ham o'rnatilgan bo'lsin."
+          Set-Content dist-agent/notes.md $notes -Encoding UTF8
+          gh release create "agent-v$ver" "dist-agent/BIM_Muhandis_Agent_v$ver.zip" "dist-agent/BimMuhandisAgent-Setup-$ver.exe" --repo $rel --title "BIM Muhandis Agent $ver" --latest=false --notes-file dist-agent/notes.md
+          if ($LASTEXITCODE -ne 0) { throw "release yaratilmadi" }
+          $content = [Convert]::ToBase64String([IO.File]::ReadAllBytes("$PWD/dist-agent/version.json"))
+          $t = 'agent/version.json'
+          $sha = gh api "repos/$rel/contents/$t" --jq .sha 2>$null
+          $put = @('api', '-X', 'PUT', "repos/$rel/contents/$t", '-f', "message=BIM Muhandis Agent $ver", '-f', "content=$content")
+          if ($LASTEXITCODE -eq 0 -and $sha) { $put += @('-f', "sha=$sha") }
+          gh @put | Out-Null
+          if ($LASTEXITCODE -ne 0) { throw "$t yangilanmadi" }
+          Write-Host "Chiqarildi: agent-v$ver" -ForegroundColor Green
+
+      # faqat oxirgi 3 ta agent relizi qoladi; o'chirilganlarning yuklanishlari agent/stats.json ga qo'shiladi (hisoblagich kamaymaydi)
+      - name: Eski versiyalar va GitHub sahifasi
+        if: inputs.ref == 'main' && steps.v.outputs.exists == '0'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $ver = '${{ steps.v.outputs.ver }}'; $rel = '${{ steps.v.outputs.rel }}'
+          $rows = gh api "repos/$rel/releases?per_page=100" --paginate --jq '.[] | select(.draft|not) | select(.tag_name|test("^agent-v[0-9]+([.][0-9]+)+$")) | "\(.tag_name) \([.assets[].download_count] | add // 0)"'
+          if ($LASTEXITCODE -ne 0) { throw "relizlar o'qilmadi" }
+          $old = $rows | ForEach-Object { $p = $_ -split ' '; [pscustomobject]@{ Tag = $p[0]; Ver = [version]($p[0] -replace '^agent-v', ''); Dl = [long]$p[1] } } | Sort-Object Ver -Descending | Select-Object -Skip 3
+          $addDeleted = 0L
+          foreach ($o in $old) {
+            gh release delete $o.Tag --repo $rel --yes --cleanup-tag
+            if ($LASTEXITCODE -eq 0) { $addDeleted += $o.Dl; Write-Host "o'chirildi: $($o.Tag)" }
+          }
+          ./installer/mcp/update-stats.ps1 -Rel $rel -Prefix agent -AddDeleted $addDeleted
+          ./installer/agent/publish-page.ps1 -Rel $rel -Ver $ver
