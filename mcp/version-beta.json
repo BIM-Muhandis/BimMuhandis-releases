@@ -1,8 +1,8 @@
 {
-  "version": "1.47.7",
+  "version": "1.47.8",
   "exe": "",
   "sha256": "",
-  "zip": "https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.47.7/BIM_Muhandis_MCP_v1.47.7.zip",
-  "zip_sha256": "b5f7a657bb8347dfa0219769cab064e49d7344e04d5ab68b3240d291e4d22b59",
-  "notes": "1.47.7: saytdan bosilgan har bir plagin buyrug'i ishlaydi — «Sevimlilar» bo'limi tanlangan bo'lsa ham, tugma lentada yashirin bo'lsa ham · sayt shu kompyuterda ochilganda: dispetcher qidiruvi va «Свойства» maydonlariga yozish, ro'yxatni aylantirish, vidni ikki marta bosib ochish, o'ng tugma menyusi va undagi bandlar ishlaydi; panelga yozilgandan keyin ham chizmada tanlash va surish darhol ishlaydi · Delete/Backspace faqat oxirgi bosish chizmada bo'lsa yuboriladi — element tasodifan o'chib ketmaydi · strelkali tugmalar saytda ham Revit'dagidek oxirgi ishlatilgan buyruqni ko'rsatadi"
+  "zip": "https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.47.8/BIM_Muhandis_MCP_v1.47.8.zip",
+  "zip_sha256": "f0aeaafcfcf4bfbfc46d43a0fcb03419c244e5ee4d9d90e599529f19dacf938a",
+  "notes": "1.47.8: sayt shu kompyuterda ochilganda plagin oynasidagi maydonlarga yozish ishonchli bo'ldi — Tab bilan keyingi maydonga o'tish, maydon o'zi tanlangan holda ochilgan oynaga darhol yozish, jadval kataklari, Ctrl+A / C / V / X · Ctrl+X ham Delete kabi himoyalangan: panel maydoniga yozayotganda chizmadagi elementlar qirqilib ketmaydi · ruxsat berilgan mehmondan «Ekran» PIN'i har doim so'raladi, o'z kompyuteri ko'rinishida fayl va bufer amallari yopiq · sayt kun bo'yi ochiq tursa ham yangilanish o'rnatiladi"
 }
