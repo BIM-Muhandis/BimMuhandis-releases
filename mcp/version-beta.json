@@ -1,8 +1,8 @@
 {
-  "version": "1.47.4",
+  "version": "1.47.9",
   "exe": "",
   "sha256": "",
-  "zip": "https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.47.4/BIM_Muhandis_MCP_v1.47.4.zip",
-  "zip_sha256": "e3ae0ee5e49c563068128cbff61a4df8e5f1e90d152622244c1ff1af5bc970ed",
-  "notes": "1.47.4: MCP oynasi soddalashtirildi — bo'limlar: Profil, Holat, Sun'iy intellekt, Dasturlar, Sayt, Sozlamalar, Jurnal, Foydali saytlar, Biz haqimizda; har sozlama faqat bitta bo'limda (AI sozlamalari — «Sun'iy intellekt»da, dasturlarniki — «Dasturlar»da, sayt va «Ekran» — «Sayt»da, qolgani — «Sozlamalar»da) · «Sayt» bo'limida «Saytga bog'lanish» tugmasi (Google hisobi bilan; faqat litsenziyasi bor hisoblar kiradi) · «Ekran»: saytdagi sichqoncha kompyuterdagi sichqonchaga halaqit bermaydi — kursor faqat bosish, sudrash va aylantirishda bir lahzaga o'tib joyiga qaytadi; yangi «Sichqoncha» sozlamasi: Alohida / Kompyuterdagi odam ustun / Sayt ustun · oyna tor bo'lganda va ruscha/inglizcha matnda tugmalar va ro'yxatlar chetdan chiqib ketmaydi; chap menyu ixchamroq · sayt rejimi: plagin buyrug'i bajarilmasa, sababi aniq aytiladi (loyiha ochilmagan yoki buyruq faqat sayt orqali ishlaydi) · Revit 2026: saytning «BIM Muhandis» bo'limidan va AI orqali bosilgan, lentada yashirin turgan plagin tugmalari (guruh filtri yashirgan panel, «Xizmat» paneli) endi ishga tushadi — oldin Revit ularni qabul qilib, bajarmasdi · Revit 2025–2027: AI jadval matnini (kirillcha) buzmasdan o'qiydi; Revit ulagichi har yil uchun o'sha yilning eng birinchi yangilanishi API'si bilan yig'iladi — eski yangilanishlarda ham ishonchli"
+  "zip": "https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.47.9/BIM_Muhandis_MCP_v1.47.9.zip",
+  "zip_sha256": "01b1ad22d61bb57ee82b661386c2598d6f70f01f10fde8d1f2fd2557b2dde0b8",
+  "notes": "1.47.9: sayt shu kompyuterda ochilganda plagin oynasidagi maydonlarga yozish ishonchli bo'ldi — Tab bilan keyingi maydonga o'tish, maydon o'zi tanlangan holda ochilgan oynaga darhol yozish, jadval kataklari, Ctrl+A / C / V / X · Ctrl+X ham Delete kabi himoyalangan: panel maydoniga yozayotganda chizmadagi elementlar qirqilib ketmaydi · ruxsat berilgan mehmondan «Ekran» PIN'i har doim so'raladi, o'z kompyuteri ko'rinishida fayl va bufer amallari yopiq · sayt kun bo'yi ochiq tursa ham yangilanish o'rnatiladi"
 }
