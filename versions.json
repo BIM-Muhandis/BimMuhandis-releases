@@ -1,6 +1,15 @@
 {
   "versions": [
     {
+      "version": "0.99.434",
+      "date": "2026-12-22",
+      "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.434.exe",
+      "sha256": "278d8e9fb5417ccf561cbe84a8b780a90f2b14d8d6898a2b39930b0f2323b149",
+      "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.434.zip",
+      "zip_sha256": "b0b7eac2aeb7ec1d4e149792f345e9fd2cb3b1473c2fc8a51ecb540dd177e85c",
+      "notes": "Rigel va ko'p qavatli kolonna oynalari: kataklarda hisoblash ishlaydi, Revitdagidek. «=80*10» yozib Enter bosilsa, 800 bo'ladi. +, -, *, /, qavs va kasr son yozish mumkin, shayba o'lchamida ham («=35*2×70×20»). Hisoblab bo'lmasa, eski qiymat qaytadi.\nKo'p qavatli kolonna: list, pozitsiyalar, sonlar va po'lat sarfi faqat belgilangan kolonnalarniki. Marka belgilanmagan kolonnada ham bo'lsa (masalan, o'sha o'lchamdagi, lekin boshqacha armaturalangan), belgilanganlarga yangi marka beriladi va natijada yoziladi. Oynada band marka yozilsa, ogohlantiradi.\nKo'p qavatli kolonna spetsifikatsiyasi: bir xil sterjenga ikki xil raqam berilmaydi, soni doim butun chiqadi. Bitta markadagi kolonnalar armaturasi har xil bo'lib qolsa, plagin buni yozadi.\nKo'p qavatli kolonna listi: uzellar (nahlyost, svarka, mufta, shayba) endi oxirgi kesimdan keyin, pastda ketma-ket turadi. Joy bo'lmasa, jadvallar ostiga tushadi, list tepasiga chiqib ketmaydi.\nKolonna va rigel listlari, 2D va 3D: armatura rangini «Арматура_Тип_Ø…» filtrlari beradi (yoqilgan turadi). Plaginning «BM_Арматура_Ø…» filtrlari loyihadan olib tashlanadi.\nRigel oynasi: yuqori, pastki, yon va qo'shimcha sterjenlarning har biriga o'z shayba o'lchami qo'yiladi. «avto» tursa, o'lcham shu sterjenning o'z diametridan olinadi. Qo'shimcha sterjenning ankerovka uzunligi ham alohida yoziladi.\nRigel: qo'shimcha sterjenlar asosiy sterjenlar bilan bitta qatorda, ularning orasida turadi. Sig'masa ikkinchi qatorga tushadi va natijada yoziladi.\nRigel listi: kesim belgisi rigel ichiga kirmaydi, raqami strelka tomonida turadi. Shayba ko'ndalang rigel orqasida ham ko'rinadi. Kesim tepasidagi o'lcham rigelga yaqin turadi. Kesimlar tartib bilan bitta qatorda, sarlavhalari bir balandlikda. Bo'ylama kesimda qo'shimcha sterjenlarning alohida uzunlik o'lchamlari qo'yilmaydi, uzunligi spetsifikatsiyada. O'q bo'lmagan modelda umumiy uzunlik oldingi qatorga yopishib turadi."
+    },
+    {
       "version": "0.99.432",
       "date": "2026-12-22",
       "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.432.exe",
@@ -17,15 +26,6 @@
       "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.430.zip",
       "zip_sha256": "72e11c688f8695f72c2ff046ef55fe08032785623881e9f829903b63ff607a45",
       "notes": "Lenta: strelkali tugmalar oxirgi ishlatilgan buyruqni eslab qoladi va uning rasmi bilan nomini ko'rsatib turadi — Revit qayta ochilganda ham.\nLentadan «DWG'dan karkas» va eski «Kolonna armaturasi» olindi (kerak bo'lsa: Sozlamalar → Buyruq qidirish). Kolonna uchun — «Ko'p qavatli kolonna».\nUchta tugma nomi aniqroq bo'ldi: «Serdechnik va peremichka», «Tanlov bo'yicha kesish», «To'rtburchak bo'yicha kesish»."
-    },
-    {
-      "version": "0.99.429",
-      "date": "2026-12-22",
-      "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.429.exe",
-      "sha256": "d504638228a5943f624a5010d092242056df29f9a27444bb65a3bf4c4939b805",
-      "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.429.zip",
-      "zip_sha256": "f84ce481f215d4d119a323f6014374f86b092c7399478b3aaaacd086e86ab8a9",
-      "notes": "Ko'p qavatli kolonna kesimlari: o'rtadagi xomutlar (shpilkalar) ikkala yo'nalishda ham har kesimda ko'rinadi.\nKolonna listi: bo'ylama ko'rinishda faqat kolonnaning o'z armaturasi qoladi — devor, plita va rigel armaturasi yashiriladi."
     }
   ]
 }
