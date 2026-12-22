@@ -1,6 +1,15 @@
 {
   "versions": [
     {
+      "version": "0.99.427",
+      "date": "2026-12-22",
+      "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.427.exe",
+      "sha256": "22aa9de16ab1ee5bf1eba560ece6c0aa979f5a2f34460ad3d5582966cc2edf8c",
+      "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.427.zip",
+      "zip_sha256": "f72b9b61b93dfc80fa553cca02ecdb3e4f43ab426393b1aff8219459549e014c",
+      "notes": "Ko'p qavatli kolonna listi: bir tomoni doim standart — eni 420, sig'masa 594 (oldin 425, 520 kabi enlar chiqardi).\nKo'p qavatli kolonna: eng tepadagi kesim qiyalikdan yuqoridan, rigel ostidan taxminan 400 mm pastdan olinadi.\nKo'p qavatli kolonna kesimlari: o'rtadagi va burchakdagi sterjenlarning hammasiga o'lcham qo'yiladi, o'rtadagi xomut (shpilka) ko'rinadi."
+    },
+    {
       "version": "0.99.426",
       "date": "2026-12-22",
       "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.426.exe",
@@ -17,15 +26,6 @@
       "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.425.zip",
       "zip_sha256": "624da074e4bc46b6940c4d07303cd5b9721eab3061baa4b298bca88006c5003d",
       "notes": "Revit 2026: «Buyruq qidirish», «Sevimlilar», shaxsiy kabinet, AI yordamchi va ko'rinish yorlig'idagi tugma orqali tanlangan buyruq lentada yashirin bo'lsa ham (guruh filtri yashirgan panel yoki «Xizmat» paneli) endi ochiladi. Oldin Revit 2026 buyruqni qabul qilib, hech narsa qilmasdi (Revit 2024 da bu muammo yo'q edi).\nRevit 2025–2027: AI yordamchi jadvaldagi kirillcha matnni buzmasdan o'qiydi (BOMsiz eksportda .NET 8 da harflar «?» bo'lib qolishi mumkin edi).\nHar bir Revit yili uchun plagin o'sha yilning eng birinchi yangilanishi API'si bilan yig'iladi: Revit 2026.0 yoki 2025.0 kabi eski yangilanishlarda ham barcha buyruqlar ishonchli ishlaydi."
-    },
-    {
-      "version": "0.99.423",
-      "date": "2026-12-21",
-      "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.423.exe",
-      "sha256": "a895e84781eb65ae8df4f8ba56f7afda5a3e263511a936397a5bb6829f27f308",
-      "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.423.zip",
-      "zip_sha256": "b851ff41fc56460b747806d873402785fc367af7236fb5cdb680cfa39f1b8e5e",
-      "notes": "Rigel armaturasi oynasi ixchamroq: yuqori, pastki, o'rtadagi va yon sterjenlar hamda xomut bitta jadvalda (har qatlam bitta satr, oldida yoqish belgisi); kam ishlatiladigan sozlamalar «Kengaytirilgan» ichida. Bo'ylama kesimda svarka «mufta» deb yozilmaydi.\nBir xil rigellardan biri oldin markalangan bo'lsa, qolganlariga ham shu marka yoziladi: listdagi soni (materiallar, po'lat sarfi, 9-izoh) to'g'ri chiqadi, ular keyin boshqa marka olib qolmaydi.\nKesimi ham eni, ham balandligi bo'yicha o'zgaradigan rigel zanjirida pastki sterjen butun oraliq bo'ylab 22 mm ko'tarilib qolmaydi va nahlyostda ikki sterjen bir joyga tushmaydi.\nSozlamada xato bo'lsa (sterjenlar kesimga sig'maydi, nahlyost ruxsat etilgan zonaga tushmaydi) shu marka — zanjir bo'lsa butun zanjiri — armaturalanmaydi: eski armaturasi, markasi va listi o'zgarmaydi (oldin rigel bo'sh qolardi). Ogohlantirishda har markaning o'z xatosi yoziladi."
     }
   ]
 }
