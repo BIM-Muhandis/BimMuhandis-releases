@@ -10,17 +10,17 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.47.4/BIM_Muhandis_MCP_v1.47.4.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.47.4-2E7D32?style=for-the-badge&logo=github" alt="ZIP yuklab olish"></a>
+  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.47.11/BIM_Muhandis_MCP_v1.47.11.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.47.11-2E7D32?style=for-the-badge&logo=github" alt="ZIP yuklab olish"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/stargazers"><img src="https://img.shields.io/github/stars/BIM-Muhandis/BimMuhandis-releases?style=social" alt="GitHub stars"></a>
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FBIM-Muhandis%2FBimMuhandis-releases%2Fmain%2Fmcp%2Fstats.json&query=%24.downloads&label=yuklab%20olingan&color=2E7D32" alt="yuklab olingan">
-  <img src="https://img.shields.io/badge/versiya-1.47.4-1F3A5F" alt="versiya">
+  <img src="https://img.shields.io/badge/versiya-1.47.11-1F3A5F" alt="versiya">
   <img src="https://img.shields.io/badge/tool'lar-2231-2E7D32" alt="tool'lar">
   <img src="https://img.shields.io/badge/2022–2027-0277BD" alt="2022–2027">
   <img src="https://img.shields.io/badge/Windows-x64-555" alt="Windows">
-  <img src="https://img.shields.io/badge/yangilangan-22.12.2026-6A1B9A" alt="yangilangan">
+  <img src="https://img.shields.io/badge/yangilangan-23.12.2026-6A1B9A" alt="yangilangan">
 </p>
 
 <p align="center">
@@ -110,18 +110,17 @@ Grok, Meta Muse, ChatGPT (veb), Perplexity: MCP oynasi → «AI ilovalar» → *
 **O'chirish:** ZIP'dagi **`BIM Muhandis MCP - O'chirish.exe`** ni ikki marta bosing → «O'chirish». Hammasi o'chadi, BIM Muhandis plaginiga tegilmaydi.  
 <sub>Yangilanish avtomatik: MCP oynasida «Yangilash» → «Yuklanmoqda…» → Revit va Claude'ni qayta oching.</sub>
 
-## Oxirgi versiya — 1.47.4 (22.12.2026)
+## Oxirgi versiya — 1.47.11 (23.12.2026)
 
 BIM Muhandis MCP — AI ilovalar (Claude, ChatGPT, Gemini, Microsoft Copilot, Grok, Kimi, Qwen, Meta Muse, DeepSeek, Perplexity, Cursor, Windsurf, LM Studio, Cline) uchun Revit, AutoCAD / Civil 3D, Navisworks, Tekla Structures, SketchUp, LIRA-SAPR, SCAD Office, SAP2000 / ETABS, Robot, SOLIDWORKS, Photoshop, CorelDRAW 2022–2027 va Word / Excel / PowerPoint ulagichi.
 
 O'rnatish: ZIP'ni chiqarib oling → «BIM Muhandis MCP - O'rnatish.exe» → Claude va Revit'ni qayta oching. AI ilovalar o'zi ulanadi. To'liq o'chirish: «BIM Muhandis MCP - O'chirish.exe».
 
-- MCP oynasi soddalashtirildi — bo'limlar: Profil, Holat, Sun'iy intellekt, Dasturlar, Sayt, Sozlamalar, Jurnal, Foydali saytlar, Biz haqimizda; har sozlama faqat bitta bo'limda (AI sozlamalari — «Sun'iy intellekt»da, dasturlarniki — «Dasturlar»da, sayt va «Ekran» — «Sayt»da, qolgani — «Sozlamalar»da)
-- «Sayt» bo'limida «Saytga bog'lanish» tugmasi (Google hisobi bilan; faqat litsenziyasi bor hisoblar kiradi)
-- «Ekran»: saytdagi sichqoncha kompyuterdagi sichqonchaga halaqit bermaydi — kursor faqat bosish, sudrash va aylantirishda bir lahzaga o'tib joyiga qaytadi; yangi «Sichqoncha» sozlamasi: Alohida / Kompyuterdagi odam ustun / Sayt ustun
-- oyna tor bo'lganda va ruscha/inglizcha matnda tugmalar va ro'yxatlar chetdan chiqib ketmaydi; chap menyu ixchamroq
-- sayt rejimi: plagin buyrug'i bajarilmasa, sababi aniq aytiladi (loyiha ochilmagan yoki buyruq faqat sayt orqali ishlaydi)
-- Revit 2026: saytning «BIM Muhandis» bo'limidan va AI orqali bosilgan, lentada yashirin turgan plagin tugmalari (guruh filtri yashirgan panel, «Xizmat» paneli) endi ishga tushadi — oldin Revit ularni qabul qilib, bajarmasdi
-- Revit 2025–2027: AI jadval matnini (kirillcha) buzmasdan o'qiydi; Revit ulagichi har yil uchun o'sha yilning eng birinchi yangilanishi API'si bilan yig'iladi — eski yangilanishlarda ham ishonchli
+- sayt shu kompyuterda ochilganda plagin oynasidagi maydonlarga yozish ishonchli bo'ldi — Tab bilan keyingi maydonga o'tish, maydon o'zi tanlangan holda ochilgan oynaga darhol yozish, jadval kataklari, Ctrl+A / C / V / X
+- Ctrl+X ham Delete kabi himoyalangan: panel maydoniga yozayotganda chizmadagi elementlar qirqilib ketmaydi
+- ruxsat berilgan mehmondan «Ekran» PIN'i har doim so'raladi, o'z kompyuteri ko'rinishida fayl va bufer amallari yopiq
+- Revit'ni band qilib turgan oyna kichraytirilgan bo'lsa, saytda o'zi ochilib ko'rinadi
+- internet uzoq uzilib qaytsa, bulut ko'prigi yangi manzilni o'zi oladi
+- sayt kun bo'yi ochiq tursa ham yangilanish o'rnatiladi
 
 <sub>© BIM Muhandis jamoasi — Keldiyor Shokir Toshtemirov, Shohruh O'tkir O'rozov</sub>
