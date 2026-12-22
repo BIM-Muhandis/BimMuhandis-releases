@@ -1,8 +1,8 @@
 {
-  "version": "1.47.6",
+  "version": "1.47.7",
   "exe": "",
   "sha256": "",
-  "zip": "https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.47.6/BIM_Muhandis_MCP_v1.47.6.zip",
-  "zip_sha256": "f0a043edbc6c759b65f3e9619ebed241fb572e63b8ec7d25020918d973263939",
-  "notes": "1.47.6: sayt shu kompyuterning o'zida ochilsa — Revit oynasi (plagin oynalari bilan) saytda jonli, tiniq ko'rinadi va shu yerdan boshqariladi: «ko'zgu ichida ko'zgu» yo'q, sichqonchangiz joyida qoladi · «Plagin» bo'limi: Arxitektura, Konstruksiyalar, Sevimlilar va boshqa bo'limlar darhol almashadi, panellar Revit'dagidek yig'ilgan · saytdan bosilgan plagin buyrug'i plagin o'rnatilmagan yoki litsenziyasiz kompyuterda ham ishlaydi, plaginning yangi versiyasi 2 soat ichida o'zi yuklanadi"
+  "zip": "https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.47.7/BIM_Muhandis_MCP_v1.47.7.zip",
+  "zip_sha256": "b5f7a657bb8347dfa0219769cab064e49d7344e04d5ab68b3240d291e4d22b59",
+  "notes": "1.47.7: saytdan bosilgan har bir plagin buyrug'i ishlaydi — «Sevimlilar» bo'limi tanlangan bo'lsa ham, tugma lentada yashirin bo'lsa ham · sayt shu kompyuterda ochilganda: dispetcher qidiruvi va «Свойства» maydonlariga yozish, ro'yxatni aylantirish, vidni ikki marta bosib ochish, o'ng tugma menyusi va undagi bandlar ishlaydi; panelga yozilgandan keyin ham chizmada tanlash va surish darhol ishlaydi · Delete/Backspace faqat oxirgi bosish chizmada bo'lsa yuboriladi — element tasodifan o'chib ketmaydi · strelkali tugmalar saytda ham Revit'dagidek oxirgi ishlatilgan buyruqni ko'rsatadi"
 }
