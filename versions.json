@@ -1,6 +1,15 @@
 {
   "versions": [
     {
+      "version": "0.99.430",
+      "date": "2026-12-22",
+      "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.430.exe",
+      "sha256": "92a14a01972a81dd1e2833fabfe960fb0714b927824d6a6eb1b2b4fac5ca2539",
+      "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.430.zip",
+      "zip_sha256": "72e11c688f8695f72c2ff046ef55fe08032785623881e9f829903b63ff607a45",
+      "notes": "Lenta: strelkali tugmalar oxirgi ishlatilgan buyruqni eslab qoladi va uning rasmi bilan nomini ko'rsatib turadi — Revit qayta ochilganda ham.\nLentadan «DWG'dan karkas» va eski «Kolonna armaturasi» olindi (kerak bo'lsa: Sozlamalar → Buyruq qidirish). Kolonna uchun — «Ko'p qavatli kolonna».\nUchta tugma nomi aniqroq bo'ldi: «Serdechnik va peremichka», «Tanlov bo'yicha kesish», «To'rtburchak bo'yicha kesish»."
+    },
+    {
       "version": "0.99.429",
       "date": "2026-12-22",
       "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.429.exe",
@@ -17,15 +26,6 @@
       "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.428.zip",
       "zip_sha256": "5af6b1d2e34953639972e843cfc3bd30110acd093746c86db85bd8d608352425",
       "notes": "Ko'p qavatli kolonna, «Shaxmat» yoqilganda: baland qatordagi nahlest yuqoridagi 1:6 bukilishga va qo'shni qavat sterjeniga tegmaydi; joy yetmasa past qatorga tushadi va ogohlantiradi.\nKo'p qavatli kolonna listi: kesim svarka yoki nahlest ustiga tushmaydi — qavatdagi eng yuqori ulanishdan tepada olinadi.\nKo'p qavatli kolonna listi: hamma pozitsiya belgilanadi — boshqa joyda ko'rinmaydigan sterjenlari bor qavatga «по» o'rniga o'z kesimi qo'yiladi.\nKo'p qavatli kolonna listi: Шб2 belgisi Шб1 bilan bir xil turadi, izohdagi shaxmat qadami to'g'ri yoziladi, «Узел Б» tushib qolmaydi."
-    },
-    {
-      "version": "0.99.427",
-      "date": "2026-12-22",
-      "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.427.exe",
-      "sha256": "22aa9de16ab1ee5bf1eba560ece6c0aa979f5a2f34460ad3d5582966cc2edf8c",
-      "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.427.zip",
-      "zip_sha256": "f72b9b61b93dfc80fa553cca02ecdb3e4f43ab426393b1aff8219459549e014c",
-      "notes": "Ko'p qavatli kolonna listi: bir tomoni doim standart — eni 420, sig'masa 594 (oldin 425, 520 kabi enlar chiqardi).\nKo'p qavatli kolonna: eng tepadagi kesim qiyalikdan yuqoridan, rigel ostidan taxminan 400 mm pastdan olinadi.\nKo'p qavatli kolonna kesimlari: o'rtadagi va burchakdagi sterjenlarning hammasiga o'lcham qo'yiladi, o'rtadagi xomut (shpilka) ko'rinadi."
     }
   ]
 }
