@@ -1,6 +1,15 @@
 {
   "versions": [
     {
+      "version": "0.99.426",
+      "date": "2026-12-22",
+      "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.426.exe",
+      "sha256": "a8237add887cddb85e5311e345e61fe049f0f04545f6b588832a2c2f5879b65c",
+      "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.426.zip",
+      "zip_sha256": "f1369855eeb8388f0e966383c4a7278f13345cd25c26f7a17bb7fb982cd5a504",
+      "notes": "Bir qatorda, kolonnalar orqali uchma-uch turgan rigellar birga tanlansa — bitta rigel: bitta marka, oynada bitta kartochka va butun qatorning bo'ylama kesimi, bitta list. Sozlama hammasiga birdan beriladi; oraliqlar har xil bo'lishi kerak bo'lsa — «Har oraliqqa alohida sozlama».\nYuqori sterjenlar kolonnalardan uzilmay o'tadi, konsol oldidagi kolonnada ham: konsol uchi ankerovkaga kalta bo'lsa, uchiga list qo'yiladi.\nNahlyost va 1:6 qayrilish yonma-yon tushganda sterjen «Форма арматурного стержня 1» degan nostandart shaklga aylanmaydi: spetsifikatsiya va «Ведомость деталей» to'liq chiqadi.\nBir xil markali rigellar qavatma-qavat armaturalansa, pozitsiya raqamlari, soni va po'lat sarfi hamma qavatda bir xil (oldin «варианты» chiqardi). Shu markaning armaturasi boshqacha rigeli qolgan bo'lsa — ogohlantiriladi.\nListda: shaybalar soni to'g'ri (ko'ndalang rigelniki qo'shilmaydi, sterjen soni kamaytirilganda eskisi qolib ketmaydi), konsolli rigelda himoya qatlami yoziladi, boshqa yo'nalishdagi rigel haqidagi noto'g'ri izoh olib tashlandi.\nKo'p qavatli kolonna: shayba o'lchami hamma katakda boshidan 70×70×20 turadi, strelkadan «avto» (4d × 4d × 0,75d) tanlansa bo'ladi, boshqa o'lchamni yozsa ham bo'ladi.\nKo'p qavatli kolonna: svarka va muftada 1:6 qayrilgan sterjenning pastki qismi 21 mm ga surilib qolmaydi, shu qavat xomuti ham kengayib ketmaydi.\nKo'p qavatli kolonna listi: eng tepada «по» o'rniga alohida kesim — oxirgi nahlyost tepasidan olinadi, eng yuqoridagi sterjen va xomut pozitsiyalari ko'rinadi; xomut qadami yozuvlari ustma-ust tushmaydi; o'ngdagi zanjir svarka va mufta qavatlarida ham plitada uzilmaydi."
+    },
+    {
       "version": "0.99.425",
       "date": "2026-12-22",
       "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.425.exe",
@@ -17,15 +26,6 @@
       "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.423.zip",
       "zip_sha256": "b851ff41fc56460b747806d873402785fc367af7236fb5cdb680cfa39f1b8e5e",
       "notes": "Rigel armaturasi oynasi ixchamroq: yuqori, pastki, o'rtadagi va yon sterjenlar hamda xomut bitta jadvalda (har qatlam bitta satr, oldida yoqish belgisi); kam ishlatiladigan sozlamalar «Kengaytirilgan» ichida. Bo'ylama kesimda svarka «mufta» deb yozilmaydi.\nBir xil rigellardan biri oldin markalangan bo'lsa, qolganlariga ham shu marka yoziladi: listdagi soni (materiallar, po'lat sarfi, 9-izoh) to'g'ri chiqadi, ular keyin boshqa marka olib qolmaydi.\nKesimi ham eni, ham balandligi bo'yicha o'zgaradigan rigel zanjirida pastki sterjen butun oraliq bo'ylab 22 mm ko'tarilib qolmaydi va nahlyostda ikki sterjen bir joyga tushmaydi.\nSozlamada xato bo'lsa (sterjenlar kesimga sig'maydi, nahlyost ruxsat etilgan zonaga tushmaydi) shu marka — zanjir bo'lsa butun zanjiri — armaturalanmaydi: eski armaturasi, markasi va listi o'zgarmaydi (oldin rigel bo'sh qolardi). Ogohlantirishda har markaning o'z xatosi yoziladi."
-    },
-    {
-      "version": "0.99.422",
-      "date": "2026-12-21",
-      "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.422.exe",
-      "sha256": "d4bd1f0507d8ad4a50e40afb92eee356fcc6fafca7c38d698db26a8970240321",
-      "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.422.zip",
-      "zip_sha256": "ca85952964f3451d85ed8c4196bc41509c697cc7c9cfebe99bca8dd93e98453a",
-      "notes": "Yangilanish oynasi faqat o'rnatilgan versiyadan keyin nima o'zgarganini ko'rsatadi (oldin eski versiyalarning uzun ro'yxati chiqardi); oyna o'zbek, rus va ingliz tilida.\n«Oldingi versiyaga qaytish» yana ishlaydi: ro'yxatda oxirgi barqaror versiyalar sanasi va o'zgarishlari bilan chiqadi (oldin «boshqa versiya yo'q» derdi).\n«Nima yangi» bo'limida oldingi 10 ta versiyaning o'zgarishlarini shu yerning o'zida ochib ko'rish mumkin («Oldingi versiyalar ▾»)."
     }
   ]
 }
