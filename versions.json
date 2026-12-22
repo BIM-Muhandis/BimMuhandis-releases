@@ -1,6 +1,15 @@
 {
   "versions": [
     {
+      "version": "0.99.425",
+      "date": "2026-12-22",
+      "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.425.exe",
+      "sha256": "7af23dcfb1d2860e7aef9d9d7bf34a8caeed4d979809a80a9304e179d33e0ee9",
+      "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.425.zip",
+      "zip_sha256": "624da074e4bc46b6940c4d07303cd5b9721eab3061baa4b298bca88006c5003d",
+      "notes": "Revit 2026: «Buyruq qidirish», «Sevimlilar», shaxsiy kabinet, AI yordamchi va ko'rinish yorlig'idagi tugma orqali tanlangan buyruq lentada yashirin bo'lsa ham (guruh filtri yashirgan panel yoki «Xizmat» paneli) endi ochiladi. Oldin Revit 2026 buyruqni qabul qilib, hech narsa qilmasdi (Revit 2024 da bu muammo yo'q edi).\nRevit 2025–2027: AI yordamchi jadvaldagi kirillcha matnni buzmasdan o'qiydi (BOMsiz eksportda .NET 8 da harflar «?» bo'lib qolishi mumkin edi).\nHar bir Revit yili uchun plagin o'sha yilning eng birinchi yangilanishi API'si bilan yig'iladi: Revit 2026.0 yoki 2025.0 kabi eski yangilanishlarda ham barcha buyruqlar ishonchli ishlaydi."
+    },
+    {
       "version": "0.99.423",
       "date": "2026-12-21",
       "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.423.exe",
@@ -17,15 +26,6 @@
       "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.422.zip",
       "zip_sha256": "ca85952964f3451d85ed8c4196bc41509c697cc7c9cfebe99bca8dd93e98453a",
       "notes": "Yangilanish oynasi faqat o'rnatilgan versiyadan keyin nima o'zgarganini ko'rsatadi (oldin eski versiyalarning uzun ro'yxati chiqardi); oyna o'zbek, rus va ingliz tilida.\n«Oldingi versiyaga qaytish» yana ishlaydi: ro'yxatda oxirgi barqaror versiyalar sanasi va o'zgarishlari bilan chiqadi (oldin «boshqa versiya yo'q» derdi).\n«Nima yangi» bo'limida oldingi 10 ta versiyaning o'zgarishlarini shu yerning o'zida ochib ko'rish mumkin («Oldingi versiyalar ▾»)."
-    },
-    {
-      "version": "0.99.421",
-      "date": "",
-      "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.421.exe",
-      "sha256": "c4c406078897245287b6875a5c11d6699e6065f82279093ee37219eb04d9f8ba",
-      "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.421.zip",
-      "zip_sha256": "766ed0be0abb9180d6b0bdab4d2554682b1870db29323c0364ba54b95a013206",
-      "notes": "Elementlarni belgilashni so'raydigan buyruqlar jadval yoki boshqa chizma bo'lmagan ko'rinish ochiq turganda Revit'ning «Сбой при выполнении внешней команды» xatosini bermaydi — «plan, kesim, fasad, 3D yoki listni oching» deb aytadi va bekor bo'ladi.\n«Buyruq qidirish» ro'yxatida xizmat buyruqlarining paneli «Xizmat» deb ko'rinadi (ichki nom emas)."
     }
   ]
 }
