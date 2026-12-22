@@ -1,8 +1,8 @@
 {
-  "version": "1.47.5",
+  "version": "1.47.6",
   "exe": "",
   "sha256": "",
-  "zip": "https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.47.5/BIM_Muhandis_MCP_v1.47.5.zip",
-  "zip_sha256": "5e2398a882a898231f48380be7de264283b2d608eae9efb2c5f5e33cba2c4c6d",
-  "notes": "1.47.5: sayt, «Plagin» bo'limi — bosilgan buyruq nimani kutayotgani, qaysi oyna ochilgani va natijasi saytda aniq ko'rinadi: Revit holati ekran oqimisiz, yengil so'rov bilan aniqlanadi"
+  "zip": "https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.47.6/BIM_Muhandis_MCP_v1.47.6.zip",
+  "zip_sha256": "f0a043edbc6c759b65f3e9619ebed241fb572e63b8ec7d25020918d973263939",
+  "notes": "1.47.6: sayt shu kompyuterning o'zida ochilsa — Revit oynasi (plagin oynalari bilan) saytda jonli, tiniq ko'rinadi va shu yerdan boshqariladi: «ko'zgu ichida ko'zgu» yo'q, sichqonchangiz joyida qoladi · «Plagin» bo'limi: Arxitektura, Konstruksiyalar, Sevimlilar va boshqa bo'limlar darhol almashadi, panellar Revit'dagidek yig'ilgan · saytdan bosilgan plagin buyrug'i plagin o'rnatilmagan yoki litsenziyasiz kompyuterda ham ishlaydi, plaginning yangi versiyasi 2 soat ichida o'zi yuklanadi"
 }
