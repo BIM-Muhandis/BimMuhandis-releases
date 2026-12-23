@@ -1,6 +1,15 @@
 {
   "versions": [
     {
+      "version": "0.99.438",
+      "date": "2026-12-23",
+      "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.438.exe",
+      "sha256": "ad1df3360edb7addaa54809eec2b5072068dbc6524f6a89ca2f4ec42b6ded8d7",
+      "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.438.zip",
+      "zip_sha256": "8dc3ef048cb285af98e53d0c1c1ec33a752022512faaa7a7ec9feaa7affadc73",
+      "notes": "Kolonna va rigel buyruqlari yanada tezroq ishlaydi: list o'lchami, belgilar va jadvallar ortiqcha qayta hisoblanmaydi. Chizma o'zgarmaydi.\nKolonna va rigel listlari, 2D va 3D: armatura pozitsiyasi bo'yicha rangda («Арматура_Поз.1…16» filtrlari yoqilgan). 17 va undan keyingi pozitsiyalar diametri bo'yicha rangda («Арматура_Тип_Ø…»).\nRigel: balandligi o'zgargan joyda yon sterjenlar pastki sterjenga parallel egiladi, shuning uchun pozitsiyalar kamayadi. Mufta sterjen uchining haqiqiy joyiga qo'yiladi.\nRigel listi: uzellar (Шайба, Узел муфты, Узел А, Узел Б) yonma-yon, 3D ko'rinishlar ulardan keyin turadi.\nRigel listi: 3D ko'rinishlar kattaroq (1:10, baland rigelda 1:12) va pozitsiya belgilarisiz; beton chizig'i ingichka kulrang.\n«Kolonna sxemasi» va «Rigel sxemasi» yangilandi: oynada listning haqiqiy kichik rasmi ko'rinadi. Bitta ixcham list chiqadi: bir xil qavatlar birlashtirilgan sxema, balandliklar bilan «1 - 1» kesim, spetsifikatsiya va izohlar. Qayta bosilsa shu list yangilanadi.\n«Vipusklar chizmasi» yangilandi: ikki bo'lim — fundamentdan chiqadigan va kolonnadan (qavat ustida) chiqadigan vipusklar. Oynada tanlangan markaning rasmi, balandliklari va ulanishi ko'rinadi. «Rigel va kolonna» ro'yxatida yangi «Kolonna vipusklari» tugmasi."
+    },
+    {
       "version": "0.99.437",
       "date": "2026-12-23",
       "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.437.exe",
@@ -17,15 +26,6 @@
       "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.436.zip",
       "zip_sha256": "97950b6f88411df8c2e611d15bba367d99fbaedfbcc95286b51ed98b3f584882",
       "notes": "Plita armaturasi: qiya chetli (trapetsiya, parallelogramm) va burilgan plitalarda ham armatura qo'yiladi. Oldin bunday plitalarning ayrimlarida Revit butun buyruqni bekor qilardi.\nPlita armaturasi: himoya qatlami yoki qalinligi o'zgarganda, plita surilganda nahlyost uzunligi saqlanadi. Nahlyost kerakligidan qisqa qolsa, plagin ogohlantiradi (burilgan, aks ettirilgan yoki nusxalangan plitada uni o'zi tuzatmaydi)."
-    },
-    {
-      "version": "0.99.434",
-      "date": "2026-12-22",
-      "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.434.exe",
-      "sha256": "278d8e9fb5417ccf561cbe84a8b780a90f2b14d8d6898a2b39930b0f2323b149",
-      "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.434.zip",
-      "zip_sha256": "b0b7eac2aeb7ec1d4e149792f345e9fd2cb3b1473c2fc8a51ecb540dd177e85c",
-      "notes": "Rigel va ko'p qavatli kolonna oynalari: kataklarda hisoblash ishlaydi, Revitdagidek. «=80*10» yozib Enter bosilsa, 800 bo'ladi. +, -, *, /, qavs va kasr son yozish mumkin, shayba o'lchamida ham («=35*2×70×20»). Hisoblab bo'lmasa, eski qiymat qaytadi.\nKo'p qavatli kolonna: list, pozitsiyalar, sonlar va po'lat sarfi faqat belgilangan kolonnalarniki. Marka belgilanmagan kolonnada ham bo'lsa (masalan, o'sha o'lchamdagi, lekin boshqacha armaturalangan), belgilanganlarga yangi marka beriladi va natijada yoziladi. Oynada band marka yozilsa, ogohlantiradi.\nKo'p qavatli kolonna spetsifikatsiyasi: bir xil sterjenga ikki xil raqam berilmaydi, soni doim butun chiqadi. Bitta markadagi kolonnalar armaturasi har xil bo'lib qolsa, plagin buni yozadi.\nKo'p qavatli kolonna listi: uzellar (nahlyost, svarka, mufta, shayba) endi oxirgi kesimdan keyin, pastda ketma-ket turadi. Joy bo'lmasa, jadvallar ostiga tushadi, list tepasiga chiqib ketmaydi.\nKolonna va rigel listlari, 2D va 3D: armatura rangini «Арматура_Тип_Ø…» filtrlari beradi (yoqilgan turadi). Plaginning «BM_Арматура_Ø…» filtrlari loyihadan olib tashlanadi.\nRigel oynasi: yuqori, pastki, yon va qo'shimcha sterjenlarning har biriga o'z shayba o'lchami qo'yiladi. «avto» tursa, o'lcham shu sterjenning o'z diametridan olinadi. Qo'shimcha sterjenning ankerovka uzunligi ham alohida yoziladi.\nRigel: qo'shimcha sterjenlar asosiy sterjenlar bilan bitta qatorda, ularning orasida turadi. Sig'masa ikkinchi qatorga tushadi va natijada yoziladi.\nRigel listi: kesim belgisi rigel ichiga kirmaydi, raqami strelka tomonida turadi. Shayba ko'ndalang rigel orqasida ham ko'rinadi. Kesim tepasidagi o'lcham rigelga yaqin turadi. Kesimlar tartib bilan bitta qatorda, sarlavhalari bir balandlikda. Bo'ylama kesimda qo'shimcha sterjenlarning alohida uzunlik o'lchamlari qo'yilmaydi, uzunligi spetsifikatsiyada. O'q bo'lmagan modelda umumiy uzunlik oldingi qatorga yopishib turadi."
     }
   ]
 }
