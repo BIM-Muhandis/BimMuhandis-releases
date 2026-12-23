@@ -1,8 +1,8 @@
 {
-  "version": "1.48.1",
+  "version": "1.48.2",
   "exe": "",
   "sha256": "",
-  "zip": "https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.48.1/BIM_Muhandis_MCP_v1.48.1.zip",
-  "zip_sha256": "547d026273fb6deac66b918a58163fe52d1b370e0408597c5c3e0c53e9fb60c2",
-  "notes": "1.48.1: saytda «LIRA» bo'limi — ochiq LIRA faylidagi armatura talabi o'qiladi, tavsiya qilingan kesim va diametrlarni o'zgartirib «Qo'llash» bosilsa, Revit'da karkas ko'tariladi va kolonna, rigel, plita, fundament armaturalanadi; qo'shimcha armatura qo'yilmagan joylar oxirida yoziladi · saytda «Semeystva oilasi» bo'limi — armatura shakllari, lyagushka, shpilka, zakladnoy detallar, KM va AR oilalari, spetsifikatsiya va uzellar ochiq loyihaga yuklanadi (Revit 2024 va yangisi) · saytdan berilgan buyruq Revit'ning ogohlantirish oynasida to'xtab qolmaydi · LIRA bir vaqtda bir nechta joydan (ikkita Revit, AI yordamchi, sayt) so'ralganda yopilib qolmaydi — so'rovlar navbat bilan boradi"
+  "zip": "https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.48.2/BIM_Muhandis_MCP_v1.48.2.zip",
+  "zip_sha256": "a25fa2b6c1dda0d8e70158a3cf5deb399521acc8bda4dd5bf3344c3e3149431b",
+  "notes": "1.48.2: qulflangan kompyuterni saytdan boshqarish tuzatildi — ikki monitorli kompyuterda sayt endi Windows PIN maydoni chiqadigan asosiy monitorni ko'rsatadi va boshqaradi (ilgari 2-monitor ochiq bo'lsa, bo'sh qora ekran ko'rinar, bosishlar ham o'sha yoqqa ketardi) · saytda «Qulfni ochish» maydoni: PIN yoki parolni telefon, planshet yoki boshqa kompyuterdan bitta joyga yozasiz, kompyuter qulf ekranini o'zi uyg'otib kiritadi (matn hech qayerda saqlanmaydi) · qulf paytida monitor o'chib tasvir qoraymaydi, aloqa jim qolsa o'zi qayta ulanadi · «Qulflangan ekran» xizmatini yangilash endi faqat xizmat haqiqatan o'zgarganda so'raladi"
 }
