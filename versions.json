@@ -1,6 +1,15 @@
 {
   "versions": [
     {
+      "version": "0.99.439",
+      "date": "2026-12-23",
+      "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.439.exe",
+      "sha256": "e3c95d4dce13cd4c100010e1f0d1bcf5ffae232f71c773614c0303479680432b",
+      "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.439.zip",
+      "zip_sha256": "fa4880587d5bacff7f7b5071fdf8eb210cc2ad4859f0c6c593b7ecbe18df490c",
+      "notes": "Yangi buyruq «Semeystva oilasi»: saytdagi oilalar kutubxonasi endi plaginda ham bor. Armatura shakllari, lyagushka, shpilka, xomut, zakladnoy detallar, prokat, markalar, spetsifikatsiyalar va tayyor uzellar rasmi bilan ko'rinadi. Tanlangani ochiq loyihaga yuklanadi yoki .rfa fayl qilib saqlanadi. Shablon oilalari Revit 2024 va undan yangisida ochiladi.\nLIRA oynasi yangilandi: armatura tanlash sahifasi saytdagidek. Plagin har guruhga diametr va qadam tavsiya qiladi, ularni o'zgartirish mumkin, yetmasa qizil bilan ko'rsatadi. Plita xaritasida qo'shimcha armatura kerak joylar ko'rinadi. «Qo'llash» karkasni ko'taradi va armaturalaydi.\nLIRA: ochilmagan .lir fayl LIRA'da o'zi ochiladi, oxirgi ishlatilgan fayllar ro'yxatdan tanlanadi. Siljishni saytda ham bitta tugma bilan loyihaga qarab qayta topish mumkin.\nLIRA bilan solishtirish aniqroq: egilgan va qo'shni rigeldan o'tgan sterjenlar ham hisobga olinadi. Oldin ayrim to'g'ri rigellar «yetmaydi» deb chiqardi.\n«Yaratilganini o'chirish» ankerlash plastinalari va yordamchi yozuvlarni ham o'chiradi, loyihada ortiqcha narsa qolmaydi."
+    },
+    {
       "version": "0.99.438",
       "date": "2026-12-23",
       "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.438.exe",
@@ -17,15 +26,6 @@
       "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.437.zip",
       "zip_sha256": "e88e4e553828e039e2a4ffb5dc0e9f42e0b0c528b4aeffda52f308333249643d",
       "notes": "Yangi buyruq «Seysmo poyas»: g'isht devorlar tepasiga (plita bo'lsa, plita tagiga) monolit temir-beton poyas quyadi va armaturalaydi. Bo'ylama sterjen 7–8 ballda 4Ø10, 9 ballda 4Ø12, xomut va burchak ulanishlari bilan (КМК 2.01.03-19, 3.5.11).\nLIRA: hisob natijasi saytning «LIRA» bo'limida ochiladi. Plagin kesim va diametrlarni tavsiya qiladi, ularni o'zgartirish mumkin. «Qo'llash» bosilganda karkas ko'tariladi va kolonna, rigel, plita hamda fundament armaturalanadi. Plita cheti ustunning tashqi yuzigacha chiqadi.\nSaytdagi «Semeystva oilasi» bo'limidan armatura shakllari, lyagushka, shpilka, zakladnoy detallar, KM va AR oilalari, spetsifikatsiya hamda uzellar ochiq loyihaga yuklanadi. Shablon oilalari Revit 2024 va undan yangisida ochiladi.\nKolonna va rigel listlari tezroq tuziladi: list o'lchamini tanlash har listda 16 soniya o'rniga 1–3 soniya oladi. Listning o'lchami va joylashuvi o'zgarmaydi.\nLIRA'dan karkas: devordagi eshik va deraza proyomlari endi avtomatik ochiladi, shablondagi teshik oilasi bilan (oila bo'lmasa, Revit teshigi bilan). Qavat plitasiga taqalgan proyom plita yuzasidan boshlanadi. Oldin devor yaxlit qurilib, proyomni qo'lda qo'yish kerak edi.\nTeshik atrofini kuchaytirish (devor va plita): yonma-yon teshiklarda qo'shimcha sterjen va П detal qo'shni teshikka kirib qolmaydi, bir chiziqdagi sterjenlar ustma-ust tushmaydi, umumiy chetga П ikki marta qo'yilmaydi. Plitada lyagushka, shpilka va fazoviy karkas teshik ichiga tushmaydi. Loyihada o'xshash shakl bo'lsa ham lyagushka О_(98) shaklida qoladi.\nSaytdagi «Yaratilganini o'chirish» endi shu amal tuzgan varaq, kesim va jadvallarni ham o'chiradi. Ikkita Revit LIRA'ni bir vaqtda o'qiganda LIRA yopilib qolmaydi."
-    },
-    {
-      "version": "0.99.436",
-      "date": "2026-12-22",
-      "url": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-Setup-0.99.436.exe",
-      "sha256": "a13a820206e07a8420132dee65562d78d945ce9faa080f74e12753baa01c17f8",
-      "zip": "https://raw.githubusercontent.com/BIM-Muhandis/BimMuhandis-releases/u/BimMuhandis-0.99.436.zip",
-      "zip_sha256": "97950b6f88411df8c2e611d15bba367d99fbaedfbcc95286b51ed98b3f584882",
-      "notes": "Plita armaturasi: qiya chetli (trapetsiya, parallelogramm) va burilgan plitalarda ham armatura qo'yiladi. Oldin bunday plitalarning ayrimlarida Revit butun buyruqni bekor qilardi.\nPlita armaturasi: himoya qatlami yoki qalinligi o'zgarganda, plita surilganda nahlyost uzunligi saqlanadi. Nahlyost kerakligidan qisqa qolsa, plagin ogohlantiradi (burilgan, aks ettirilgan yoki nusxalangan plitada uni o'zi tuzatmaydi)."
     }
   ]
 }
