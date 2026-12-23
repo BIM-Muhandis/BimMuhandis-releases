@@ -10,14 +10,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.47.11/BIM_Muhandis_MCP_v1.47.11.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.47.11-2E7D32?style=for-the-badge&logo=github" alt="ZIP yuklab olish"></a>
+  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.48.1/BIM_Muhandis_MCP_v1.48.1.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.48.1-2E7D32?style=for-the-badge&logo=github" alt="ZIP yuklab olish"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/stargazers"><img src="https://img.shields.io/github/stars/BIM-Muhandis/BimMuhandis-releases?style=social" alt="GitHub stars"></a>
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FBIM-Muhandis%2FBimMuhandis-releases%2Fmain%2Fmcp%2Fstats.json&query=%24.downloads&label=yuklab%20olingan&color=2E7D32" alt="yuklab olingan">
-  <img src="https://img.shields.io/badge/versiya-1.47.11-1F3A5F" alt="versiya">
-  <img src="https://img.shields.io/badge/tool'lar-2231-2E7D32" alt="tool'lar">
+  <img src="https://img.shields.io/badge/versiya-1.48.1-1F3A5F" alt="versiya">
+  <img src="https://img.shields.io/badge/tool'lar-2232-2E7D32" alt="tool'lar">
   <img src="https://img.shields.io/badge/2022–2027-0277BD" alt="2022–2027">
   <img src="https://img.shields.io/badge/Windows-x64-555" alt="Windows">
   <img src="https://img.shields.io/badge/yangilangan-23.12.2026-6A1B9A" alt="yangilangan">
@@ -66,7 +66,7 @@
 
 | Imkoniyat | |
 |---|:-:|
-| Revit 2022–2027 — modellashtirish, armatura, rasmiylashtirish, MEP, workset, bog'langan fayllar, xonalar, oilalar, filtr va grafika (502 tool) | ✅ |
+| Revit 2022–2027 — modellashtirish, armatura, rasmiylashtirish, MEP, workset, bog'langan fayllar, xonalar, oilalar, filtr va grafika (503 tool) | ✅ |
 | AutoCAD 2022–2027 — istalgan buyruq va LISP, PDF paketi, atributlar, o'lcham uslublari (ISO/ГОСТ), quruq sinov (dry-run), chizma o'zgarganini sezish | ✅ |
 | **Civil 3D** — sirt va hajmlar (kesish/to'ldirish), trassa, profil (K qiymati), koridor, kesimlar, quvur tarmoqlari, COGO nuqtalar | ✅ |
 | SketchUp 2022–2027 — jism, devor, komponent, material, sahna, Ruby | ✅ |
@@ -112,17 +112,15 @@ Grok, Meta Muse, ChatGPT (veb), Perplexity: MCP oynasi → «AI ilovalar» → *
 **O'chirish:** ZIP'dagi **`BIM Muhandis MCP - O'chirish.exe`** ni ikki marta bosing → «O'chirish». Hammasi o'chadi, BIM Muhandis plaginiga tegilmaydi.  
 <sub>Yangilanish avtomatik: MCP oynasida «Yangilash» → «Yuklanmoqda…» → Revit va Claude'ni qayta oching.</sub>
 
-## Oxirgi versiya — 1.47.11 (23.12.2026)
+## Oxirgi versiya — 1.48.1 (23.12.2026)
 
 BIM Muhandis MCP — AI ilovalar (Claude, ChatGPT, Gemini, Microsoft Copilot, Grok, Kimi, Qwen, Meta Muse, DeepSeek, Perplexity, Cursor, Windsurf, LM Studio, Cline) uchun Revit, AutoCAD / Civil 3D, Navisworks, Tekla Structures, SketchUp, LIRA-SAPR, SCAD Office, SAP2000 / ETABS, Robot, SOLIDWORKS, Photoshop, CorelDRAW 2022–2027 va Word / Excel / PowerPoint ulagichi.
 
 O'rnatish: ZIP'ni chiqarib oling → «BIM Muhandis MCP - O'rnatish.exe» → Claude va Revit'ni qayta oching. AI ilovalar o'zi ulanadi. To'liq o'chirish: «BIM Muhandis MCP - O'chirish.exe».
 
-- sayt shu kompyuterda ochilganda plagin oynasidagi maydonlarga yozish ishonchli bo'ldi — Tab bilan keyingi maydonga o'tish, maydon o'zi tanlangan holda ochilgan oynaga darhol yozish, jadval kataklari, Ctrl+A / C / V / X
-- Ctrl+X ham Delete kabi himoyalangan: panel maydoniga yozayotganda chizmadagi elementlar qirqilib ketmaydi
-- ruxsat berilgan mehmondan «Ekran» PIN'i har doim so'raladi, o'z kompyuteri ko'rinishida fayl va bufer amallari yopiq
-- Revit'ni band qilib turgan oyna kichraytirilgan bo'lsa, saytda o'zi ochilib ko'rinadi
-- internet uzoq uzilib qaytsa, bulut ko'prigi yangi manzilni o'zi oladi
-- sayt kun bo'yi ochiq tursa ham yangilanish o'rnatiladi
+- saytda «LIRA» bo'limi — ochiq LIRA faylidagi armatura talabi o'qiladi, tavsiya qilingan kesim va diametrlarni o'zgartirib «Qo'llash» bosilsa, Revit'da karkas ko'tariladi va kolonna, rigel, plita, fundament armaturalanadi; qo'shimcha armatura qo'yilmagan joylar oxirida yoziladi
+- saytda «Semeystva oilasi» bo'limi — armatura shakllari, lyagushka, shpilka, zakladnoy detallar, KM va AR oilalari, spetsifikatsiya va uzellar ochiq loyihaga yuklanadi (Revit 2024 va yangisi)
+- saytdan berilgan buyruq Revit'ning ogohlantirish oynasida to'xtab qolmaydi
+- LIRA bir vaqtda bir nechta joydan (ikkita Revit, AI yordamchi, sayt) so'ralganda yopilib qolmaydi — so'rovlar navbat bilan boradi
 
 <sub>© BIM Muhandis jamoasi — Keldiyor Shokir Toshtemirov, Shohruh O'tkir O'rozov</sub>
