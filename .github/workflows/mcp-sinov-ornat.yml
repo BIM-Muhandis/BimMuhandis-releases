@@ -1,0 +1,59 @@
+# Qoralama relizdagi SINOV MCP ZIP faylini Windows'da o'rnatib ko'rish. Hech narsa chiqarilmaydi va o'zgartirilmaydi.
+name: mcp-sinov-ornat
+
+on:
+  push:
+    branches: [sinov-mcp-ornat]
+
+permissions:
+  contents: write   # qoralama relizni faqat yozish huquqi bilan o'qib bo'ladi
+
+jobs:
+  ornat:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - name: Yuklab olish va ochish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download sinov-plagin --repo ${{ github.repository }} --pattern 'BIM_Muhandis_*'
+          if ($LASTEXITCODE -ne 0) { throw 'yuklab olinmadi' }
+          Get-FileHash BIM_Muhandis_* -Algorithm SHA256 | Format-List
+          Expand-Archive BIM_Muhandis_MCP_SINOV.zip mcp
+      - name: Ikkalasini o'rnatish
+        run: |
+          function Setup($f) {
+            $p = Start-Process (Resolve-Path $f).Path -ArgumentList '/VERYSILENT', '/SUPPRESSMSGBOXES', '/NORESTART', '/LANG=uz' -PassThru
+            if (-not $p.WaitForExit(240000)) { throw "tugamadi: $f" }
+            if ($p.ExitCode -ne 0) { throw "xato kodi $($p.ExitCode): $f" }
+          }
+          Setup 'BIM_Muhandis_plagin_SINOV_0.99.500.exe'
+          Setup "mcp\BIM Muhandis MCP - O'rnatish.exe"
+          $app = "$env:LOCALAPPDATA\Programs\BIM Muhandis MCP"
+          foreach ($f in 'BimMuhandisMCP.exe', 'Revit\R2024\1.48.1\BimMuhandis.Mcp.Revit.dll', 'Revit\R2026\1.48.1\BimMuhandis.Mcp.Revit.dll', 'Revit\R2026\BimMuhandis.Mcp.Revit.Loader.dll') { if (-not (Test-Path "$app\$f")) { throw "yo'q: $f" } }
+          Write-Host "MCP: $((Get-Item "$app\BimMuhandisMCP.exe").VersionInfo.FileVersion)"
+      - name: Server javobi
+        timeout-minutes: 3
+        run: |
+          $psi = New-Object Diagnostics.ProcessStartInfo "$env:LOCALAPPDATA\Programs\BIM Muhandis MCP\BimMuhandisMCP.exe", '--stdio'
+          $psi.RedirectStandardInput = $true; $psi.RedirectStandardOutput = $true; $psi.UseShellExecute = $false
+          $p = [Diagnostics.Process]::Start($psi)
+          $p.StandardInput.WriteLine('{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2024-11-05","capabilities":{},"clientInfo":{"name":"sinov","version":"1"}}}')
+          $p.StandardInput.WriteLine('{"jsonrpc":"2.0","method":"notifications/initialized"}')
+          $p.StandardInput.WriteLine('{"jsonrpc":"2.0","id":2,"method":"tools/list","params":{}}')
+          $p.StandardInput.Flush()
+          $got = $null
+          while ($true) {
+            $t = $p.StandardOutput.ReadLineAsync()
+            if (-not $t.Wait(90000)) { throw 'server javob bermadi' }
+            if ($null -eq $t.Result) { throw 'server yopilib qoldi' }
+            if ($t.Result -match '"id"\s*:\s*2\b') { $got = $t.Result; break }
+          }
+          $n = ($got | ConvertFrom-Json).result.tools.name
+          Write-Host "Vositalar: $($n.Count)"
+          foreach ($x in 'rvt_last_command_result', 'rvt_column_rebar_full', 'rvt_beam_rebar_full', 'rvt_check_rebar_cover', 'rvt_rebar_count_by_host') { Write-Host "$x : $($n -contains $x)" }
+          $p.Kill()
