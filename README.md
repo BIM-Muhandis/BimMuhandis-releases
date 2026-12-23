@@ -37,12 +37,12 @@
 <h2 align="center">🤖 BIM Muhandis Agent</h2>
 
 <p align="center">
-  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/agent-v1.3.0/BIM_Muhandis_Agent_v1.3.0.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.3.0-1565C0?style=for-the-badge&logo=github" alt="Agent ZIP yuklab olish"></a>
+  <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/agent-v1.4.0/BIM_Muhandis_Agent_v1.4.0.zip"><img src="https://img.shields.io/badge/Yuklab%20olish-ZIP%201.4.0-1565C0?style=for-the-badge&logo=github" alt="Agent ZIP yuklab olish"></a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FBIM-Muhandis%2FBimMuhandis-releases%2Fmain%2Fagent%2Fstats.json&query=%24.downloads&label=yuklab%20olingan&color=1565C0" alt="yuklab olingan">
-  <img src="https://img.shields.io/badge/versiya-1.3.0-1F3A5F" alt="versiya">
+  <img src="https://img.shields.io/badge/versiya-1.4.0-1F3A5F" alt="versiya">
   <img src="https://img.shields.io/badge/Windows-x64-555" alt="Windows">
 </p>
 
@@ -51,15 +51,17 @@
 
 | Agent | |
 |---|:-:|
-| Claude Fable 5.2 · Opus 5.5 · Sonnet · Haiku, Gemini, DeepSeek — har kim o'z kaliti bilan | ✅ |
+| Claude Opus 5.6 · Sonnet 5.6 · Fable 5.2 · Haiku 5.5, Gemini, DeepSeek — har kim o'z kaliti bilan | ✅ |
 | ⚡ Kuch (effort) — Sukutdan Maksimalgacha · 200 qadamgacha o'zi ishlaydi | ✅ |
-| Javob yozilayotgan paytda ko'rinadi · ish davomida yangi xabar yozish mumkin | ✅ |
-| Firma bilimlar bazasi (КЖ qoidalari: armatura, rigel, kolonna, plita, devor, listlar, ВРС) | ✅ |
-| Fayl biriktirish — rasm, PDF, Word, Excel, PowerPoint, DWG · suhbatni saqlash | ✅ |
-| Windows bilan birga treyda ishga tushadi · avtomatik yangilanish · O'zbek / Русский / English | ✅ |
+| Bir nechta suhbat bir vaqtda ishlaydi · ish rejasi va hozirgi bosqich ko'rinib turadi · «Revit yonida» tor oyna | ✅ |
+| Rejimlar: Avto, Xavfsiz, So'rab, Reja · sinxronlash, bor fayl ustiga saqlash va yuborishdan oldin so'raydi | ✅ |
+| Revit'da ish oxirida nechta element qo'shilgani, o'zgargani va o'chgani yoziladi · internet uzilsa, ish to'xtagan joyidan davom etadi | ✅ |
+| 51 ta bilim to'plami (КЖ qoidalari: armatura, rigel, kolonna, plita, devor, listlar, ВРС, me'yorlar) · firma umumiy papkasi | ✅ |
+| Fayl biriktirish — rasm, PDF, Word, Excel, PowerPoint, DWG · loyihalar, xotira, suhbatlardan qidirish · jadvalni Excelga saqlash | ✅ |
+| Windows bilan birga treyda ishga tushadi · yangi versiyani bir bosishda o'rnatadi · O'zbek / Русский / English | ✅ |
 
-<p align="center"><sub><b>O'rnatish:</b> ZIP'ni chiqarib oling → <b>«BIM Muhandis Agent - O'rnatish.exe»</b> → BIM Muhandis MCP ham o'rnatilgan bo'lsin → agentda 🔑 tugmasi bilan API kalitni kiriting.<br>
-<b>O'chirish:</b> ZIP'dagi <b>«BIM Muhandis Agent - O'chirish.cmd»</b> ni ikki marta bosing → «Ha» (MCP va plaginga tegilmaydi). · <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/tag/agent-v1.3.0">Nima yangi</a></sub></p>
+<p align="center"><sub><b>O'rnatish:</b> ZIP'ni chiqarib oling → <b>«BIM Muhandis Agent - O'rnatish.exe»</b> → BIM Muhandis MCP ham o'rnatilgan bo'lsin → agent oynasida <b>«Kalitni kiritish»</b> tugmasi bilan API kalitni kiriting (Claude, Gemini yoki DeepSeek — qaysi biri ekanini agent o'zi taniydi).<br>
+<b>O'chirish:</b> ZIP'dagi <b>«BIM Muhandis Agent - O'chirish.cmd»</b> ni ikki marta bosing → «Ha» (MCP va plaginga tegilmaydi). · <a href="https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/tag/agent-v1.4.0">Nima yangi</a></sub></p>
 <!--/AGENT-->
 
 | Imkoniyat | |
