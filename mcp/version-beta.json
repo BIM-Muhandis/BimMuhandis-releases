@@ -1,8 +1,8 @@
 {
-  "version": "1.48.0",
+  "version": "1.48.1",
   "exe": "",
   "sha256": "",
-  "zip": "https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.48.0/BIM_Muhandis_MCP_v1.48.0.zip",
-  "zip_sha256": "578fc5a2b49a43820dd0ad63208a2a0dd0ea30f773a92b46abfeb2c3a3767fd1",
-  "notes": "1.48.0: saytda «LIRA» bo'limi — ochiq LIRA faylidagi armatura talabi o'qiladi, tavsiya qilingan kesim va diametrlarni o'zgartirib «Qo'llash» bosilsa, Revit'da karkas ko'tariladi va kolonna, rigel, plita, fundament armaturalanadi; qo'shimcha armatura qo'yilmagan joylar oxirida yoziladi · saytda «Semeystva oilasi» bo'limi — armatura shakllari, lyagushka, shpilka, zakladnoy detallar, KM va AR oilalari, spetsifikatsiya va uzellar ochiq loyihaga yuklanadi (Revit 2024 va yangisi) · saytdan berilgan buyruq Revit'ning ogohlantirish oynasida to'xtab qolmaydi"
+  "zip": "https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.48.1/BIM_Muhandis_MCP_v1.48.1.zip",
+  "zip_sha256": "547d026273fb6deac66b918a58163fe52d1b370e0408597c5c3e0c53e9fb60c2",
+  "notes": "1.48.1: saytda «LIRA» bo'limi — ochiq LIRA faylidagi armatura talabi o'qiladi, tavsiya qilingan kesim va diametrlarni o'zgartirib «Qo'llash» bosilsa, Revit'da karkas ko'tariladi va kolonna, rigel, plita, fundament armaturalanadi; qo'shimcha armatura qo'yilmagan joylar oxirida yoziladi · saytda «Semeystva oilasi» bo'limi — armatura shakllari, lyagushka, shpilka, zakladnoy detallar, KM va AR oilalari, spetsifikatsiya va uzellar ochiq loyihaga yuklanadi (Revit 2024 va yangisi) · saytdan berilgan buyruq Revit'ning ogohlantirish oynasida to'xtab qolmaydi · LIRA bir vaqtda bir nechta joydan (ikkita Revit, AI yordamchi, sayt) so'ralganda yopilib qolmaydi — so'rovlar navbat bilan boradi"
 }
