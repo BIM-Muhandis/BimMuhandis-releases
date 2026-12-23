@@ -1,6 +1,7 @@
 # BIM Muhandis plagini va MCP — faqat SINOV uchun o'rnatish fayllari. Hech narsa chiqarilmaydi: «u» shoxi, version.json va «Latest» o'zgarmaydi,
 # o'rnatilgan plaginlar yangilanmaydi. Natija — qoralama (draft) reliz, uni faqat shu repoga yozish huquqi borlar ko'radi.
-# Plagin sinov versiyasi 0.99.500: trey sinov paytida uni chiqarilgan versiyaga almashtirib qo'ymasin. Oddiy o'rnatuvchi ishga tushirilsa, oddiy versiya qaytadi.
+# Sinov versiyalari (plagin 0.99.501, MCP 1.48.900) chiqarilganidan katta: yangilanish sinov paytida ularni chiqarilgan versiyaga almashtirib qo'ymasin.
+# Oddiy o'rnatuvchi ishga tushirilsa, oddiy versiya qaytadi.
 name: plugin-sinov
 
 on:
@@ -17,7 +18,8 @@ concurrency:
 
 env:
   SRC: sinov/plagin
-  SVER: 0.99.500
+  SVER: 0.99.501
+  MVER: 1.48.900
   TAG: sinov-plagin
 
 jobs:
@@ -109,6 +111,13 @@ jobs:
         run: choco install innosetup -y --no-progress
       - name: Obfuscar
         run: dotnet tool install --global Obfuscar.GlobalTool
+      - name: Sinov versiyasi
+        run: |
+          $f = 'src/BimMuhandis.Mcp/BimMuhandis.Mcp.csproj'
+          $t = [IO.File]::ReadAllText((Resolve-Path $f))
+          if ($t -notmatch '<Version>(\d+\.\d+\.\d+)</Version>') { throw 'versiya topilmadi' }
+          Write-Host "Asos: $($Matches[1]) → $env:MVER"
+          [IO.File]::WriteAllText((Resolve-Path $f), $t.Replace("<Version>$($Matches[1])</Version>", "<Version>$env:MVER</Version>"), (New-Object Text.UTF8Encoding($false)))
       - name: Yig'ish
         run: ./build-mcp.ps1 -Ci -Installer -Protect
       - name: Qoralama relizga
@@ -117,6 +126,7 @@ jobs:
         run: |
           $z = Get-ChildItem dist-mcp -Filter 'BIM_Muhandis_MCP_v*.zip' | Select-Object -First 1
           if (-not $z) { throw 'MCP ZIP topilmadi' }
+          if ($z.Name -ne "BIM_Muhandis_MCP_v$env:MVER.zip") { throw "MCP versiyasi boshqa: $($z.Name)" }
           Rename-Item $z.FullName 'BIM_Muhandis_MCP_SINOV.zip'
           gh release upload $env:TAG dist-mcp/BIM_Muhandis_MCP_SINOV.zip --clobber --repo ${{ github.repository }}
           if ($LASTEXITCODE -ne 0) { throw 'yuklanmadi' }
