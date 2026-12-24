@@ -14,6 +14,10 @@ on:
         description: "iPhone nusxasini ham yig'ib ko'rish"
         type: boolean
         default: true
+      kirish:
+        description: "Faqat Google bilan kirish sinovi (tez)"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -85,7 +89,7 @@ jobs:
         with: { gradle-version: 8.14.3 }
       - name: APK va AAB
         working-directory: ilova/android
-        run: gradle --no-daemon assembleTogriRelease assembleDokonRelease bundleDokonRelease
+        run: gradle --no-daemon assembleTogriRelease assembleDokonRelease bundleDokonRelease assembleTogriSinov
       - name: Imzo vositasi tekshiruvi (vaqtinchalik kalit bilan)
         working-directory: ilova
         run: |
@@ -95,6 +99,8 @@ jobs:
           cp android/app/build/outputs/bundle/dokonRelease/app-dokon-release.aab natija/ilova-dokon-imzosiz.aab
           B=$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -1)
           for t in togri dokon; do node asbob/imzola.mjs natija/ilova-$t-imzosiz.apk sinov-apk/$t.apk "$RUNNER_TEMP/kalit"; $B/zipalign -c -P 16 4 sinov-apk/$t.apk; $B/apksigner verify --verbose --min-sdk-version 26 sinov-apk/$t.apk; done
+          node asbob/imzola.mjs android/app/build/outputs/apk/togri/sinov/app-togri-sinov-unsigned.apk sinov-apk/kirish.apk "$RUNNER_TEMP/kalit"
+          for f in natija/*.apk; do if unzip -p $f 'classes*.dex' | grep -aq 'localhost:5190'; then echo "::error::$f ichida sinov serveri manzili bor"; exit 1; fi; done
           $B/aapt2 dump badging sinov-apk/togri.apk | head -40; ls -la natija
           if unzip -l sinov-apk/dokon.apk | grep -E 'narx\.(js|json)'; then echo "::error::Do'kon nusxasida narx fayli qolgan"; exit 1; fi
       - uses: actions/upload-artifact@v4
@@ -105,6 +111,7 @@ jobs:
   # Haqiqiy Android'da ochib ko'rish: Android 11 (avval eski, keyin yangilangan WebView bilan), 14 va 16
   telefon:
     needs: android
+    if: ${{ !inputs.kirish }}
     runs-on: ubuntu-24.04
     timeout-minutes: 40
     strategy:
@@ -145,6 +152,37 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: "telefon-${{ matrix.api }}", path: ilova/natija, retention-days: 14 }
+
+  # Google bilan kirish: sun'iy server va haqiqiy Chrome bilan, telefon ilovani orqa fonda to'xtatgan holatlar ham (sinov/kirish.mjs)
+  kirish:
+    needs: android
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix: { api: [33, 34, 36] }
+    steps:
+      - *manba
+      - uses: actions/download-artifact@v4
+        with: { name: sinov-apk, path: ilova/sinov-apk }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: KVM
+        run: echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm.rules && sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api }}
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          ram-size: 4096M
+          disable-animations: true
+          emulator-options: -no-snapshot -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
+          working-directory: ilova
+          script: node sinov/kirish.mjs sinov-apk/kirish.apk natija
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "kirish-${{ matrix.api }}", path: ilova/natija, retention-days: 14 }
 
   iphone:
     needs: veb
