@@ -1,7 +1,7 @@
 {
-  "version": "1.4.1",
-  "url": "https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/agent-v1.4.1/BimMuhandisAgent-Setup-1.4.1.exe",
-  "sha256": "f1d9d7e8fde40d02a805a49c89e32962e8a438ab9945f2b160a62b444456abe3",
-  "notes": "Ruxsat kartasi xavfsizroq — xabar yoki izoh yozib Enter bosilganda kutib turgan ruxsat tasodifan berilib ketmaydi; Shift+Enter va Ctrl+Enter ham ruxsat bermaydi; Tab bosilsa, «Ruxsat berish» tugmasiga o'tiladi · Savolga variant raqamini yozib Enter bosib javob bersa bo'ladi · Kartada nima o'zgarishi oddiy gap bilan yoziladi, paketdagi har qadam va har bir qabul qiluvchi ko'rinadi, uzun ro'yxat kesilmaydi · Dastur kodi, buyruq yoki plagin tugmasi qaytarib bo'lmaydigan ish qilsa, qaysi yo'l bilan chaqirilmasin, Avto rejimda ham so'raladi; papkadagi DWG fayllarni birdaniga o'zgartirishdan va bo'laklab bajarishda markaziy modelga sinxronlashdan, Archicad Teamwork'ka yuborishdan va OBS'da jonli efirni boshlashdan oldin ham · Belgilangan vaqtda o'zi ishlaydigan vazifa LISP, plagin tugmasi va Dynamo'ni odamsiz ishga tushirmaydi · Rad etilgan, to'xtatilgan yoki yuborilmagan amal «bajarildi» deb yozilmaydi · Amallar tushunarli nom bilan, uch tilda; oyna sokinroq, sozlamalar qisqaroq, «Kuch» endi «O'ylash» deb ataladi · «Chiqish» dan keyin dastur darrov qayta ochiladi",
-  "zip": "https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/agent-v1.4.1/BIM_Muhandis_Agent_v1.4.1.zip"
+  "version": "1.4.2",
+  "url": "https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/agent-v1.4.2/BimMuhandisAgent-Setup-1.4.2.exe",
+  "sha256": "646a50a29c655e41630a3438fd86cf2ab2697638617f626a35eb60bcec886258",
+  "notes": "Kolonna nahlyosti beton sinfi bo'yicha olinadi: В20 — 52d, В25 — 45d, В30 — 40d; qavatlarda sinf har xil bo'lsa, uzunlik har qavatga alohida beriladi · Ruxsat kartasida hal qiluvchi sonlar ham yoziladi: yangi qavatning nomi va balandligi (masalan, +3,300 m), o'qlar oralig'i, burilish burchagi, teshik, poydevor va himoya qatlami o'lchamlari · «Xavfsiz» rejimda o'chirish, tozalash, asliga qaytarish yoki saqlamasdan yopish tugmasini bosishdan oldin tugma yozuvi ruscha yoki o'zbekcha bo'lsa ham so'raladi (ilgari faqat inglizcha yozuv tanilardi); belgilangan vaqtda o'zi ishlaydigan vazifa bunday tugmani bosmaydi · Gemini yoki DeepSeek bilan ishlaganda internet uzilib, ish to'xtab qolsa, Telegram xabarida sababi «internet yo'q» deb yoziladi",
+  "zip": "https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/agent-v1.4.2/BIM_Muhandis_Agent_v1.4.2.zip"
 }
