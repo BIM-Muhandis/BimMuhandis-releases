@@ -2,6 +2,7 @@
   "version": "1.4.2",
   "url": "https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/agent-v1.4.2/BimMuhandisAgent-Setup-1.4.2.exe",
   "sha256": "646a50a29c655e41630a3438fd86cf2ab2697638617f626a35eb60bcec886258",
+  "sig": "AYsKl0gCtID0uSxnrxp1gdvMzfmtC1C/+wiAsZMSepUDfsDdQaUDDBR2a68hkqVUyqmMjEFndlgUkMTu5IDugA==",
   "notes": "Kolonna nahlyosti beton sinfi bo'yicha olinadi: В20 — 52d, В25 — 45d, В30 — 40d; qavatlarda sinf har xil bo'lsa, uzunlik har qavatga alohida beriladi · Ruxsat kartasida hal qiluvchi sonlar ham yoziladi: yangi qavatning nomi va balandligi (masalan, +3,300 m), o'qlar oralig'i, burilish burchagi, teshik, poydevor va himoya qatlami o'lchamlari · «Xavfsiz» rejimda o'chirish, tozalash, asliga qaytarish yoki saqlamasdan yopish tugmasini bosishdan oldin tugma yozuvi ruscha yoki o'zbekcha bo'lsa ham so'raladi (ilgari faqat inglizcha yozuv tanilardi); belgilangan vaqtda o'zi ishlaydigan vazifa bunday tugmani bosmaydi · Gemini yoki DeepSeek bilan ishlaganda internet uzilib, ish to'xtab qolsa, Telegram xabarida sababi «internet yo'q» deb yoziladi",
   "zip": "https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/agent-v1.4.2/BIM_Muhandis_Agent_v1.4.2.zip"
 }
