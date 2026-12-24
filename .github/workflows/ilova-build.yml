@@ -160,7 +160,7 @@ jobs:
     timeout-minutes: 40
     strategy:
       fail-fast: false
-      matrix: { api: [33, 34, 36] }
+      matrix: { api: [33, 34, 36], qism: ["1", "2", "3 4", "5"] }
     steps:
       - *manba
       - uses: actions/download-artifact@v4
@@ -179,10 +179,10 @@ jobs:
           disable-animations: true
           emulator-options: -no-snapshot -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
           working-directory: ilova
-          script: node sinov/kirish.mjs sinov-apk/kirish.apk natija
+          script: node sinov/kirish.mjs sinov-apk/kirish.apk natija ${{ matrix.qism }}
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: "kirish-${{ matrix.api }}", path: ilova/natija, retention-days: 14 }
+        with: { name: "kirish-${{ matrix.api }}-${{ matrix.qism }}", path: ilova/natija, retention-days: 14 }
 
   iphone:
     needs: veb
