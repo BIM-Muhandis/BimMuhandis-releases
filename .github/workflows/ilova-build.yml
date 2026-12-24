@@ -58,10 +58,10 @@ jobs:
         run: find web/js -name '*.js' -print0 | while IFS= read -r -d '' f; do node --check --input-type=module < "$f" || exit 1; done
       - uses: actions/upload-artifact@v4
         with: { name: dvigatel, path: ilova/web/dvigatel, retention-days: 1 }
-      - name: Eng eski brauzerda ochib ko'rish (Chromium 96)
+      - name: Eng eski brauzerda ochib ko'rish (Chromium 97)
         working-directory: ilova
         run: |
-          curl -fsSL -o "$RUNNER_TEMP/c.zip" https://storage.googleapis.com/chromium-browser-snapshots/Linux_x64/929511/chrome-linux.zip
+          curl -fsSL -o "$RUNNER_TEMP/c.zip" https://storage.googleapis.com/chromium-browser-snapshots/Linux_x64/938554/chrome-linux.zip
           unzip -q "$RUNNER_TEMP/c.zip" -d "$RUNNER_TEMP"
           "$RUNNER_TEMP/chrome-linux/chrome" --version
           node sinov/eski-chromium.mjs "$RUNNER_TEMP/chrome-linux/chrome" natija
