@@ -83,9 +83,23 @@ jobs:
           node sinov/ombor.mjs
       - uses: actions/upload-artifact@v4
         with: { name: dvigatel, path: ilova/web/dvigatel, retention-days: 1 }
-      - name: Eng eski brauzerda ochib ko'rish (Chromium 97)
+
+  # Ilova qo'llaydigan eng eski brauzer (Chromium 97) da hamma fayl turi va bo'lim ochib ko'riladi
+  eski:
+    needs: veb
+    if: ${{ !inputs.kirish }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - *manba
+      - uses: actions/download-artifact@v4
+        with: { name: dvigatel, path: ilova/web/dvigatel }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Chromium 97
         working-directory: ilova
         run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libegl1 libgles2 libgl1-mesa-dri >/dev/null || true   # uchinchi chizuvchi: Mesa
           curl -fsSL -o "$RUNNER_TEMP/c.zip" https://storage.googleapis.com/chromium-browser-snapshots/Linux_x64/938554/chrome-linux.zip
           unzip -q "$RUNNER_TEMP/c.zip" -d "$RUNNER_TEMP"
           "$RUNNER_TEMP/chrome-linux/chrome" --version
@@ -193,7 +207,7 @@ jobs:
           disable-animations: true
           emulator-options: -no-snapshot -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
           working-directory: ilova
-          script: a=0; node sinov/android.mjs sinov-apk/togri.apk natija || a=1; node sinov/qulf.mjs sinov-apk/togri.apk natija/qulf || a=1; exit $a
+          script: a=0; node sinov/android.mjs sinov-apk/togri.apk natija || a=1; node sinov/qulf.mjs sinov-apk/togri.apk natija/qulf || a=1; node sinov/qulf.mjs sinov-apk/kirish.apk natija/qulf-yozuv yozuv || a=1; exit $a
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: "telefon-${{ matrix.api }}", path: ilova/natija, retention-days: 14 }
