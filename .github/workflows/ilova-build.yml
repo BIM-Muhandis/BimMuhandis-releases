@@ -21,13 +21,22 @@ on:
       google_run:
         description: "Faqat haqiqiy Google tugmasi sinovi: shu yig'ilish (run) raqamidagi tayyor APK bilan"
         default: ""
+      imzo:
+        description: "google_run bilan: egasining imzo bloki (asbob/imzo-blok.mjs ol). Google ro'yxatdan o'tgan ilovani shu imzo bo'yicha taniydi. Kalit EMAS"
+        default: ""
+      google_api:
+        description: "google sinovidagi Android versiyalari"
+        default: '["33", "34", "36", "36.1", "37.2"]'
+      gpu:
+        description: "36.1 va yangi emulyatorlarning grafika usuli: software, lavapipe, swiftshader, swangle"
+        default: software
 
 permissions:
   contents: read
   actions: read
 
 concurrency:
-  group: ilova-build-${{ inputs.ref }}
+  group: ilova-build-${{ inputs.ref }}-${{ inputs.google_run }}-${{ inputs.gpu }}
   cancel-in-progress: true
 
 jobs:
@@ -199,17 +208,29 @@ jobs:
     timeout-minutes: 30
     strategy:
       fail-fast: false
-      matrix: { api: ["33", "34", "36", "36.1", "37.2"] }
+      matrix: { api: "${{ fromJSON(inputs.google_api) }}" }
     steps:
       - *manba
       - uses: actions/download-artifact@v4
         with: { name: sinov-apk, path: ilova/sinov-apk, run-id: "${{ inputs.google_run || github.run_id }}", github-token: "${{ github.token }}" }
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
+      - uses: actions/download-artifact@v4
+        if: ${{ inputs.imzo != '' }}
+        with: { name: ilova-android, path: ilova/imzosiz, run-id: "${{ inputs.google_run || github.run_id }}", github-token: "${{ github.token }}" }
+      - name: Egasining imzosi bilan (faqat imzo bloki, kalitsiz) va uni Google'ning o'z vositasi bilan tekshirish
+        if: ${{ inputs.imzo != '' }}
+        working-directory: ilova
+        env: { IMZO: "${{ inputs.imzo }}" }
+        run: |
+          set -o pipefail
+          node asbob/imzo-blok.mjs qoy imzosiz/ilova-togri-imzosiz.apk sinov-apk/togri.apk "$IMZO"
+          mkdir -p natija; "$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)/apksigner" verify --verbose --print-certs sinov-apk/togri.apk | tee natija/imzo.txt
       - name: KVM
         run: echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm.rules && sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
       - name: Emulyatorda haqiqiy Google tugmasi
         working-directory: ilova
+        env: { GPU: "${{ inputs.gpu }}" }
         run: bash sinov/emulyator.sh "${{ matrix.api }}" node sinov/google.mjs sinov-apk/togri.apk natija
       - uses: actions/upload-artifact@v4
         if: always()
