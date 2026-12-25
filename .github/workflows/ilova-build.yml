@@ -22,6 +22,10 @@ on:
         description: "Kirish va Google sinovlarisiz (yig'ish, telefon, iPhone): boshqa bo'limlar ustida ishlaganda"
         type: boolean
         default: false
+      gl:
+        description: "Faqat eski brauzerda 3D buyruqlarini birma-bir kuzatish (sinov/gl-iz.mjs)"
+        type: boolean
+        default: false
       google_run:
         description: "Faqat haqiqiy Google tugmasi sinovi: shu yig'ilish (run) raqamidagi tayyor APK bilan"
         default: ""
@@ -103,13 +107,14 @@ jobs:
           curl -fsSL -o "$RUNNER_TEMP/c.zip" https://storage.googleapis.com/chromium-browser-snapshots/Linux_x64/938554/chrome-linux.zip
           unzip -q "$RUNNER_TEMP/c.zip" -d "$RUNNER_TEMP"
           "$RUNNER_TEMP/chrome-linux/chrome" --version
-          node sinov/eski-chromium.mjs "$RUNNER_TEMP/chrome-linux/chrome" natija
+          if [ "${{ inputs.gl }}" = true ]; then node sinov/gl-iz.mjs "$RUNNER_TEMP/chrome-linux/chrome" natija; else node sinov/eski-chromium.mjs "$RUNNER_TEMP/chrome-linux/chrome" natija; fi
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: eski-chromium, path: ilova/natija, retention-days: 14, if-no-files-found: ignore }
 
   android:
     needs: veb
+    if: ${{ !inputs.gl }}
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     steps:
@@ -146,6 +151,7 @@ jobs:
   # O'z kodimizda eski Android'da (8 va yangisi) yo'q buyruq yoki boshqa jiddiy xato yo'qligi: Google'ning lint vositasi
   moslik:
     needs: veb
+    if: ${{ !inputs.gl }}
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
