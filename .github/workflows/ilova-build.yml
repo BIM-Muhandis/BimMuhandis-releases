@@ -18,6 +18,10 @@ on:
         description: "Faqat Google bilan kirish sinovi (tez)"
         type: boolean
         default: false
+      kirishsiz:
+        description: "Kirish va Google sinovlarisiz (yig'ish, telefon, iPhone): boshqa bo'limlar ustida ishlaganda"
+        type: boolean
+        default: false
       google_run:
         description: "Faqat haqiqiy Google tugmasi sinovi: shu yig'ilish (run) raqamidagi tayyor APK bilan"
         default: ""
@@ -153,7 +157,7 @@ jobs:
     needs: android
     if: ${{ !inputs.kirish }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 40
+    timeout-minutes: 55
     strategy:
       fail-fast: false
       matrix: { api: [30, 34, 36] }
@@ -188,7 +192,7 @@ jobs:
           disable-animations: true
           emulator-options: -no-snapshot -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
           working-directory: ilova
-          script: node sinov/android.mjs sinov-apk/togri.apk natija
+          script: a=0; node sinov/android.mjs sinov-apk/togri.apk natija || a=1; node sinov/qulf.mjs sinov-apk/togri.apk natija/qulf || a=1; exit $a
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: "telefon-${{ matrix.api }}", path: ilova/natija, retention-days: 14 }
@@ -196,6 +200,7 @@ jobs:
   # Google bilan kirish: sun'iy server va haqiqiy Chrome bilan, telefon ilovani orqa fonda to'xtatgan holatlar ham (sinov/kirish.mjs)
   kirish:
     needs: android
+    if: ${{ !inputs.kirishsiz }}
     runs-on: ubuntu-24.04
     timeout-minutes: 40
     strategy:
@@ -227,7 +232,7 @@ jobs:
   # Haqiqiy Google sahifasi: tugma bosiladi, hisob oynasi ochilishi va sahifaga qaytara olishi tekshiriladi (sinov/google.mjs). Hisobga kirilmaydi
   google:
     needs: android
-    if: ${{ !cancelled() && (inputs.google_run != '' || needs.android.result == 'success') }}
+    if: ${{ !cancelled() && !inputs.kirishsiz && (inputs.google_run != '' || needs.android.result == 'success') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     strategy:
@@ -264,7 +269,7 @@ jobs:
     needs: veb
     if: inputs.iphone
     runs-on: macos-15
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - *manba
       - uses: actions/download-artifact@v4
@@ -281,6 +286,15 @@ jobs:
         run: |
           mkdir -p natija
           bash sinov/iphone.sh iphone/dd/Build/Products/Debug-iphonesimulator/BIMMuhandis.app natija
+      - name: Ilova qulfi (simulyatorda bosib sinash)
+        if: ${{ !cancelled() }}
+        working-directory: ilova/iphone
+        run: |
+          set -o pipefail; mkdir -p ../natija/qulf
+          ID=$(xcrun simctl list devices booted -j | node -e 'console.log(Object.values(JSON.parse(require("fs").readFileSync(0)).devices).flat()[0].udid)')
+          A=0; xcodebuild test -project BIMMuhandis.xcodeproj -scheme Sinov -destination "id=$ID" -derivedDataPath dd CODE_SIGNING_ALLOWED=NO -resultBundlePath "$RUNNER_TEMP/qulf.xcresult" 2>&1 | tee ../natija/qulf/jurnal.txt | grep -E "error:|Test Case|Executed|\*\* TEST" || A=1
+          xcrun xcresulttool export attachments --path "$RUNNER_TEMP/qulf.xcresult" --output-path ../natija/qulf || true
+          exit $A
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: iphone, path: ilova/natija, retention-days: 14 }
