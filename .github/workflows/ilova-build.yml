@@ -92,7 +92,9 @@ jobs:
   eski:
     needs: veb
     if: ${{ !inputs.kirish }}
-    runs-on: ubuntu-24.04
+    # 2022-yilgi brauzer Ubuntu 24.04 ning tizim kutubxonasi bilan mos emas: xotirani bo'shatishda har qanday 3D buyruqda (oddiy uchburchakda ham) yiqiladi
+    strategy: { fail-fast: false, matrix: { os: "${{ fromJSON(inputs.gl && '[\"ubuntu-22.04\",\"ubuntu-24.04\"]' || '[\"ubuntu-22.04\"]') }}" } }
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 40
     steps:
       - *manba
@@ -110,7 +112,7 @@ jobs:
           if [ "${{ inputs.gl }}" = true ]; then node sinov/gl-iz.mjs "$RUNNER_TEMP/chrome-linux/chrome" natija; else node sinov/eski-chromium.mjs "$RUNNER_TEMP/chrome-linux/chrome" natija; fi
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: eski-chromium, path: ilova/natija, retention-days: 14, if-no-files-found: ignore }
+        with: { name: "eski-chromium${{ matrix.os == 'ubuntu-24.04' && '-24' || '' }}", path: ilova/natija, retention-days: 14, if-no-files-found: ignore }
 
   android:
     needs: veb
