@@ -124,6 +124,30 @@ jobs:
       - uses: actions/upload-artifact@v4
         with: { name: sinov-apk, path: ilova/sinov-apk, retention-days: 1 }
 
+  # O'z kodimizda eski Android'da (8 va yangisi) yo'q buyruq yoki boshqa jiddiy xato yo'qligi: Google'ning lint vositasi
+  moslik:
+    needs: veb
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - *manba
+      - uses: actions/download-artifact@v4
+        with: { name: dvigatel, path: ilova/web/dvigatel }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: 8.14.3 }
+      - name: Lint
+        working-directory: ilova/android
+        run: |
+          gradle --no-daemon lintTogriRelease
+          node ../asbob/lint.mjs app/build/reports/lint-results-togriRelease.xml
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: lint, path: ilova/android/app/build/reports, retention-days: 14, if-no-files-found: ignore }
+
   # Haqiqiy Android'da ochib ko'rish: Android 11 (avval eski, keyin yangilangan WebView bilan), 14 va 16
   telefon:
     needs: android
