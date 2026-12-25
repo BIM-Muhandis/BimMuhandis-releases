@@ -23,7 +23,7 @@ on:
         type: boolean
         default: false
       gl:
-        description: "Eski brauzerda faqat shu 3D tekshiruvi (sinov/<nom>.mjs: gl-iz yoki gl-qisqa); android qismlari o'tkazib yuboriladi"
+        description: "Faqat shu 3D tekshiruvi: gl-… eski brauzerda, tel-… emulyatorda (google_run dagi tayyor APK bilan)"
         type: string
         default: ""
       google_run:
@@ -91,7 +91,7 @@ jobs:
   # Ilova qo'llaydigan eng eski brauzer (Chromium 97) da hamma fayl turi va bo'lim ochib ko'riladi
   eski:
     needs: veb
-    if: ${{ !inputs.kirish }}
+    if: ${{ !inputs.kirish && !startsWith(inputs.gl, 'tel-') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 40
     steps:
@@ -218,6 +218,38 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: "telefon-${{ matrix.api }}", path: ilova/natija, retention-days: 14 }
+
+  # Telefon grafikasi: turli chizuvchilar bilan, ilovani qayta yig'masdan
+  gltel:
+    if: ${{ startsWith(inputs.gl, 'tel-') }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix: { api: [34, 36], chizuvchi: [swiftshader_indirect, swangle_indirect] }
+    steps:
+      - *manba
+      - uses: actions/download-artifact@v4
+        with: { name: sinov-apk, path: ilova/sinov-apk, run-id: "${{ inputs.google_run }}", github-token: "${{ github.token }}" }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: KVM
+        run: echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm.rules && sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        env: { GL: "${{ inputs.gl }}" }
+        with:
+          api-level: ${{ matrix.api }}
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          ram-size: 4096M
+          disable-animations: true
+          emulator-options: "-no-snapshot -no-window -gpu ${{ matrix.chizuvchi }} -noaudio -no-boot-anim"
+          working-directory: ilova
+          script: node "sinov/$GL.mjs" sinov-apk/togri.apk natija
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "gltel-${{ matrix.api }}-${{ matrix.chizuvchi }}", path: ilova/natija, retention-days: 14 }
 
   # Google bilan kirish: sun'iy server va haqiqiy Chrome bilan, telefon ilovani orqa fonda to'xtatgan holatlar ham (sinov/kirish.mjs)
   kirish:
