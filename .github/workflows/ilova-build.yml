@@ -18,9 +18,13 @@ on:
         description: "Faqat Google bilan kirish sinovi (tez)"
         type: boolean
         default: false
+      google_run:
+        description: "Faqat haqiqiy Google tugmasi sinovi: shu yig'ilish (run) raqamidagi tayyor APK bilan"
+        default: ""
 
 permissions:
   contents: read
+  actions: read
 
 concurrency:
   group: ilova-build-${{ inputs.ref }}
@@ -28,6 +32,7 @@ concurrency:
 
 jobs:
   veb:
+    if: ${{ inputs.google_run == '' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 40
     steps:
@@ -185,6 +190,38 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: "kirish-${{ matrix.api }}-${{ matrix.qism }}", path: ilova/natija, retention-days: 14 }
+
+  # Haqiqiy Google sahifasi: tugma bosiladi, hisob oynasi ochilishi va sahifaga qaytara olishi tekshiriladi (sinov/google.mjs). Hisobga kirilmaydi
+  google:
+    needs: android
+    if: ${{ !cancelled() && (inputs.google_run != '' || needs.android.result == 'success') }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix: { api: ["33", "34", "36", "36.1", "37.2"] }
+    steps:
+      - *manba
+      - uses: actions/download-artifact@v4
+        with: { name: sinov-apk, path: ilova/sinov-apk, run-id: "${{ inputs.google_run || github.run_id }}", github-token: "${{ github.token }}" }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: KVM
+        run: echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm.rules && sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api }}
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          ram-size: 4096M
+          disable-animations: true
+          emulator-options: -no-snapshot -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
+          working-directory: ilova
+          script: node sinov/google.mjs sinov-apk/togri.apk natija
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "google-${{ matrix.api }}", path: ilova/natija, retention-days: 14 }
 
   iphone:
     needs: veb
