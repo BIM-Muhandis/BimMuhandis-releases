@@ -1,9 +1,9 @@
 {
-  "version": "1.49.1",
+  "version": "1.49.2",
   "exe": "",
   "sha256": "",
-  "zip": "https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.49.1/BIM_Muhandis_MCP_v1.49.1.zip",
-  "zip_sha256": "bb603d1cd6942309e4730fd1dad639d89b0d5ed6f58a08091222d10b8c35217d",
-  "sig": "g2MFBF3LRGX8fU0kpyRLV8a4sUqjE2zE9NRJLww6vmiZsltVs0XWk/++nkpmp0CIIiaI3ACpXUuAYBNZeVl0Cw==",
-  "notes": "1.49.1: «Qulflangan ekran» yordamchisining yangi versiyasi endi sozlamalarda taklif qilinadi (1.49.0 da «Yangilash» tugmasi chiqmasdi) · saytdagi «Plagin» bo'limi yangi plagin yuklab bo'linganini aytadi: Revit'ni qayta ochish kerakligi plagin o'rnatilgan kompyuterda ham ko'rinadi · Ekran: kompyuterning o'z sichqonchasi tasvirda ko'rinmaydi (saytdagi tugma bilan ko'rsatiladi), uning shakli (matn, o'lcham, kutish) saytdagi kursorga o'tadi · boshqarish tezroq: harakat alohida tez kanalda, tasvir 60 kadrgacha · sichqoncha tezligi 1:1 va telefon uchun qulay rejim (saytda)"
+  "zip": "https://github.com/BIM-Muhandis/BimMuhandis-releases/releases/download/mcp-v1.49.2/BIM_Muhandis_MCP_v1.49.2.zip",
+  "zip_sha256": "7028e728d1a6e4cd9cb7eda2085e9e0479268abe80ceea531d680ddff2c6a168",
+  "sig": "WbtGhf1ySMLAJcVbpQGb7v0MyQlqvw0vWWM65OzMJbkJ8pahOkLAm5gbw9ZGgFYqxCwyeczw/M+3rlCk2KQzpA==",
+  "notes": "1.49.2: Faqat o'qish rejimi: lentadagi qo'shimcha tugmalar va Revit buyruqlari modelni o'zgartira olmaydi; Navisworks, Tekla va SOLIDWORKS'da C# kod, Navisworks'da ranglash ham rad etiladi · Excel, Word va PowerPoint saqlanmagan faylni jimgina yopmaydi — xabar qaytaradi · AutoCAD va SOLIDWORKS'da uzoq amal (10 daqiqadan ko'p) «xato» deb belgilanmaydi va ikki marta bajarilmaydi; Tekla'da kutishi to'xtatilgan amal keyin bajarilmaydi · «Kompyuterni saytdan boshqarish» o'chiq bo'lsa, saytdan kelgan bosish faqat Revit va BIM Muhandis oynalarida ishlaydi · SOLIDWORKS: zaxira nusxa olinmasa o'zgartirish va qaytarish boshlanmaydi, sababi aytiladi; hujjat nomi ulagichsiz ham solishtiriladi"
 }
