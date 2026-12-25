@@ -80,6 +80,7 @@ jobs:
         run: |
           find web/js -name '*.js' -print0 | while IFS= read -r -d '' f; do node --check --input-type=module < "$f" || exit 1; done
           node sinov/holat.mjs
+          node sinov/ombor.mjs
       - uses: actions/upload-artifact@v4
         with: { name: dvigatel, path: ilova/web/dvigatel, retention-days: 1 }
       - name: Eng eski brauzerda ochib ko'rish (Chromium 97)
@@ -268,8 +269,12 @@ jobs:
   iphone:
     needs: veb
     if: inputs.iphone
-    runs-on: macos-15
-    timeout-minutes: 60
+    # macos-15: Xcode 16 va iOS 18; macos-26: App Store talab qiladigan Xcode 26 va iOS 26
+    strategy:
+      fail-fast: false
+      matrix: { mac: [macos-15, macos-26] }
+    runs-on: ${{ matrix.mac }}
+    timeout-minutes: 75
     steps:
       - *manba
       - uses: actions/download-artifact@v4
@@ -279,8 +284,14 @@ jobs:
         run: |
           brew install xcodegen
           xcodegen generate
-          xcodebuild -project BIMMuhandis.xcodeproj -scheme BIMMuhandis -sdk iphonesimulator -configuration Debug -derivedDataPath dd CODE_SIGNING_ALLOWED=NO build | tail -60
+          xcodebuild -version; xcodebuild -project BIMMuhandis.xcodeproj -scheme BIMMuhandis -sdk iphonesimulator -configuration Debug -derivedDataPath dd CODE_SIGN_IDENTITY=- build | tail -60   # mahalliy imzo: usiz simulyatorda Keychain ishlamaydi
           test -d dd/Build/Products/Debug-iphonesimulator/BIMMuhandis.app
+      - name: Haqiqiy iPhone uchun yig'ish (imzosiz, chiqariladigan sozlama bilan)
+        if: ${{ !cancelled() }}
+        working-directory: ilova/iphone
+        run: |
+          xcodebuild -project BIMMuhandis.xcodeproj -scheme BIMMuhandis -destination 'generic/platform=iOS' -configuration Release -derivedDataPath ddr CODE_SIGNING_ALLOWED=NO build | tail -30
+          test -d ddr/Build/Products/Release-iphoneos/BIMMuhandis.app; du -sh ddr/Build/Products/Release-iphoneos/BIMMuhandis.app
       - name: Simulyatorda ochish
         working-directory: ilova
         run: |
@@ -292,9 +303,9 @@ jobs:
         run: |
           set -o pipefail; mkdir -p ../natija/qulf
           ID=$(xcrun simctl list devices booted -j | node -e 'console.log(Object.values(JSON.parse(require("fs").readFileSync(0)).devices).flat()[0].udid)')
-          A=0; xcodebuild test -project BIMMuhandis.xcodeproj -scheme Sinov -destination "id=$ID" -derivedDataPath dd CODE_SIGNING_ALLOWED=NO -resultBundlePath "$RUNNER_TEMP/qulf.xcresult" 2>&1 | tee ../natija/qulf/jurnal.txt | grep -E "error:|Test Case|Executed|\*\* TEST" || A=1
+          A=0; xcodebuild test -project BIMMuhandis.xcodeproj -scheme Sinov -destination "id=$ID" -derivedDataPath dd CODE_SIGN_IDENTITY=- -resultBundlePath "$RUNNER_TEMP/qulf.xcresult" 2>&1 | tee ../natija/qulf/jurnal.txt | grep -E "error:|Test Case|Executed|\*\* TEST" || A=1
           xcrun xcresulttool export attachments --path "$RUNNER_TEMP/qulf.xcresult" --output-path ../natija/qulf || true
           exit $A
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: iphone, path: ilova/natija, retention-days: 14 }
+        with: { name: "iphone-${{ matrix.mac }}", path: ilova/natija, retention-days: 14 }
