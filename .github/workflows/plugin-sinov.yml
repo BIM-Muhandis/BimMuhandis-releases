@@ -1,6 +1,6 @@
 # BIM Muhandis plagini va MCP — faqat SINOV uchun o'rnatish fayllari. Hech narsa chiqarilmaydi: «u» shoxi, version.json va «Latest» o'zgarmaydi,
 # o'rnatilgan plaginlar yangilanmaydi. Natija — qoralama (draft) reliz, uni faqat shu repoga yozish huquqi borlar ko'radi.
-# Sinov versiyalari (plagin 0.99.501, MCP 1.48.900) chiqarilganidan katta: yangilanish sinov paytida ularni chiqarilgan versiyaga almashtirib qo'ymasin.
+# Sinov versiyalari (plagin 0.99.444, MCP 1.49.900) chiqarilganidan katta: yangilanish sinov paytida ularni chiqarilgan versiyaga almashtirib qo'ymasin.
 # Oddiy o'rnatuvchi ishga tushirilsa, oddiy versiya qaytadi.
 name: plugin-sinov
 
@@ -18,8 +18,8 @@ concurrency:
 
 env:
   SRC: sinov/plagin
-  SVER: 0.99.501
-  MVER: 1.48.900
+  SVER: 0.99.444
+  MVER: 1.49.900
   TAG: sinov-plagin
 
 jobs:
