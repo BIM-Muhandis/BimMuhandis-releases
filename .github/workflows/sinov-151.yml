@@ -1,28 +1,28 @@
-# BIM Muhandis 1.5.0 — bitta SINOV yig'ishi: plagin + MCP + Agent (ichida shu MCP dvigateli), hammasi bitta manbadan.
+# BIM Muhandis 1.5.1 — bitta SINOV yig'ishi: plagin + MCP + Agent (ichida shu MCP dvigateli), hammasi bitta manbadan.
 # Hech narsa chiqarilmaydi: «u» shoxi, version.json lar, bosqich kaliti (agent/plugin-gate.json) va «Latest» o'zgarmaydi, o'rnatilgan dasturlar
-# yangilanmaydi. Natija — faqat «sinov-150» qoralama relizi: uni shu repoga yozish huquqi borlargina ko'radi.
+# yangilanmaydi. Natija — faqat «sinov-151» qoralama relizi: uni shu repoga yozish huquqi borlargina ko'radi.
 # Actions artefaktlari ATAYLAB ishlatilmaydi: ochiq repoda ularni istalgan GitHub foydalanuvchisi yuklab oladi.
 #
-# Ishga tushirish: 1) manba (feat/bx4 ning tayyor holati) yopiq repoga «sinov/1.5.0» shoxi bo'lib yuboriladi;
-#                  2) shu fayl ochiq repoda «sinov-150» shoxiga .github/workflows/sinov-150.yml bo'lib qo'yiladi — push o'zi boshlaydi.
+# Ishga tushirish: 1) manba (feat/k1-yigma ning tayyor holati) yopiq repoga «sinov/1.5.1» shoxi bo'lib yuboriladi;
+#                  2) shu fayl ochiq repoda «sinov-151» shoxiga .github/workflows/sinov-151.yml bo'lib qo'yiladi — push o'zi boshlaydi.
 # Hamma bosqich o'tgandagina qoralama almashtiriladi: uchala fayl doim bitta yig'ishdan.
-name: sinov-150
+name: sinov-151
 
 on:
   push:
-    branches: [sinov-150]
+    branches: [sinov-151]
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: sinov-150
+  group: sinov-151
   cancel-in-progress: true
 
 env:
-  SRC: sinov/1.5.0
-  TAG: sinov-150
+  SRC: sinov/1.5.1
+  TAG: sinov-151
 
 jobs:
   sinov:
@@ -67,6 +67,7 @@ jobs:
           ./tests/sinov.ps1 -Nima plugin
           ./installer/agent/test-navbat.ps1
           ./installer/agent/test-engine.ps1
+          dotnet run --project tests/EksportSinov/EksportSinov.csproj -c Release; if ($LASTEXITCODE -ne 0) { throw 'eksport vositalari sinovi' }
 
       - name: Inno Setup
         run: choco install innosetup -y --no-progress
@@ -160,14 +161,16 @@ jobs:
           2. PowerShell'da: `Add-Content "$env:APPDATA\BimMuhandis\settings.ini" "`r`nai.gate.local=all"` — busiz «AI yordamchi» tugmasi eski oynani ochadi.
           3. Kompyuterda BIM Muhandis MCP bormi? Agent avval o'rnatilgan MCP bilan ishlaydi. Shuning uchun ikki bosqich:
              - **A — MCP'siz:** MCP ni o'chiring. Agent → Sozlamalar → «MCP server» yonida «agent ichida» deb tursin.
-             - **B — MCP bilan:** `3_…MCP…zip` ni chiqarib, «O'rnatish» ni bosing. Eski MCP (1.50.0 va undan oldingi) qolib ketsa, oyna va hujjatni eslab qolish ishlamaydi.
+             - **B — MCP bilan:** `3_…MCP…zip` ni chiqarib, «O'rnatish» ni bosing. Eski MCP (1.50.1 va undan oldingi) qolib ketsa, eksport va hujjatni eslab qolish eskicha ishlaydi.
 
           **Nimani tekshirish**
-          - Revit'da «AI yordamchi» → Agent o'sha Revit yonida ochiladi; Revit'ni surganda, yig'ganda birga yuradi.
+          - Revit'da «AI yordamchi» → Agent o'sha Revit yonida ochiladi; Revit'ni surganda, yig'ganda birga yuradi, Revit qayta ochilganda ham.
+          - «Hisobotni Word qilib ber»: .docx haqiqiy Word'da ochiladi; jadvalni nusxalab Excel'ga qo'ying («045» o'zgarmasin); faylni nusxalab Telegram'ga Ctrl+V.
+          - «Shu ikki listni PDF va DWG qil»: fayllar soni to'g'ri, chiqmagani sababi bilan aytiladi. Modelda yo'q DWG sozlamasi nomini ayting: agent modeldagi nomlarni ko'rsatsin.
+          - Javobdagi element ID sini bosing: Revit'da tanlansin.
           - Kichik ish (sath yoki bitta kolonna): natija to'g'ri loyihada, bitta Ctrl+Z bilan qaytadi, Esc ×3 to'xtatadi.
-          - Ikki Revit ochiq: ish faqat tanlanganida. Ish orasida boshqa loyihaga o'ting: Agent jim yozmasin, avval aniqlasin.
-          - «Диспетчер задач» dan BimMuhandisMCP.exe ni yoping va yana yozdiring: ish o'sha oyna va hujjatda davom etsin.
-          - Kolonna, rigel, devor, qavat plitasi armaturasi: 0.99.446 «Nima yangi» dagidek.
+          - Ish orasida boshqa loyihaga o'ting yoki hujjatni yopib boshqasini oching: Agent jim yozmasin, avval aniqlasin.
+          - Kolonna, rigel, devor, qavat plitasi armaturasi: 0.99.447 «Nima yangi» dagidek.
 
           **Sinovdan keyin**
           - settings.ini dan `ai.gate.local=all` qatorini o'chiring.
