@@ -1,0 +1,188 @@
+# BIM Muhandis 1.5.0 — bitta SINOV yig'ishi: plagin + MCP + Agent (ichida shu MCP dvigateli), hammasi bitta manbadan.
+# Hech narsa chiqarilmaydi: «u» shoxi, version.json lar, bosqich kaliti (agent/plugin-gate.json) va «Latest» o'zgarmaydi, o'rnatilgan dasturlar
+# yangilanmaydi. Natija — faqat «sinov-150» qoralama relizi: uni shu repoga yozish huquqi borlargina ko'radi.
+# Actions artefaktlari ATAYLAB ishlatilmaydi: ochiq repoda ularni istalgan GitHub foydalanuvchisi yuklab oladi.
+#
+# Ishga tushirish: 1) manba (feat/bx4 ning tayyor holati) yopiq repoga «sinov/1.5.0» shoxi bo'lib yuboriladi;
+#                  2) shu fayl ochiq repoda «sinov-150» shoxiga .github/workflows/sinov-150.yml bo'lib qo'yiladi — push o'zi boshlaydi.
+# Hamma bosqich o'tgandagina qoralama almashtiriladi: uchala fayl doim bitta yig'ishdan.
+name: sinov-150
+
+on:
+  push:
+    branches: [sinov-150]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sinov-150
+  cancel-in-progress: true
+
+env:
+  SRC: sinov/1.5.0
+  TAG: sinov-150
+
+jobs:
+  sinov:
+    runs-on: windows-latest
+    timeout-minutes: 180
+    defaults:
+      run:
+        shell: pwsh
+        working-directory: bm
+    steps:
+      - name: Manba kodi (yopiq repo)
+        uses: actions/checkout@v4
+        with:
+          repository: BIM-Muhandis/BimMuhandis
+          ref: ${{ env.SRC }}
+          token: ${{ secrets.SOURCE_TOKEN }}
+          persist-credentials: false
+          path: bm
+
+      # Sinov versiyasi chiqarilganidan katta bo'lsin: kichik yoki teng bo'lsa, dastur sinov paytida o'zini chiqarilgan versiyaga almashtirib qo'yadi
+      - name: Versiyalar
+        run: |
+          function Ver([string]$f) { [xml]$p = Get-Content $f; return [version](($p.Project.PropertyGroup | ForEach-Object { $_.Version } | Where-Object { $_ } | Select-Object -First 1)) }
+          function Pub([string]$yol) { return [version]((Invoke-WebRequest "https://raw.githubusercontent.com/$env:GITHUB_REPOSITORY/$yol" -UseBasicParsing).Content.TrimStart([char]0xFEFF) | ConvertFrom-Json).version }
+          $pv = Ver 'src/BimMuhandis/BimMuhandis.csproj'; $mv = Ver 'src/BimMuhandis.Mcp/BimMuhandis.Mcp.csproj'; $av = Ver 'src/BimMuhandis.Agent/BimMuhandis.Agent.csproj'
+          $e = Get-Content installer/agent/engine.json -Raw -Encoding UTF8 | ConvertFrom-Json
+          if ("$($e.version)" -ne "$mv") { throw "engine.json: MCP $($e.version), manbada esa $mv" }
+          foreach ($x in @('plagin', $pv, (Pub 'u/version.json')), @('MCP', $mv, (Pub 'main/mcp/version.json')), @('Agent', $av, (Pub 'main/agent/version.json'))) {
+            Write-Host "$($x[0]): sinov $($x[1]), chiqarilgani $($x[2])"
+            if ($x[1] -le $x[2]) { throw "$($x[0]) $($x[1]) chiqarilganidan ($($x[2])) katta emas" }
+          }
+          "PV=$pv", "MV=$mv", "AV=$av" >> $env:GITHUB_ENV
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: |
+            8.0.x
+            10.0.x
+
+      - name: Tez sinovlar (qoidalar, navbat, dvigatel)
+        run: |
+          ./tests/sinov.ps1 -Nima plugin
+          ./installer/agent/test-navbat.ps1
+          ./installer/agent/test-engine.ps1
+
+      - name: Inno Setup
+        run: choco install innosetup -y --no-progress
+
+      # ichida: MCP qoidalari, server → soxta Revit zanjiri, tutun-sinov
+      - name: MCP (himoya bilan)
+        run: |
+          ./build-mcp.ps1 -Ci -Installer -Protect
+          if (-not (Test-Path "dist-mcp/BIM_Muhandis_MCP_v$env:MV.zip")) { throw 'MCP ZIP topilmadi' }
+
+      # -McpZip — chiqmagan MCP: natija version-sinov.json bilan belgilanadi, imzo navbati va chiqarish bunday yig'mani olmaydi
+      - name: Agent (shu MCP dvigateli bilan)
+        run: |
+          ./build-agent.ps1 -Ci -Installer -McpZip (Resolve-Path "dist-mcp/BIM_Muhandis_MCP_v$env:MV.zip").Path
+          if (Test-Path dist-agent/version.json) { throw "sinov yig'masi chiqariladigandek belgilandi (version.json)" }
+          $j = Get-Content dist-agent/version-sinov.json -Raw -Encoding UTF8 | ConvertFrom-Json
+          if ($j.version -ne $env:AV -or $j.engine -ne $env:MV -or $j.hostApi -ne 1) { throw "Agent $($j.version), dvigatel $($j.engine), hostApi $($j.hostApi)" }
+
+      - name: Agent'ni o'rnatib, ochib ko'rish
+        timeout-minutes: 6
+        run: |
+          $setup = (Resolve-Path "dist-agent/BimMuhandisAgent-Setup-$env:AV.exe").Path
+          $p = Start-Process $setup -ArgumentList '/VERYSILENT', '/SUPPRESSMSGBOXES', '/NORESTART', '/LANG=uz' -PassThru
+          $null = $p.Handle
+          if (-not $p.WaitForExit(120000)) { throw "o'rnatuvchi 2 daqiqada tugamadi" }
+          if ($p.ExitCode -ne 0) { throw "o'rnatuvchi xato kodi: $($p.ExitCode)" }
+          $exe = Join-Path $env:LOCALAPPDATA 'Programs\BIM Muhandis Agent\BimMuhandisAgent.exe'
+          $fv = (Get-Item $exe).VersionInfo.FileVersion
+          if ("$fv" -notlike "$env:AV*") { throw "o'rnatilgan versiya $fv, kutilgan $env:AV" }
+          Start-Sleep -Seconds 5
+          if (-not (Get-Process BimMuhandisAgent -ErrorAction SilentlyContinue)) { Start-Process $exe }
+          $h = 0
+          foreach ($i in 1..30) {
+            Start-Sleep -Seconds 2
+            $a = Get-Process BimMuhandisAgent -ErrorAction SilentlyContinue | Select-Object -First 1
+            if ($a -and $a.MainWindowHandle -ne 0) { $h = $a.MainWindowHandle; break }
+          }
+          Start-Sleep -Seconds 15
+          $a = Get-Process BimMuhandisAgent -ErrorAction SilentlyContinue | Select-Object -First 1
+          $log = Get-ChildItem (Join-Path $env:APPDATA 'BimMuhandis\logs') -Filter *.log -ErrorAction SilentlyContinue | Get-Content -Encoding UTF8
+          Write-Host '--- jurnal ---'; $log | Select-Object -Last 60 | Out-Host
+          if (-not $a) { throw 'dastur ochilgach yopilib qoldi' }
+          if ($h -eq 0) { throw 'dastur oynasi 60 soniyada ochilmadi' }
+          if (-not $a.Responding) { throw 'dastur oynasi javob bermayapti' }
+          $err = @($log | Where-Object { $_ -match '\[ERROR\]' })
+          if ($err.Count) { throw "jurnalda $($err.Count) ta xato: $($err[0])" }
+          $a | Stop-Process -Force
+
+      # plagin qilgandek jim o'rnatish, dvigatel fayllari va serveri, chiqarilgan versiyadan yangilash, o'chirish
+      - name: Agent o'rnatuvchisi sinovi
+        timeout-minutes: 15
+        run: ./installer/agent/test-setup.ps1 -Setup "dist-agent/BimMuhandisAgent-Setup-$env:AV.exe"
+
+      - name: Plagin (himoya bilan, chiqarishsiz)
+        run: |
+          ./build.ps1 -Ci -Protect
+          if ($LASTEXITCODE -ne 0) { throw "yig'ilmadi" }
+          Set-Content installer/update-url.txt 'https://raw.githubusercontent.com/${{ github.repository }}/u/version.json' -Encoding ASCII
+          & "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" "/DAppVersion=$env:PV" installer\BimMuhandis.iss
+          if ($LASTEXITCODE -ne 0) { throw 'Inno Setup xatosi' }
+
+      - name: Plaginni o'rnatib ko'rish
+        timeout-minutes: 5
+        run: |
+          $p = Start-Process (Resolve-Path "dist/BimMuhandis-Setup-$env:PV.exe").Path -ArgumentList '/VERYSILENT', '/SUPPRESSMSGBOXES', '/NORESTART', '/LANG=uz' -PassThru
+          $null = $p.Handle
+          if (-not $p.WaitForExit(120000)) { throw "o'rnatuvchi 2 daqiqada tugamadi" }
+          if ($p.ExitCode -ne 0) { throw "o'rnatuvchi xato kodi: $($p.ExitCode)" }
+          foreach ($v in 2022..2027) {
+            $d = "$env:APPDATA\Autodesk\Revit\Addins\$v"
+            foreach ($f in "$d\BimMuhandis.addin", "$d\BimMuhandis\BimMuhandis.dll", "$d\BimMuhandis\BimMuhandis.Loader.dll", "$env:APPDATA\BimMuhandis\AiTools\R$v\BimMuhandis.Mcp.Revit.dll") { if (-not (Test-Path $f)) { throw "yo'q: $f" } }
+            $fv = (Get-Item "$d\BimMuhandis\BimMuhandis.dll").VersionInfo.FileVersion
+            if ("$fv" -notlike "$env:PV*") { throw "Revit $v versiyasi $fv" }
+          }
+
+      # --prerelease: adashib «Publish» bosilsa ham «Latest» bo'lib qolmasin (eski plaginlar yangilanishni releases/latest dan o'qiydi)
+      - name: Qoralama relizga
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          $o = Join-Path $env:RUNNER_TEMP 'sinov'; New-Item -ItemType Directory -Force $o | Out-Null
+          Copy-Item "dist/BimMuhandis-Setup-$env:PV.exe" "$o/1_BIM_Muhandis_plagin_SINOV_$env:PV.exe"
+          Copy-Item "dist-agent/BimMuhandisAgent-Setup-$env:AV.exe" "$o/2_BIM_Muhandis_Agent_SINOV_$env:AV.exe"
+          Copy-Item "dist-mcp/BIM_Muhandis_MCP_v$env:MV.zip" "$o/3_BIM_Muhandis_MCP_SINOV_$env:MV.zip"
+          $izoh = @'
+          SINOV yig'masi — chiqarilmagan, imzosiz. Hech kimga tarqatmang.
+
+          **O'rnatish** (Revit, Agent va Claude Desktop yopiq bo'lsin)
+          1. `1_…plagin…exe`, keyin `2_…Agent…exe` ni o'rnating. Windows «Компьютер защищён» desa: «Подробнее» → «Выполнить в любом случае».
+          2. PowerShell'da: `Add-Content "$env:APPDATA\BimMuhandis\settings.ini" "`r`nai.gate.local=all"` — busiz «AI yordamchi» tugmasi eski oynani ochadi.
+          3. Kompyuterda BIM Muhandis MCP bormi? Agent avval o'rnatilgan MCP bilan ishlaydi. Shuning uchun ikki bosqich:
+             - **A — MCP'siz:** MCP ni o'chiring. Agent → Sozlamalar → «MCP server» yonida «agent ichida» deb tursin.
+             - **B — MCP bilan:** `3_…MCP…zip` ni chiqarib, «O'rnatish» ni bosing. Eski MCP (1.50.0 va undan oldingi) qolib ketsa, oyna va hujjatni eslab qolish ishlamaydi.
+
+          **Nimani tekshirish**
+          - Revit'da «AI yordamchi» → Agent o'sha Revit yonida ochiladi; Revit'ni surganda, yig'ganda birga yuradi.
+          - Kichik ish (sath yoki bitta kolonna): natija to'g'ri loyihada, bitta Ctrl+Z bilan qaytadi, Esc ×3 to'xtatadi.
+          - Ikki Revit ochiq: ish faqat tanlanganida. Ish orasida boshqa loyihaga o'ting: Agent jim yozmasin, avval aniqlasin.
+          - «Диспетчер задач» dan BimMuhandisMCP.exe ni yoping va yana yozdiring: ish o'sha oyna va hujjatda davom etsin.
+          - Kolonna, rigel, devor, qavat plitasi armaturasi: 0.99.446 «Nima yangi» dagidek.
+
+          **Sinovdan keyin**
+          - settings.ini dan `ai.gate.local=all` qatorini o'chiring.
+          - Bu versiyalar o'zi yangilanmaydi: raqami chiqariladigani bilan bir xil. Rasmiysi chiqqach, uchalasini qo'lda ustidan o'rnating.
+          '@
+          [IO.File]::WriteAllText("$o/izoh.md", $izoh, (New-Object Text.UTF8Encoding $false))
+          $hol = gh release view $env:TAG --repo $env:REPO --json isDraft --jq .isDraft 2>$null
+          if ($LASTEXITCODE -eq 0) {
+            if ("$hol" -ne 'true') { throw "«$env:TAG» qoralama emas (kimdir chiqargan) — tegilmadi, avval qo'lda ko'ring" }
+            gh release delete $env:TAG --repo $env:REPO --yes
+            if ($LASTEXITCODE -ne 0) { throw "eski qoralama o'chmadi" }
+          }
+          $f = @(Get-ChildItem $o -File | Where-Object { $_.Name -ne 'izoh.md' } | Sort-Object Name | ForEach-Object { $_.FullName })
+          if ($f.Count -ne 3) { throw "fayllar soni $($f.Count), 3 bo'lishi kerak" }
+          gh release create $env:TAG @f --repo $env:REPO --draft --prerelease --title "SINOV: plagin $env:PV + Agent $env:AV + MCP $env:MV" --notes-file "$o/izoh.md"
+          if ($LASTEXITCODE -ne 0) { throw 'qoralama yaratilmadi' }
+          if ("$(gh release view $env:TAG --repo $env:REPO --json isDraft --jq .isDraft)" -ne 'true') { throw 'reliz qoralama emas!' }
+          Get-FileHash $f -Algorithm SHA256 | ForEach-Object { "$($_.Hash.ToLower())  $(Split-Path $_.Path -Leaf)" }
